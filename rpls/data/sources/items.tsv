@@ -1,0 +1,16 @@
+# One row per programme item of RPLS. Read by tools/import_items.py.
+year	kind	title	people	source
+2025	session	Organizers		https://pldi25.sigplan.org/home/rpls-2025
+2025	talk	Organizing committee	Nate Foster [organizer]#15/3253;Jihyeok Park [organizer]#144/4242;Andreas Rossberg [organizer]#90/3425;Sukyoung Ryu [organizer]#03/2760	https://pldi25.sigplan.org/home/rpls-2025
+2025	session	Programme		https://pldi25.sigplan.org/home/rpls-2025
+2025	talk	Programming Languages Must Have Formal Semantics. Period.	Xiaohong Chen#02/1438-2	https://pldi25.sigplan.org/home/rpls-2025
+2025	talk	Lightweight Semantics Engineering with Redex	Matthew Flatt#f/MatthewFlatt	https://pldi25.sigplan.org/home/rpls-2025
+2025	talk	SpecTec, a Single Source of Truth	Sukyoung Ryu#03/2760	https://pldi25.sigplan.org/home/rpls-2025
+2025	talk	Trusted JavaScript Language Environments with ESMeta	Jihyeok Park#144/4242	https://pldi25.sigplan.org/home/rpls-2025
+2025	talk	The Software Supporting the JavaScript Language Specification	Michael Ficarra#	https://pldi25.sigplan.org/home/rpls-2025
+2025	talk	Lightweight Hypervisor Verification: Putting the Hardware Burger on a Diet	Nate Foster#15/3253	https://pldi25.sigplan.org/home/rpls-2025
+2025	talk	P4-Based Automated Reasoning (P4-BAR) using Symbolic Execution at Google	Jonathan DiLorenzo#127/3104	https://pldi25.sigplan.org/home/rpls-2025
+2025	talk	Verification of WebAssembly Features	Philippa Gardner#g/PhilippaGardner;Conrad Watt#165/2801	https://pldi25.sigplan.org/home/rpls-2025
+2025	talk	MiniRust: A Core Language for Specifying Rust	Ralf Jung#54/4483-2	https://pldi25.sigplan.org/home/rpls-2025
+2025	talk	Production Language Specification - Requirements for Multiple Usages	Peter Sewell#74/185	https://pldi25.sigplan.org/home/rpls-2025
+2025	panel	Mechanized Specifications for Real-World Programming Languages	Sukyoung Ryu [moderator]#03/2760;Xiaohong Chen#02/1438-2;Jonathan DiLorenzo#127/3104;Michael Ficarra#;Ralf Jung#54/4483-2	https://pldi25.sigplan.org/home/rpls-2025

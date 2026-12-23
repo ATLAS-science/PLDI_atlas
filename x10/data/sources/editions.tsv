@@ -1,0 +1,5 @@
+# One row per edition of X10. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2013	3	pldi	June 20, 2013	Seattle, WA, USA	https://dblp.org/db/conf/pldi/
+2	2015	5	pldi	June 15-17, 2015	Portland, OR, USA	https://dblp.org/db/conf/pldi/
+3	2016	6	pldi	June 14, 2016	Santa Barbara, CA, USA	https://dblp.org/db/conf/pldi/

@@ -1,0 +1,13 @@
+# MAPS 2020 (4th MAPS), held with PLDI 2020
+# source: https://pldi20.sigplan.org/home/mapl-2020; https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Justin Gottschlich {Justin Gottschlich Dblpfgxcabd} [organizer]; Mayur Naik {Mayur Naik Dblpjcxghje} [organizer]; Koushik Sen {Koushik Sen Dblpaexebi} [organizer]; Nesime Tatbul {Nesime Tatbul Dblptxnesimetatbul} [organizer]
+@session Programme | 
+@keynote Program Optimization for Machine Learning | Alex Aiken {Alex Aiken Dblpaxaaiken}
+@session Papers | 
+Generating correctness proofs with neural networks | Alex Sanchez-Stern {Alex Sanchez-Stern Dblpbgdxdbhc}; Yousef Alhessi {Yousef Alhessi Dblpbigxhhdd}; Lawrence K. Saul {Lawrence K. Saul Dblpggxggbb}; Sorin Lerner {Sorin Lerner Dblpbbxdgee}
+Semi-static type, shape, and symbolic shape inference for dynamic computation graphs | Momoko Hattori {Momoko Hattori Dblpcghxciha}; Shimpei Sawada {Shimpei Sawada Dblpbgjxbddd}; Shinichiro Hamaji {Shinichiro Hamaji Dblpcghxcida}; Masahiro Sakai {Masahiro Sakai Dblpfgxdhhh}; Shunsuke Shimizu {Shunsuke Shimizu Dblpbgixdiee}
+On the challenges in programming mixed-precision deep neural networks | Ruizhe Zhao {Ruizhe Zhao Dblpbdaxjaae}; Wayne Luk {Wayne Luk Dblplxwayneluk}; Chao Xiong {Chao Xiong Dblpbcgxeega}; Xinyu Niu {Xinyu Niu Dblpbcbxjicb}; Kuen Hung Tsoi {Kuen Hung Tsoi Dblpdjxgiac}
+Learning quantitative representation synthesis | Mayur Patil {Mayur Patil Dblpghxbbaae}; Farzin Houshmand {Farzin Houshmand Dblpcdcxjjii}; Mohsen Lesani {Mohsen Lesani Dblpicxcgad}
+Learned garbage collection | Lujing Cen {Lujing Cen Dblpcgdxjijd}; Ryan Marcus {Ryan Marcus Dblpbhfxbehd}; Hongzi Mao {Hongzi Mao Dblpbfaxdcfc}; Justin Gottschlich {Justin Gottschlich Dblpfgxcabd}; Mohammad Alizadeh {Mohammad Alizadeh Dblpdhxidjh}; Tim Kraska {Tim Kraska Dblpcgxgadh}

@@ -1,0 +1,31 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,session,Organizers,,,,x102013.txt
+1,2013,talk,Organizing committee,Michael Hind (organizer); David Grove (organizer),Organizers,,x102013.txt
+1,2013,session,Papers,,,,x102013.txt
+1,2013,paper,A tutorial on X10 and its implementation,David Grove,Papers,,x102013.txt
+1,2013,paper,First steps to compiling Matlab to X10,Vineet Kumar; Laurie J. Hendren,Papers,,x102013.txt
+1,2013,paper,Invasive computing in HPC with X10,Hans-Joachim Bungartz; Christoph Riesinger; Martin Schreiber; Gregor Snelting; Andreas Zwinkau,Papers,,x102013.txt
+1,2013,paper,Achieving load-balancing in power system parallel contingency analysis using X10 programming language,Siddhartha Kumar Khaitan; James D. McCalley,Papers,,x102013.txt
+1,2013,paper,X10 at scale,Olivier Tardieu,Papers,,x102013.txt
+1,2013,paper,Hybrid parallel task placement in X10,Jeeva Paudel; Olivier Tardieu; José Nelson Amaral,Papers,,x102013.txt
+1,2013,paper,Java interoperability in managed X10,Mikio Takeuchi; David Cunningham; David Grove; Vijay A. Saraswat,Papers,,x102013.txt
+2,2015,session,Organizers,,,,x102015.txt
+2,2015,talk,Organizing committee,Olivier Tardieu (organizer); José Nelson Amaral (organizer),Organizers,,x102015.txt
+2,2015,session,Papers,,,,x102015.txt
+2,2015,paper,Revisiting loop transformations with x10 clocks,Tomofumi Yuki,Papers,,x102015.txt
+2,2015,paper,Local parallel iteration in x10,Josh Milthorpe,Papers,,x102015.txt
+2,2015,paper,Cutting out the middleman: OS-level support for x10 activities,Manuel Mohr; Sebastian Buchwald; Andreas Zwinkau; Christoph Erhardt; Benjamin Oechslein; Jens Schedel; Daniel Lohmann,Papers,,x102015.txt
+2,2015,paper,Optimization of x10 programs with ROSE compiler infrastructure,Michihiro Horie; Mikio Takeuchi; Kiyokuni Kawachiya; David Grove,Papers,,x102015.txt
+2,2015,paper,The APGAS library: resilient parallel and distributed programming in Java 8,Olivier Tardieu,Papers,,x102015.txt
+2,2015,paper,Towards an efficient fault-tolerance scheme for GLB,Claudia Fohry; Marco Bungart; Jonas Posner,Papers,,x102015.txt
+2,2015,paper,Scalable parallel numerical constraint solver using global load balancing,Daisuke Ishii; Kazuki Yoshizoe; Toyotaro Suzumura,Papers,,x102015.txt
+3,2016,session,Organizers,,,,x102016.txt
+3,2016,talk,Organizing committee,Claudia Fohry (organizer); Olivier Tardieu (organizer),Organizers,,x102016.txt
+3,2016,session,Papers,,,,x102016.txt
+3,2016,paper,Control structure overloading in X10,Louis Mandel; Josh Milthorpe; Olivier Tardieu,Papers,,x102016.txt
+3,2016,paper,A memory model for X10,Andreas Zwinkau,Papers,,x102016.txt
+3,2016,paper,Cooperation vs. coordination for lifeline-based global load balancing in APGAS,Jonas Posner; Claudia Fohry,Papers,,x102016.txt
+3,2016,paper,Resilient X10 over MPI user level failure mitigation,Sara S. Hamouda; Benjamin Herta; Josh Milthorpe; David Grove; Olivier Tardieu,Papers,,x102016.txt
+3,2016,paper,ActorX10: an actor library for X10,Sascha Roloff; Alexander Pöppl; Tobias Schwarzer; Stefan Wildermann; Michael Bader; Michael Glaß; Frank Hannig; Jürgen Teich,Papers,,x102016.txt
+3,2016,paper,SWE-X10: an actor-based and locally coordinated solver for the shallow water equations,Alexander Pöppl; Michael Bader,Papers,,x102016.txt
+3,2016,paper,A case for distributed work-stealing in regular applications,Brendan Sheridan; Jeremy T. Fineman,Papers,,x102016.txt

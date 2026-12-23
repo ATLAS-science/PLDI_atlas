@@ -1,0 +1,3 @@
+# One row per edition of DRAGSTERS. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2023	0	pldi	June 17, 2023	Orlando, FL, USA	https://pldi23.sigplan.org/home/dragsters-2023

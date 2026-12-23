@@ -1,0 +1,3 @@
+# One row per edition of CORA. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2022	0	pldi	June 13-14, 2022	San Diego, CA, USA	https://pldi22.sigplan.org/home/cora-2022

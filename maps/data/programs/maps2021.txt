@@ -1,0 +1,16 @@
+# MAPS 2021 (5th MAPS), held with PLDI 2021
+# source: https://pldi21.sigplan.org/home/maps-2021; https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Aws Albarghouthi {Aws Albarghouthi Dblpjaxicjf} [organizer]; Işıl Dillig {Işıl Dillig Dblpifxdgii} [organizer]; Justin Gottschlich {Justin Gottschlich Dblpfgxcabd} [organizer]; Roopsha Samanta {Roopsha Samanta Dblphixheef} [organizer]; Jesmin Jahan Tithi {Jesmin Jahan Tithi Dblpbcjxfehh} [organizer]
+@session Programme | 
+@keynote Automated Test Generation: A Journey from Symbolic Execution to Smart Fuzzing and Beyond | Koushik Sen {Koushik Sen Dblpaexebi}
+@talk Engineering Uncertain Computations | Michael Carbin {Michael Carbin Dblpahxdbbj}
+@talk Machine Learning for Autotuning Production Machine Learning Compilers | Phitchaya Mangpo Phothilimthana {Phitchaya Mangpo Phothilimthana Dblpbchxdbci}
+@talk Interactively Exploring Code Using Query-by-Example | Mukund Raghothaman {Mukund Raghothaman Dblpadxbafei}
+@session Papers | 
+Generating bug-fixes using pretrained transformers | Dawn Drain {Dawn Drain Dblpchexcahi}; Chen Wu {Chen Wu Dblphixdcbd}; Alexey Svyatkovskiy {Alexey Svyatkovskiy Dblpbjixaefe}; Neel Sundaresan {Neel Sundaresan Dblpsxneelsundaresan}
+Learning to make compiler optimizations more effective | Rahim Mammadli {Rahim Mammadli Dblpcddxigba}; Marija Selakovic {Marija Selakovic Dblpbghxacbg}; Felix Wolf {Felix Wolf Dblpwxfelixwolf}; Michael Pradel {Michael Pradel Dblpcfxcbii}
+Pure tensor program rewriting via access patterns (representation pearl) | Gus Henry Smith {Gus Henry Smith Dblpbjexicah}; Andrew Liu {Andrew Liu Dblpcbxfab}; Steven Lyubomirsky {Steven Lyubomirsky Dblpcafxhahe}; Scott Davidson {Scott Davidson Dblpffxgdjgye}; Joseph McMahan {Joseph McMahan Dblpbjixcfdd}; Michael B. Taylor {Michael B. Taylor Dblpajxdfgi}; Luis Ceze {Luis Ceze Dblpjfxfcgd}; Zachary Tatlock {Zachary Tatlock Dblpcexciii}
+ControlFlag: a self-supervised idiosyncratic pattern detection system for software control structures | Niranjan Hasabnis {Niranjan Hasabnis Dblpbbfxeihb}; Justin Gottschlich {Justin Gottschlich Dblpfgxcabd}
+Predictive data locality optimization for higher-order tensor computations | Tharindu Rusira Patabandi {Tharindu Rusira Patabandi Dblpbgjxbbch}; Anand Venkat {Anand Venkat Dblpbebxedih}; Abhishek Kulkarni {Abhishek Kulkarni Dblpdjxbfjc}; Pushkar Ratnalikar {Pushkar Ratnalikar Dblpjexjhah}; Mary W. Hall {Mary W. Hall Dblphxmarywhall}; Justin Gottschlich {Justin Gottschlich Dblpfgxcabd}

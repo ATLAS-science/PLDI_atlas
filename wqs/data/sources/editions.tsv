@@ -1,0 +1,4 @@
+# One row per edition of WQS. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2024	0	pldi	June 24, 2024	Copenhagen, Denmark	https://pldi24.sigplan.org/home/wqs-2024
+2	2025	0	pldi	June 17, 2025	Seoul, South Korea	https://pldi25.sigplan.org/home/wqs-2025

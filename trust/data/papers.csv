@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,session,Organizers,,,,trust2014.txt
+1,2014,talk,Organizing committee,Grigori Fursin (organizer); Bruce R. Childers (organizer); Alex K. Jones (organizer); Daniel Mossé (organizer),Organizers,,trust2014.txt
+1,2014,session,Papers,,,,trust2014.txt
+1,2014,paper,"CARE, the comprehensive archiver for reproducible execution",Yves Janin; Cédric Vincent; Rémi Duraffort,Papers,,trust2014.txt
+1,2014,paper,Software in reproducible research: advice and best practice collected from experiences at the collaborations workshop,Shoaib Sufi; Neil P. Chue Hong; Simon Hettrick; Mario Antonioletti; Stephen Crouch; Alexander Hay; Devasena Inupakutika; Mike Jackson; Aleksandra Pawlik; Giacomo Peru; John Robinson; Les Carr; David De Roure; Carole A. Goble; Mark Parsons,Papers,,trust2014.txt
+1,2014,paper,Academia 2.0: removing the publisher middle-man while retaining impact,Raphael Poss; Sebastian Altmeyer; Mark Thompson; Rob Jelier,Papers,,trust2014.txt
+1,2014,paper,"Falsifiability of network security research: the good, the bad, and the ugly",Dennis Gamayunov,Papers,,trust2014.txt
+1,2014,paper,Community-driven reviewing and validation of publications,Grigori Fursin; Christophe Dubach,Papers,,trust2014.txt

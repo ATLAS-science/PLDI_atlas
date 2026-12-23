@@ -1,0 +1,12 @@
+# Infer 2021 (2nd Infer), held with PLDI 2021
+# source: https://pldi21.sigplan.org/home/infer2021 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Jules Villard {Jules Villard Dblphjxgdhg} [organizer]; Dino Distefano {Dino Distefano Dblpjbxgjfb} [organizer]; Ezgi Çiçek {Ezgi Çiçek Dblpbgaxhhci} [organizer]
+@session Programme | 
+@talk Journey to null safety for Java at Facebook. An experience report. | Artem Pianykh; Mitya Lyubarskiy {Mitya Lyubarskiy Dblpdfixgdjb}
+@talk Classifying and Prioritizing Facebook Infer's Warnings | Sofia Reis {Sofia Reis Dblpccxjfce}; João Francisco Roberto Martins; João F. Ferreira {João F. Ferreira Dblpfxjoaofferreira}; Rui Abreu
+@talk Compositional checking of safety temporal properties | Radu Grigore {Radu Grigore Dblpbcxbdgj}
+@talk Differential Cost Analysis with Infer and Possible Extensions for Concrete Cost Analysis | Đorđe Žikelić {Đorđe Žikelić Dblpbfaxijgi}; Pauline Bolignano {Pauline Bolignano Dblpbhhxgbfe}; Bor-Yuh Evan Chang {Bor-Yuh Evan Chang Dblpgixgacj}
+@talk Interactive Static Performance Analysis with Infer in the IDE | Jürgen Cito {Jürgen Cito Dblpbfaxgebg}

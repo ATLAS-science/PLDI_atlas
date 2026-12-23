@@ -1,0 +1,21 @@
+# CORA 2022, held with PLDI 2022
+# source: https://pldi22.sigplan.org/home/cora-2022 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Constantin Enea {Constantin Enea Dblphcxcidj} [organizer]; Azadeh Farzan {Azadeh Farzan Dblpijxbei} [organizer]; Eric Koskinen {Eric Koskinen Dblpdixfjac} [organizer]
+@session Programme | 
+@talk Practical Smart Contract Sharding with Commutativity Analysis | Ilya Sergey {Ilya Sergey Dblphhxjhha}
+@talk Commutativity reasoning for automated distributed coordination | Mohsen Lesani {Mohsen Lesani Dblpicxcgad}
+@talk A Tree Clock Data Structure for Causal Orderings in Concurrent Executions | Andreas Pavlogiannis {Andreas Pavlogiannis Dblpehxiadh}
+@talk Commutativity condition synthesis and language support for commute blocks | Eric Koskinen {Eric Koskinen Dblpdixfjac}
+@talk Servois2: An Extended Commutativity Condition Synthesizer | Adam Chen {Adam Chen Dblpcggxggcb}
+@talk Commutativity Reasoning in the Civl Verifier | Shaz Qadeer {Shaz Qadeer Dblpqxshazqadeer}
+@talk Commutativity in quantum computing | Jens Palsberg {Jens Palsberg Dblppxjpalsberg}
+@talk Safety Proof Simplification Through Commutativity | Azadeh Farzan {Azadeh Farzan Dblpijxbei}
+@talk Commutativity and Approximate Computing | Martin C. Rinard {Martin C. Rinard Dblprxmartincrinard}
+@talk Extending Commutativity via Safe Abstraction | Dominik Klumpp {Dominik Klumpp Dblpbjjxdiij}
+@talk Weakening Mazurkiewicz Traces | Umang Mathur {Umang Mathur Dblpbdhxhidf}
+@talk Mergeable Replicated Datatypes | Suresh Jagannathan {Suresh Jagannathan Dblpjxsjagannathan}
+@talk Testing Distributed Protocols using Communication Closure | Constantin Enea {Constantin Enea Dblphcxcidj}
+@talk Pretend synchrony: synchronous verification of asynchronous distributed programs | Klaus von Gleissenthall {Klaus von Gleissenthall Dblpigxbacgf}

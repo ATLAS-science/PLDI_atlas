@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:aleksandra-pawlik-dblpbbjxaehc, dblp: "119/0472"}
+  - {id: name:alex-k-jones-dblpjxakjones, dblp: "j/AKJones"}
+  - {id: name:alexander-hay-dblpbgaxjgcj, dblp: "160/9629"}
+  - {id: name:bruce-r-childers-dblpaaxjb, dblp: "00/91"}
+  - {id: name:carole-a-goble-dblpgxcaroleagoble, dblp: "g/CaroleAGoble"}
+  - {id: name:cedric-vincent-dblpbgcxjhaf, dblp: "162/9705"}
+  - {id: name:christophe-dubach-dblpfexeaea, dblp: "54/4040"}
+  - {id: name:daniel-mosse-dblpmxdanielmosse, dblp: "m/DanielMosse"}
+  - {id: name:david-de-roure-dblplxddroure, dblp: "l/DDRoure"}
+  - {id: name:dennis-gamayunov-dblpbdbxbbge, dblp: "131/1164"}
+  - {id: name:devasena-inupakutika-dblpbgcxjhcf, dblp: "162/9725"}
+  - {id: name:giacomo-peru-dblpbgcxjhce, dblp: "162/9724"}
+  - {id: name:grigori-fursin-dblpgbxcjia, dblp: "61/2980"}
+  - {id: name:john-robinson-dblpbfxdaba, dblp: "15/3010"}
+  - {id: name:les-carr-dblpcxlescarr, dblp: "c/LesCarr"}
+  - {id: name:mario-antonioletti-dblpbbxdfij, dblp: "11/3589"}
+  - {id: name:mark-parsons-dblpjgxdade, dblp: "96/3034"}
+  - {id: name:mark-thompson-dblpbfxeche, dblp: "15/4274"}
+  - {id: name:mike-jackson-dblpjxmikejacksond, dblp: "j/MikeJackson3"}
+  - {id: name:neil-p-chue-hong-dblphexddbj, dblp: "74/3319"}
+  - {id: name:raphael-poss-dblpbfxfdhh, dblp: "15/5377"}
+  - {id: name:remi-duraffort-dblpbgcxjhci, dblp: "162/9728"}
+  - {id: name:rob-jelier-dblpabxfecf, dblp: "01/5425"}
+  - {id: name:sebastian-altmeyer-dblpgcxdgfe, dblp: "62/3654"}
+  - {id: name:shoaib-sufi-dblpidxecjh, dblp: "83/4297"}
+  - {id: name:simon-hettrick-dblpbecxefda, dblp: "142/4530"}
+  - {id: name:stephen-crouch-dblpagxbbh, dblp: "06/117"}
+  - {id: name:yves-janin-dblpbcjxhhbd, dblp: "129/7713"}

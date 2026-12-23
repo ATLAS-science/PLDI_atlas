@@ -1,0 +1,22 @@
+# EGRAPHS 2026 (5th EGRAPHS), held with PLDI 2026
+# source: https://pldi26.sigplan.org/home/egraphs-2026 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Max Willsey {Max Willsey Dblpbjexcieg} [organizer]
+@session Programme | 
+@talk From Rewriting to Fixpoints: Solving Recursive Equations with E-Graphs | Samuel Coward {Samuel Coward Dblpchdxgacg}; Cheng Zhang; Philip Zucker {Philip Zucker Dblpcijxgdeh}; Alexandra Silva {Alexandra Silva Dblpjcxbdhiyb}
+@talk Lifting E-Graphs: A Function Isn't a Constant | Philip Zucker {Philip Zucker Dblpcijxgdeh}
+@talk Predicate E-Graphs with Symbolic Conditional Rewriting | Anders Ågren Thuné {Anders Ågren Thuné Dblpdhcxjhaf}; Johannes Borgström {Johannes Borgström Dblpdixcaaf}; Lars-Henrik Eriksson {Lars-Henrik Eriksson Dblpfexebga}; John Högberg {John Högberg Dblpdiexcdei}; Tjark Weber {Tjark Weber Dblpfgxdjde}; Tobias Wrigstad {Tobias Wrigstad Dblphixedfb}
+@talk A Semi-Persistent E-Graph with Native AC Canonization and Leapfrog AC Matching | Remi Delmas {Remi Delmas Dblpiexghdj}
+@talk Associativity and Commutativity in Equality Saturation | Tarik Rosin {Tarik Rosin Dblpeejxghih}; Marcel Ullrich {Marcel Ullrich Dblpbdjxbcei}; Sebastian Hack {Sebastian Hack Dblpjgxjc}
+@talk Augmenting Rewrite Rule Sets via Knuth-Bendix Completion | Michael Schifferer {Michael Schifferer Dblpeejxhcag}; Marcel Ullrich {Marcel Ullrich Dblpbdjxbcei}; Sebastian Hack {Sebastian Hack Dblpjgxjc}
+@talk E-graphs modulo theories | Sofia Brookie
+@talk Rewrite System Showdown: Stochastic Search vs. EqSat | Qiantan Hong {Qiantan Hong Dblpdiaxjibb}; Rupanshu Soi {Rupanshu Soi Dblpcifxfgfg}; Yihong Zhang {Yihong Zhang Dblpchexgfaf}; Alex Aiken {Alex Aiken Dblpaxaaiken}
+@talk A Joint Approach to Instruction Scheduling and Algebraic Rewriting with E-Graphs | Qiantan Hong {Qiantan Hong Dblpdiaxjibb}; Rupanshu Soi {Rupanshu Soi Dblpcifxfgfg}; Alex Aiken {Alex Aiken Dblpaxaaiken}
+@talk Answer Set Programming for Egg Extraction and More | Ziyi Yang {Ziyi Yang Dblpcbhxichh}; Ilya Sergey {Ilya Sergey Dblphhxjhha}
+@talk CERES: Making Equality Saturation Memory-Scalable | Akash Pardeshi {Akash Pardeshi Dblpebjxhehe}; Devansh Jain {Devansh Jain Dblpdahxjddcyb}; Saatvik Lochan; Mihir Tandon {Mihir Tandon Dblpebcxicch}; Marco Frigo {Marco Frigo Dblpebjxhbid}; Chamika Sudusinghe {Chamika Sudusinghe Dblpcjhxebeh}; Damitha Lenadora {Damitha Lenadora Dblpcghxjcdh}; Charith Mendis {Charith Mendis Dblpbgdxdbhf}
+@talk Relational E-matching in an SMT solver | Amar Shah; Marijn Heule {Marijn Heule Dblphxmarijnheule}; Bryan Parno {Bryan Parno Dblpejxgdce}; Max Willsey {Max Willsey Dblpbjexcieg}
+@talk E-Stitch: Top-Down Library Learning for E-Graphs | Kavi Gupta {Kavi Gupta Dblpcefxeiac}; Maddy Bowers {Maddy Bowers Dblpdiixacbj}; Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj}
+@talk Optimizing Optimizations, Declaratively: Optimizing the Higher-Order Functions in Mathematical Optimization with egglog | Hiromi Ishii {Hiromi Ishii Dblpbghxgedh}
+@talk Poseidon: Profile-Guided Numerical Rewriting at Full-Application Scale | Siyuan Brant Qian {Siyuan Brant Qian Dblpdgcxfhii}; Vimarsh Sathia {Vimarsh Sathia Dblpdaexicdc}; Ivan Ivanov; Jan Hueckelheim; Paul Hovland {Paul Hovland Dblphjxdbed}; William S. Moses {William S. Moses Dblpbidxgfbf}

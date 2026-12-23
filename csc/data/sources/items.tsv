@@ -1,0 +1,8 @@
+# One row per programme item of CSC. Read by tools/import_items.py.
+year	kind	title	people	source
+2023	session	Organizers		https://pldi23.sigplan.org/home/csc-2023
+2023	talk	Organizing committee	Maya Gokhale [organizer]#;Ganesh Gopalakrishnan [organizer]#g/GGopalakrishnan;Jackson Mayo [organizer]#365/4368;Santosh Nagarakatte [organizer]#57/1735;Cindy Rubio-González [organizer]#69/495;Stephen F. Siegel [organizer]#50/540	https://pldi23.sigplan.org/home/csc-2023
+2023	session	Programme		https://pldi23.sigplan.org/home/csc-2023
+2023	keynote	Letting HPC Programmers Focus On Correctness First, Then On Performance	Ignacio Laguna#78/5302	https://pldi23.sigplan.org/home/csc-2023
+2023	talk	Lightning Talks CSC	Andrew R. Siegel#44/5791;Sreepathi Pai#118/8975;Harshitha Menon#121/1427;Piotr Luszczek#90/4175;Alyson Fox#208/9096;Vivek Sarkar#s/VivekSarkar;Andrew W. Appel#a/AWAppel	https://pldi23.sigplan.org/home/csc-2023
+2023	keynote	Formal Verification in Scientific Computing	Jean-Baptiste Jeannin#11/10454	https://pldi23.sigplan.org/home/csc-2023

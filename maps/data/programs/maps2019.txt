@@ -1,0 +1,11 @@
+# MAPS 2019 (3rd MAPS), held with PLDI 2019
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Tim Mattson {Tim Mattson Dblpfgxhje} [organizer]; Abdullah Muzahid {Abdullah Muzahid Dblpefxhbbf} [organizer]; Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj} [organizer]
+@session Papers | 
+Machine learning in Python with no strings attached | Guillaume Baudart {Guillaume Baudart Dblpbdhxdajg}; Martin Hirzel {Martin Hirzel Dblpdexgedb}; Kiran Kate {Kiran Kate Dblpbcxidcb}; Louis Mandel {Louis Mandel Dblpjjxbceg}; Avraham Shinnar {Avraham Shinnar Dblpbcxfajg}
+Triton: an intermediate language and compiler for tiled neural network computations | Philippe Tillet {Philippe Tillet Dblpbefxhied}; Hsiang-Tsung Kung {Hsiang-Tsung Kung Dblpkxhtkung}; David D. Cox {David D. Cox Dblpeixhgfj}
+HackPPL: a universal probabilistic programming language | Jessica Ai {Jessica Ai Dblpcghxcibf}; Nimar S. Arora {Nimar S. Arora Dblphfxdgcd}; Ning Dong {Ning Dong Dblpdbxdbhd}; Beliz Gokkaya {Beliz Gokkaya Dblpcghxciah}; Thomas Jiang {Thomas Jiang Dblpcghxchja}; Anitha Kubendran {Anitha Kubendran Dblpcghxcibc}; Arun Kumar {Arun Kumar Dblpdaxedai}; Michael Tingley {Michael Tingley Dblpcfgxfdbe}; Narjes Torabi {Narjes Torabi Dblpegxiddf}
+Neural query expansion for code search | Jason Liu {Jason Liu Dblpahxgibj}; Seohyun Kim {Seohyun Kim Dblpbiexadbeyb}; Vijayaraghavan Murali {Vijayaraghavan Murali Dblpgfxheej}; Swarat Chaudhuri {Swarat Chaudhuri Dblpdhxgbaa}; Satish Chandra {Satish Chandra Dblpcxsatishchandra}
+A case study on machine learning for synthesizing benchmarks | Andrés Goens {Andrés Goens Dblpbeexegdb}; Alexander Brauckmann {Alexander Brauckmann Dblpcfjxdehb}; Sebastian Ertel {Sebastian Ertel Dblpidxbbddh}; Chris Cummins {Chris Cummins Dblpcexjjh}; Hugh Leather {Hugh Leather Dblpehxffdf}; Jerónimo Castrillón {Jerónimo Castrillón Dblpaexfdch}

@@ -1,0 +1,23 @@
+# Settings of the DRAGSTERS atlas. It has no repository of its own: it lives in the folder dragsters/ of the PLDI atlas,
+# and its page is docs/dragsters/ (build: ATLAS_SUB=dragsters).
+id: dragsters
+short: "DRAGSTERS"
+name: "Workshop on Distributions, Relational Algebra, Graphs, Semi-Rings, Tensors, and All That"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/PLDI_atlas
+site: https://atlas-science.github.io/PLDI_atlas/dragsters/
+intro: >-
+  Every circle is a person who took part in DRAGSTERS, the Workshop on Distributions, Relational Algebra, Graphs, Semi-Rings, Tensors, and All That:
+  a workshop on the common mathematics behind databases, graphs, probabilities and tables of numbers.
+  It met with PLDI 2023.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://pldi23.sigplan.org/home/dragsters-2023).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

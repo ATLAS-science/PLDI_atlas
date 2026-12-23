@@ -1,0 +1,16 @@
+# ARRAY 2019 (6th ARRAY), held with PLDI 2019
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Jeremy Gibbons {Jeremy Gibbons Dblpfdxbaja} [organizer]
+@session Papers | 
+Array processing on steroids for the SKA radio-telescope (keynote) | Peter J. Braam {Peter J. Braam Dblpabxbgf}
+Finite difference methods fengshui: alignment through a mathematics of arrays | Benjamin Chetioui {Benjamin Chetioui Dblpcecxjefi}; Lenore Mullin {Lenore Mullin Dblpadxbbji}; Ole Abusdal {Ole Abusdal Dblpcecxjefd}; Magne Haveraaen {Magne Haveraaen Dblpffxegdg}; Jaakko Järvi {Jaakko Järvi Dblpebxcibc}; Sandra Macià {Sandra Macià Dblpcdixeech}
+Data-parallel flattening by expansion | Martin Elsman {Martin Elsman Dblpjhxcagb}; Troels Henriksen {Troels Henriksen Dblpbejxjchi}; Niels Gustav Westphal Serup {Niels Gustav Westphal Serup Dblpcabxeiib}
+ALPyNA: acceleration of loops in Python for novel architectures | Dejice Jacob {Dejice Jacob Dblpbigxfegj}; Jeremy Singer {Jeremy Singer Dblpicxcbhg}
+High-level synthesis of functional patterns with Lift | Martin Kristien {Martin Kristien Dblpcdixffag}; Bruno Bodin {Bruno Bodin Dblpbcexcgfe}; Michel Steuwer {Michel Steuwer Dblpdfxbabab}; Christophe Dubach {Christophe Dubach Dblpfexeaea}
+Toward generalized tensor algebra for ab initio quantum chemistry methods | Erdal Mutlu {Erdal Mutlu Dblpbfaxhfgf}; Karol Kowalski {Karol Kowalski Dblpggxjjjb}; Sriram Krishnamoorthy {Sriram Krishnamoorthy Dblpkxsriramkrishnamoorthy}
+TeIL: a type-safe imperative tensor intermediate language | Norman A. Rink {Norman A. Rink Dblpbhhxdhij}; Jerónimo Castrillón {Jerónimo Castrillón Dblpaexfdch}
+Convolutional neural networks in APL | Artjoms Sinkarovs {Artjoms Sinkarovs Dblpbdgxfffe}; Robert Bernecky {Robert Bernecky Dblpcfxcigd}; Sven-Bodo Scholz {Sven-Bodo Scholz Dblpbjxdieb}
+Records with rank polymorphism | Justin Slepak {Justin Slepak Dblpbedxchae}; Olin Shivers {Olin Shivers Dblpsxolinshivers}; Panagiotis Manolios {Panagiotis Manolios Dblpeaxeiii}
+Linear algebraic depth-first search | Daniele G. Spampinato {Daniele G. Spampinato Dblpjbxhede}; Upasana Sridhar {Upasana Sridhar Dblpcdbxdheb}; Tze Meng Low {Tze Meng Low Dblpddxgdhi}

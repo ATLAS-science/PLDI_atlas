@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,session,Organizers,,,,rpls2025.txt
+1,2025,talk,Organizing committee,Nate Foster (organizer); Jihyeok Park (organizer); Andreas Rossberg (organizer); Sukyoung Ryu (organizer),Organizers,,rpls2025.txt
+1,2025,session,Programme,,,,rpls2025.txt
+1,2025,talk,Programming Languages Must Have Formal Semantics. Period.,Xiaohong Chen,Programme,,rpls2025.txt
+1,2025,talk,Lightweight Semantics Engineering with Redex,Matthew Flatt,Programme,,rpls2025.txt
+1,2025,talk,"SpecTec, a Single Source of Truth",Sukyoung Ryu,Programme,,rpls2025.txt
+1,2025,talk,Trusted JavaScript Language Environments with ESMeta,Jihyeok Park,Programme,,rpls2025.txt
+1,2025,talk,The Software Supporting the JavaScript Language Specification,Michael Ficarra,Programme,,rpls2025.txt
+1,2025,talk,Lightweight Hypervisor Verification: Putting the Hardware Burger on a Diet,Nate Foster,Programme,,rpls2025.txt
+1,2025,talk,P4-Based Automated Reasoning (P4-BAR) using Symbolic Execution at Google,Jonathan DiLorenzo,Programme,,rpls2025.txt
+1,2025,talk,Verification of WebAssembly Features,Philippa Gardner; Conrad Watt,Programme,,rpls2025.txt
+1,2025,talk,MiniRust: A Core Language for Specifying Rust,Ralf Jung,Programme,,rpls2025.txt
+1,2025,talk,Production Language Specification - Requirements for Multiple Usages,Peter Sewell,Programme,,rpls2025.txt
+1,2025,panel,Mechanized Specifications for Real-World Programming Languages,Sukyoung Ryu (moderator); Xiaohong Chen; Jonathan DiLorenzo; Michael Ficarra; Ralf Jung,Programme,,rpls2025.txt

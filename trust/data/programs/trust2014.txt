@@ -1,0 +1,11 @@
+# TRUST 2014 (1st TRUST), held with PLDI 2014
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Grigori Fursin {Grigori Fursin Dblpgbxcjia} [organizer]; Bruce R. Childers {Bruce R. Childers Dblpaaxjb} [organizer]; Alex K. Jones {Alex K. Jones Dblpjxakjones} [organizer]; Daniel Mossé {Daniel Mossé Dblpmxdanielmosse} [organizer]
+@session Papers | 
+CARE, the comprehensive archiver for reproducible execution | Yves Janin {Yves Janin Dblpbcjxhhbd}; Cédric Vincent {Cédric Vincent Dblpbgcxjhaf}; Rémi Duraffort {Rémi Duraffort Dblpbgcxjhci}
+Software in reproducible research: advice and best practice collected from experiences at the collaborations workshop | Shoaib Sufi {Shoaib Sufi Dblpidxecjh}; Neil P. Chue Hong {Neil P. Chue Hong Dblphexddbj}; Simon Hettrick {Simon Hettrick Dblpbecxefda}; Mario Antonioletti {Mario Antonioletti Dblpbbxdfij}; Stephen Crouch {Stephen Crouch Dblpagxbbh}; Alexander Hay {Alexander Hay Dblpbgaxjgcj}; Devasena Inupakutika {Devasena Inupakutika Dblpbgcxjhcf}; Mike Jackson {Mike Jackson Dblpjxmikejacksond}; Aleksandra Pawlik {Aleksandra Pawlik Dblpbbjxaehc}; Giacomo Peru {Giacomo Peru Dblpbgcxjhce}; John Robinson {John Robinson Dblpbfxdaba}; Les Carr {Les Carr Dblpcxlescarr}; David De Roure {David De Roure Dblplxddroure}; Carole A. Goble {Carole A. Goble Dblpgxcaroleagoble}; Mark Parsons {Mark Parsons Dblpjgxdade}
+Academia 2.0: removing the publisher middle-man while retaining impact | Raphael Poss {Raphael Poss Dblpbfxfdhh}; Sebastian Altmeyer {Sebastian Altmeyer Dblpgcxdgfe}; Mark Thompson {Mark Thompson Dblpbfxeche}; Rob Jelier {Rob Jelier Dblpabxfecf}
+Falsifiability of network security research: the good, the bad, and the ugly | Dennis Gamayunov {Dennis Gamayunov Dblpbdbxbbge}
+Community-driven reviewing and validation of publications | Grigori Fursin {Grigori Fursin Dblpgbxcjia}; Christophe Dubach {Christophe Dubach Dblpfexeaea}

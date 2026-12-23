@@ -1,0 +1,16 @@
+# OM 2001, held with PLDI 2001
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Rastislav Bodík {Rastislav Bodík Dblpcaxbifi} [organizer]; Vugranam C. Sreedhar {Vugranam C. Sreedhar Dblpsxvugranamcsreedhar} [organizer]
+@session Papers | 
+Stuck in the Middle: Challenges and Trends in Optimizing Middleware | Daniel M. Yellin {Daniel M. Yellin Dblpfdxdccd}
+Optimizing Component Interaction | Karin Högstedt {Karin Högstedt Dblpbhxgbhc}; Doug Kimelman {Doug Kimelman Dblpjcxgfbe}; Nan Wang {Nan Wang Dblpwxnanwang}
+Using Cohort Scheduling to Enhance Server Performance (Extended Abstract) | James R. Larus {James R. Larus Dblplxjamesrlarus}; Michael Parkes {Michael Parkes Dblpfaxeeja}
+Middleware For Building Adaptive Systems Via Configuration | Sanjai Narain {Sanjai Narain Dblpjexiii}; Ravichander Vaidyanathan {Ravichander Vaidyanathan Dblpidxcaid}; Stanley Moyer {Stanley Moyer Dblpibxbbcj}; William Stephens {William Stephens Dblpihxceci}; Kirthika Parmeswaran {Kirthika Parmeswaran Dblpejxgaad}; Abdul-Rahim Shareef {Abdul-Rahim Shareef Dblpgcxgfaj}
+Designing and Optimizing a Scalable CORBA Notification Service | Pradeep Gore {Pradeep Gore Dblpjfxcifa}; Ron Cytron {Ron Cytron Dblpcxrcytron}; Douglas C. Schmidt {Douglas C. Schmidt Dblpsxdouglascschmidt}; Carlos O'Ryan {Carlos O'Ryan Dblpiexdaba}
+Issues in the Design of Adaptive Middleware Load Balancing | Ossama Othman {Ossama Othman Dblpehxe}; Douglas C. Schmidt {Douglas C. Schmidt Dblpsxdouglascschmidt}
+Evaluating and Optimizing Thread Pool Strategies for Real-Time CORBA | Irfan Pyarali {Irfan Pyarali Dblpfaxfje}; Marina Spivak {Marina Spivak Dblpbixhcg}; Ron Cytron {Ron Cytron Dblpcxrcytron}; Douglas C. Schmidt {Douglas C. Schmidt Dblpsxdouglascschmidt}
+Designing an Efficient and Scalable Server-side Asynchrony Model for CORBA | Darrell Brunsch {Darrell Brunsch Dblpijxdeeb}; Carlos O'Ryan {Carlos O'Ryan Dblpiexdaba}; Douglas C. Schmidt {Douglas C. Schmidt Dblpsxdouglascschmidt}
+Integration of QoS-Enabled Distributed Object Computing Middleware for Developing Next-Generation Distributed Application | Yamuna Krishnamurthy {Yamuna Krishnamurthy Dblphhxdjja}; Vishal Kachroo {Vishal Kachroo Dblpjbxdegf}; David A. Karr {David A. Karr Dblpfgxdddd}; Craig Rodrigues {Craig Rodrigues Dblpcjxdhhb}; Douglas C. Schmidt {Douglas C. Schmidt Dblpsxdouglascschmidt}
+Language and Compiler Support for Adaptive Distributed Applications | Vikram S. Adve {Vikram S. Adve Dblphixeedi}; Vinh Vi Lam {Vinh Vi Lam Dblpcfxbfbc}; Brian Ensink {Brian Ensink Dblpcbxciae}

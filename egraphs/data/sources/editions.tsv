@@ -1,0 +1,7 @@
+# One row per edition of EGRAPHS. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2022	1	pldi	June 14, 2022	San Diego, CA, USA	https://pldi22.sigplan.org/home/egraphs-2022
+2	2023	2	pldi	June 18, 2023	Orlando, FL, USA	https://pldi23.sigplan.org/home/egraphs-2023
+3	2024	3	pldi	June 24, 2024	Copenhagen, Denmark	https://pldi24.sigplan.org/home/egraphs-2024
+4	2025	4	pldi	June 17, 2025	Seoul, South Korea	https://pldi25.sigplan.org/home/egraphs-2025
+5	2026	5	pldi	June 15, 2026	Boulder, CO, USA	https://pldi26.sigplan.org/home/egraphs-2026

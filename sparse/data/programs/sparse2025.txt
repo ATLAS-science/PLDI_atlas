@@ -1,0 +1,23 @@
+# Sparse 2025, held with PLDI 2025
+# source: https://pldi25.sigplan.org/home/sparse-2025 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Saman Amarasinghe {Saman Amarasinghe Dblpebaxbefa} [organizer]; Gilbert Louis Bernstein {Gilbert Louis Bernstein Dblpbdcxdjah} [organizer]; Fredrik Kjolstad {Fredrik Kjolstad Dblpgaxjgfg} [organizer]; Amir Shaikhha {Amir Shaikhha Dblpbedxgbig} [organizer]
+@session Programme | 
+@talk Insum: Sparse GPU Kernels Simplified and Optimized with Indirect Einsums | Saman Amarasinghe {Saman Amarasinghe Dblpebaxbefa}
+@talk Intelligent Auto-Tuning for High-Performance Sparse Tensor Algebra | Jiajia Li {Jiajia Li Dblpijxjadcyb}
+@talk Loop Fusion in Matrix Multiplications with Sparse Dependence | Kazem Cheshmi {Kazem Cheshmi Dblpbdjxidbi}
+@panel Panel 1 | Saman Amarasinghe {Saman Amarasinghe Dblpebaxbefa}; Kazem Cheshmi {Kazem Cheshmi Dblpbdjxidbi}; Jiajia Li {Jiajia Li Dblpijxjadcyb}
+@talk Optimizations and abstractions for sparse machine learning | Charith Mendis {Charith Mendis Dblpbgdxdbhf}
+@talk Distributed Sparse Computing with Legate Sparse | Rohan Yadav {Rohan Yadav Dblpcedxbgge}
+@talk Optimizing Recursive Sparse Computations | Amir Shaikhha {Amir Shaikhha Dblpbedxgbig}
+@panel Panel 2 | Charith Mendis {Charith Mendis Dblpbgdxdbhf}; Rohan Yadav {Rohan Yadav Dblpcedxbgge}; Amir Shaikhha {Amir Shaikhha Dblpbedxgbig}
+@talk PyData/Sparse & Finch: extending sparse computing in the Python ecosystem | Hameer Abbasi {Hameer Abbasi Dblpbgexfhaf}; Mateusz Sokol {Mateusz Sokol Dblpdccxiifd}
+@talk Compiling and Compressing Structured Tensors | Emilien Bauer {Emilien Bauer Dblpdfixgfhb}
+@talk Sparsity-Aware Autoscheduling for Numpy with Finch and Galley | Willow Ahrens {Willow Ahrens Dblpdcjxfejh}
+@panel Panel 3 | Hameer Abbasi {Hameer Abbasi Dblpbgexfhaf}; Emilien Bauer {Emilien Bauer Dblpdfixgfhb}; Willow Ahrens {Willow Ahrens Dblpdcjxfejh}; Mateusz Sokol {Mateusz Sokol Dblpdccxiifd}
+@talk Hyperreal Specifications for Continuous Sparse Data Computations | Vladimir Gladshtein {Vladimir Gladshtein Dblpdhcxdfcg}
+@talk Quantum Simulation with Sparse Tensors | Meisam Tarabkhah {Meisam Tarabkhah Dblpdjhxghjf}
+@talk Sparse Computing Drives Energy-Efficient Computation for Artificial Intelligence | Guohao Dai {Guohao Dai Dblpbehxbeha}
+@panel Panel 4 | Meisam Tarabkhah {Meisam Tarabkhah Dblpdjhxghjf}; Vladimir Gladshtein {Vladimir Gladshtein Dblpdhcxdfcg}; Guohao Dai {Guohao Dai Dblpbehxbeha}

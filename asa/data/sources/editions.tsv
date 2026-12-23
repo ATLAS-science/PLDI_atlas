@@ -1,0 +1,4 @@
+# One row per edition of ASA. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2022	0	pldi	June 14, 2022	San Diego, CA, USA	https://pldi22.sigplan.org/home/asa-2022
+2	2023	0	pldi	June 17, 2023	Orlando, FL, USA	https://pldi23.sigplan.org/home/asa-2023

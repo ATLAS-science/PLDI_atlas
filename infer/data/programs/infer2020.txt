@@ -1,0 +1,14 @@
+# Infer 2020 (1st Infer), held with PLDI 2020
+# source: https://pldi20.sigplan.org/home/infer2020 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Jules Villard {Jules Villard Dblphjxgdhg} [organizer]; Dulma Churchill {Dulma Churchill Dblpedixhbhh} [organizer]; Nikos Gorogiannis {Nikos Gorogiannis Dblpigxefdf} [organizer]; Ezgi Çiçek {Ezgi Çiçek Dblpbgaxhhci} [organizer]
+@session Programme | 
+@invited Inferring things on Ada code | Boris Yakobowski {Boris Yakobowski Dblpibxdfdi}
+@talk Static Performance Analysis | Ezgi Çiçek {Ezgi Çiçek Dblpbgaxhhci}
+@talk Plugins for Detecting Deadlocks and Atomicity Violation and Performance Analysis | Tomas Fiedor {Tomas Fiedor Dblpbfhxibeh}; Dominik Harmim {Dominik Harmim Dblpdcdxhhee}; Vladimir Marcin {Vladimir Marcin Dblpdcdxiehj}; Ondřej Pavela; Adam Rogalewicz {Adam Rogalewicz Dblpihxcjeg}; Tomáš Vojnar {Tomáš Vojnar Dblpfbxfdd}
+@invited Concise Explanations in Static Analysis Driven Code Reviews | Pavle Subotic {Pavle Subotic Dblpbcexijha}
+@talk Infer#: An Automatic Bug Detector on .NET Programs | Shao Kun Deng {Shao Kun Deng Dblpcgfxgdid}; Matthew Jin {Matthew Jin Dblpiexgbad}; Xiaoyu Liu {Xiaoyu Liu Dblphixgbjf}; Xin Shi {Xin Shi Dblphaxebbf}; Neel Sundaresan {Neel Sundaresan Dblpsxneelsundaresan}
+@invited Experimenting with Infer at Scale | Stephen Magill {Stephen Magill Dblpdaxfdga}
+@panel Infer team Q&A | Dulma Churchill {Dulma Churchill Dblpedixhbhh}; Ezgi Çiçek {Ezgi Çiçek Dblpbgaxhhci}; Nikos Gorogiannis {Nikos Gorogiannis Dblpigxefdf}; Jules Villard {Jules Villard Dblphjxgdhg}

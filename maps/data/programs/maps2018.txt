@@ -1,0 +1,14 @@
+# MAPS 2018 (2nd MAPS), held with PLDI 2018
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Justin Gottschlich {Justin Gottschlich Dblpfgxcabd} [organizer]; Alvin Cheung {Alvin Cheung Dblpbgxejbf} [organizer]
+@session Papers | 
+Ariadne: analysis for machine learning programs | Julian Dolby {Julian Dolby Dblpaixhaci}; Avraham Shinnar {Avraham Shinnar Dblpbcxfajg}; Allison Allain {Allison Allain Dblpccaxdbjg}; Jenna M. Reinen {Jenna M. Reinen Dblpcidxcdde}
+Clone-hunter: accelerated bound checks elimination via binary code clone detection | Hongfa Xue {Hongfa Xue Dblpbjjxijjc}; Guru Venkataramani {Guru Venkataramani Dblpgcxeaej}; Tian Lan {Tian Lan Dblpdbxidyb}
+Obfuscation resilient search through executable classification | Fang-Hsiang Su {Fang-Hsiang Su Dblpbdxbaegj}; Jonathan Bell {Jonathan Bell Dblpiexbicgyb}; Gail E. Kaiser {Gail E. Kaiser Dblpkxgailekaiser}; Baishakhi Ray {Baishakhi Ray Dblphexbjgj}
+Retrieval on source code: a neural code search | Saksham Sachdev {Saksham Sachdev Dblpccaxhfbj}; Hongyu Li {Hongyu Li Dblphcxcgdj}; Sifei Luan {Sifei Luan Dblpccaxheeb}; Seohyun Kim {Seohyun Kim Dblpbiexadbeyb}; Koushik Sen {Koushik Sen Dblpaexebi}; Satish Chandra {Satish Chandra Dblpcxsatishchandra}
+Diesel: DSL for linear algebra and neural net computations on GPUs | Venmugil Elango {Venmugil Elango Dblpbeaxhcae}; Norm Rubin {Norm Rubin Dblpghxhfe}; Mahesh Ravishankar {Mahesh Ravishankar Dblpbfxjaid}; Hariharan Sandanagobalane {Hariharan Sandanagobalane Dblphaxdcjb}; Vinod Grover {Vinod Grover Dblpihxchfd}
+A design proposal for Gen: probabilistic programming with fast custom inference via code generation | Marco F. Cusumano-Towner {Marco F. Cusumano-Towner Dblpbicxbjhc}; Vikash K. Mansinghka {Vikash K. Mansinghka Dblpcdxbhdb}
+Relay: a new IR for machine learning frameworks | Jared Roesch {Jared Roesch Dblpbebxbhhj}; Steven Lyubomirsky {Steven Lyubomirsky Dblpcafxhahe}; Logan Weber {Logan Weber Dblpccaxhffe}; Josh Pollock {Josh Pollock Dblpccaxhghb}; Marisa Kirisame {Marisa Kirisame Dblpccaxhehd}; Tianqi Chen {Tianqi Chen Dblpjexiacdyb}; Zachary Tatlock {Zachary Tatlock Dblpcexciii}
+The three pillars of machine programming | Justin Gottschlich {Justin Gottschlich Dblpfgxcabd}; Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj}; Nesime Tatbul {Nesime Tatbul Dblptxnesimetatbul}; Michael Carbin {Michael Carbin Dblpahxdbbj}; Martin C. Rinard {Martin C. Rinard Dblprxmartincrinard}; Regina Barzilay {Regina Barzilay Dblpbxreginabarzilay}; Saman P. Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}; Joshua B. Tenenbaum {Joshua B. Tenenbaum Dblptxjoshuabtenenbaum}; Tim Mattson {Tim Mattson Dblpfgxhje}

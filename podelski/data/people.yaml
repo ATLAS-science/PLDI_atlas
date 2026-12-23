@@ -1,0 +1,25 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:andreas-podelski-dblppxapodelski, dblp: "p/APodelski"}
+  - {id: name:andrey-rybalchenko-dblprxandreyrybalchenko, dblp: "r/AndreyRybalchenko"}
+  - {id: name:byron-cook-dblpdgxbbd, dblp: "36/113"}
+  - {id: name:dirk-beyer-dblpbxdirkbeyerb, dblp: "b/DirkBeyer1"}
+  - {id: name:ernst-rudiger-olderog-dblpoxernstrudigerolderog, dblp: "o/ErnstRudigerOlderog"}
+  - {id: name:jens-palsberg-dblppxjpalsberg, dblp: "p/JPalsberg"}
+  - {id: name:jochen-hoenicke-dblphjxdcgf, dblp: "79/3265"}
+  - {id: name:lenore-zuck-dblpzxldzuck, dblp: "z/LDZuck"}
+  - {id: name:martin-schaf-dblpebxhfag, dblp: "41/7506"}
+  - {id: name:natarajan-shankar-dblpddxbgcd, dblp: "33/1623"}
+  - {id: name:rupak-majumdar-dblphbxbjib, dblp: "71/1981"}
+  - {id: name:thomas-ball-dblpcjgxbfheyb, dblp: "296/1574-1"}
+  - {id: name:thomas-wies-dblpcdxfdji, dblp: "23/5398"}

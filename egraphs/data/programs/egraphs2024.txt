@@ -1,0 +1,21 @@
+# EGRAPHS 2024 (3rd EGRAPHS), held with PLDI 2024
+# source: https://pldi24.sigplan.org/home/egraphs-2024 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Max Willsey {Max Willsey Dblpbjexcieg} [organizer]
+@session Programme | 
+@talk E-graphs and Automated Reasoning: Looking back to look forward | Philip Zucker {Philip Zucker Dblpcijxgdeh}
+@talk Equivalence Hypergraphs: E-Graphs for Monoidal Theories | Aleksei Tiurin {Aleksei Tiurin Dblpdiaxgcbd}; Chris Barrett {Chris Barrett Dblphhxdabe}; Dan Ghica {Dan Ghica Dblpcehxijcj}
+@talk Slotted E-Graphs | Rudi Schneider {Rudi Schneider Dblpebcxfgia}; Thomas Koehler {Thomas Koehler Dblpajxbcibyf}; Michel Steuwer {Michel Steuwer Dblpdfxbabab}
+@talk Towards Relational Contextual Equality Saturation | Tyler Hou {Tyler Hou Dblpdejxhgjj}; Shadaj Laddad {Shadaj Laddad Dblpciaxidba}; Joseph M. Hellerstein {Joseph M. Hellerstein Dblphxjosephmhellerstein}
+@talk Performant Dynamically Typed E-Graphs in Pure Julia | Alessandro Cheli {Alessandro Cheli Dblpcifxeicf}; Niklas Heim {Niklas Heim Dblpceixhejc}
+@talk EGSTRA: E-Graph-Based Strategy for Test Suite Reduction and Abstraction | Sabrina Reis {Sabrina Reis Dblpdbcxehjb}; Matthew Sottile {Matthew Sottile Dblpeecxifbj}
+@talk Powered by Less: Low Power Circuit Synthesis | Samuel Coward {Samuel Coward Dblpchdxgacg}; Theo Drane {Theo Drane Dblpcdxbajfe}; Emiliano Morini {Emiliano Morini Dblpbcbxfeah}; George A. Constantinides {George A. Constantinides Dblpdixbjgg}
+@talk Algorithm-Aware Hardware Optimization using E-Graph Rewriting: how should we marry software and hardware? | Jianyi Cheng {Jianyi Cheng Dblpbjaxhhif}; Samuel Coward {Samuel Coward Dblpchdxgacg}; Rafael Barbalho {Rafael Barbalho Dblpdfexjbej}; Theo Drane {Theo Drane Dblpcdxbajfe}
+@talk Loop Saturation for Scalable High-Level Synthesis | Camille Bossut {Camille Bossut Dblpdiaxjhci}; Qirun Zhang {Qirun Zhang Dblpbixifcd}; Cong Hao {Cong Hao Dblpbcjxcafj}
+@talk SpEQ: Translation of Sparse Codes using Equivalences | Avery Laird {Avery Laird Dblpcbixffei}; Bangtian Liu {Bangtian Liu Dblpbgfxefeg}; Nikolaj Bjørner {Nikolaj Bjørner Dblpfbxjbc}; Maryam Mehri Dehnavi {Maryam Mehri Dehnavi Dblpbdcxiijb}
+@talk Automated Proof Generation for Associative and Distributive Rewriting with E-Graphs | Adrian Lehmann {Adrian Lehmann Dblpdcaxffjd}; Ben Caldwell {Ben Caldwell Dblpbhgxcfac}; John Reppy {John Reppy Dblprxjohnhreppy}; Robert Rand {Robert Rand Dblpffxbadfj}
+@talk superVer: Verifying Probabilistic Independence of Systems of Expressions using Equality Saturation | Alexander Treff {Alexander Treff Dblpcbixhfdh}; Pajam Pauls {Pajam Pauls Dblpebbxffec}; Maximilian Orlt {Maximilian Orlt Dblpcgfxjbdi}; Marc Gourjon {Marc Gourjon Dblpcgfxiich}
+@talk Bridging Syntax and Semantics of Lean Expressions in E-Graphs | Marcus Rossel {Marcus Rossel Dblpdhhxhfah}; Andrés Goens {Andrés Goens Dblpbeexegdb}
+@talk Disequalities in E-Graphs: An Experiment | George Zakhour {George Zakhour Dblpdfexbegb}; Pascal Weisenburger {Pascal Weisenburger Dblpbiixbjef}; Guido Salvaneschi {Guido Salvaneschi Dblpbexhjbf}

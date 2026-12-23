@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,session,Organizers,,,,podelski2024.txt
+1,2024,talk,Organizing committee,Thomas Wies (organizer); Martin Schäf (organizer); Andrey Rybalchenko (organizer),Organizers,,podelski2024.txt
+1,2024,session,Programme,,,,podelski2024.txt
+1,2024,talk,"Abstract Interpretation, Software Model Checking, and Beyond - A Celebration of the Work of Andreas Podelski",Thomas Ball,Programme,,podelski2024.txt
+1,2024,talk,"Find, Use, and Conserve Tools for Formal Methods",Dirk Beyer,Programme,,podelski2024.txt
+1,2024,talk,Session Types for People who Love Automata,Thomas Wies,Programme,,podelski2024.txt
+1,2024,talk,Concurrent ∀∃-Hyperproperties,Ernst-Rüdiger Olderog,Programme,,podelski2024.txt
+1,2024,talk,Optimal Quantum Programs,Jens Palsberg,Programme,,podelski2024.txt
+1,2024,talk,Model Checking Distributed Software Systems,Rupak Majumdar,Programme,,podelski2024.txt
+1,2024,talk,Liveness to Safety for Distributed Systems,Lenore Zuck,Programme,,podelski2024.txt
+1,2024,talk,On the Power of Temporal Prophecy,Jochen Hoenicke,Programme,,podelski2024.txt
+1,2024,talk,Reasoning About Hilbert's Choice Operator in SMT,Byron Cook,Programme,,podelski2024.txt
+1,2024,talk,Living inside a Theorem Proving Universe,Natarajan Shankar,Programme,,podelski2024.txt
+1,2024,talk,Closing Remarks,Andreas Podelski,Programme,,podelski2024.txt

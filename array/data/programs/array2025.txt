@@ -1,0 +1,15 @@
+# ARRAY 2025 (11th ARRAY), held with PLDI 2025
+# source: https://pldi25.sigplan.org/home/ARRAY-2025; https://dblp.org/db/conf/array/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Sven-Bodo Scholz {Sven-Bodo Scholz Dblpbjxdieb} [organizer]; Artjoms Šinkarovs {Artjoms Sinkarovs Dblpbdgxfffe} [organizer]
+@session Programme | 
+@keynote Efficient array (and data) processing by leveraging structure | Amir Shaikhha {Amir Shaikhha Dblpbedxgbig}
+@talk (De/Re)-Composition of Array Computations via Multi-Dimensional Homomorphisms | Ari Rasch {Ari Rasch Dblpcaexhbaf}; Richard Schulze {Richard Schulze Dblpcdgxdacj}
+@talk An MDH-Based DSL for Array Computations | Richard Schulze {Richard Schulze Dblpcdgxdacj}; Ari Rasch {Ari Rasch Dblpcaexhbaf}
+@talk Kuiper: verified and efficient GPU programming | Guido Martínez {Guido Martínez Dblpbifxagfh}; Jonáš Fiala {Jonáš Fiala Dblpdcaxhhhh}; Abhinav Jangda {Abhinav Jangda Dblpbgixidba}; Angelica Moreira {Angelica Moreira Dblpecaxhfff}; Nikhil Swamy {Nikhil Swamy Dblpbbxffgi}; Tyler Sorensen {Tyler Sorensen Dblpeexjgahyb}
+@session Papers | 
+Structuring Arrays with Algebraic Shapes | Jakub Bachurski {Jakub Bachurski Dblpdhixeiei}; Alan Mycroft {Alan Mycroft Dblpmxalanmycroft}; Dominic Orchard {Dominic Orchard Dblpbcxhgad}
+Accelerating the Static Analysis of Neural Networks by Batch Representation of Abstract Values | Guillaume Berthelot {Guillaume Berthelot Dblpeahxddbe}; Arnault Ioualalen {Arnault Ioualalen Dblpbbixabde}; Matthieu Martel {Matthieu Martel Dblpicxdhde}
+Gate Fusion Is Map Fusion | Martin Elsman {Martin Elsman Dblpjhxcagb}; Troels Henriksen {Troels Henriksen Dblpbejxjchi}
+Array Programming on GPUs: Challenges and Opportunities | Xinyi Li {Xinyi Li Dblpbdjxecfh}; Mark Baranowski {Mark Baranowski Dblpbjcxadhb}; Harvey Dam {Harvey Dam Dblpdejxcfce}; Ganesh Gopalakrishnan {Ganesh Gopalakrishnan Dblpgxggopalakrishnan}

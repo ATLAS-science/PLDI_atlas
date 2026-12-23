@@ -1,0 +1,15 @@
+# ARRAY 2022 (8th ARRAY), held with PLDI 2022
+# source: https://pldi22.sigplan.org/home/ARRAY-2022; https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Troels Henriksen {Troels Henriksen Dblpbejxjchi} [organizer]; Tze Meng Low {Tze Meng Low Dblpddxgdhi} [organizer]
+@session Programme | 
+@talk Distributed parallel computing with Futhark | Michaël El Kharroubi {Michaël El Kharroubi Dblpdcdxbfhg}; Baptiste Coudray {Baptiste Coudray Dblpdcdxbgaj}; Orestis Malaspinas {Orestis Malaspinas Dblpgcxbadfi}
+@talk Mech: An Array Programming Language for Robots (extended abstract) | Corey Montella {Corey Montella Dblpbbgxgegg}
+@talk Probabilistic Array Programming on Galois Fields (extended abstract) | Breandan Considine {Breandan Considine Dblpcccxbhid}; Jin L. C. Guo {Jin L. C. Guo Dblphdxebffye}; Xujie Si {Xujie Si Dblpbecxieej}
+@session Papers | 
+Parallel scan as a multidimensional array problem | Artjoms Sinkarovs {Artjoms Sinkarovs Dblpbdgxfffe}; Sven-Bodo Scholz {Sven-Bodo Scholz Dblpbjxdieb}
+Distributed parallel computing with Futhark: a functional language to generate distributed parallel code | Michaël El Kharroubi {Michaël El Kharroubi Dblpdcdxbfhg}; Baptiste Coudray {Baptiste Coudray Dblpdcdxbgaj}; Orestis Malaspinas {Orestis Malaspinas Dblpgcxbadfi}
+From functional to imperative: combining destination-passing style and views | Zhitao Lin {Zhitao Lin Dblpcbbxdecf}; Christophe Dubach {Christophe Dubach Dblpfexeaea}
+Using q-learning to select the best among functionally equivalent implementations | Meggie van den Oever {Meggie van den Oever Dblpdcdxbeah}; Lauren E. Grimley {Lauren E. Grimley Dblpdcdxbgai}; Richard Michael Veras {Richard Michael Veras Dblpbbhxafif}
+Combinatory logic and combinators in array languages | Conor Hoekstra {Conor Hoekstra Dblpdcdxbgda}

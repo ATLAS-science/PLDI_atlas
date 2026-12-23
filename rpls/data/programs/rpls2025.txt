@@ -1,0 +1,18 @@
+# RPLS 2025, held with PLDI 2025
+# source: https://pldi25.sigplan.org/home/rpls-2025 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Nate Foster {Nate Foster Dblpbfxdcfd} [organizer]; Jihyeok Park {Jihyeok Park Dblpbeexecec} [organizer]; Andreas Rossberg {Andreas Rossberg Dblpjaxdecf} [organizer]; Sukyoung Ryu {Sukyoung Ryu Dblpadxchga} [organizer]
+@session Programme | 
+@talk Programming Languages Must Have Formal Semantics. Period. | Xiaohong Chen {Xiaohong Chen Dblpacxbediyc}
+@talk Lightweight Semantics Engineering with Redex | Matthew Flatt {Matthew Flatt Dblpfxmatthewflatt}
+@talk SpecTec, a Single Source of Truth | Sukyoung Ryu {Sukyoung Ryu Dblpadxchga}
+@talk Trusted JavaScript Language Environments with ESMeta | Jihyeok Park {Jihyeok Park Dblpbeexecec}
+@talk The Software Supporting the JavaScript Language Specification | Michael Ficarra
+@talk Lightweight Hypervisor Verification: Putting the Hardware Burger on a Diet | Nate Foster {Nate Foster Dblpbfxdcfd}
+@talk P4-Based Automated Reasoning (P4-BAR) using Symbolic Execution at Google | Jonathan DiLorenzo {Jonathan DiLorenzo Dblpbchxdbae}
+@talk Verification of WebAssembly Features | Philippa Gardner {Philippa Gardner Dblpgxphilippagardner}; Conrad Watt {Conrad Watt Dblpbgfxciab}
+@talk MiniRust: A Core Language for Specifying Rust | Ralf Jung {Ralf Jung Dblpfexeeidyc}
+@talk Production Language Specification - Requirements for Multiple Usages | Peter Sewell {Peter Sewell Dblphexbif}
+@panel Mechanized Specifications for Real-World Programming Languages | Sukyoung Ryu {Sukyoung Ryu Dblpadxchga} [moderator]; Xiaohong Chen {Xiaohong Chen Dblpacxbediyc}; Jonathan DiLorenzo {Jonathan DiLorenzo Dblpbchxdbae}; Michael Ficarra; Ralf Jung {Ralf Jung Dblpfexeeidyc}

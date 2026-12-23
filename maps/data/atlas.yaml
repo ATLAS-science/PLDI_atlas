@@ -1,0 +1,23 @@
+# Settings of the MAPS (MAPL) atlas. It has no repository of its own: it lives in the folder maps/ of the PLDI atlas,
+# and its page is docs/maps/ (build: ATLAS_SUB=maps).
+id: maps
+short: "MAPS (MAPL)"
+name: "International Symposium on Machine Programming"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/PLDI_atlas
+site: https://atlas-science.github.io/PLDI_atlas/maps/
+intro: >-
+  Every circle is a person who took part in MAPS (MAPL), the International Symposium on Machine Programming:
+  a workshop on machine programming: computers that learn to write and to improve programs; until 2020 it was MAPL, the Workshop on Machine Learning and Programming Languages.
+  It met with PLDI every year from 2017 to 2022.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers and the names of the chairs come from dblp (https://dblp.org/db/conf/pldi/), the talks and other organizers from the pages of the workshop.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the invited talks of 2017 to 2019.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

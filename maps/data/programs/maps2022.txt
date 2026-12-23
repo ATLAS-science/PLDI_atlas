@@ -1,0 +1,19 @@
+# MAPS 2022 (6th MAPS), held with PLDI 2022
+# source: https://pldi22.sigplan.org/home/maps-2022; https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Swarat Chaudhuri {Swarat Chaudhuri Dblpdhxgbaa} [organizer]; Justin Gottschlich {Justin Gottschlich Dblpfgxcabd} [organizer]; Charles Sutton {Charles Sutton Dblpfjxfihj} [organizer]; Jesmin Jahan Tithi {Jesmin Jahan Tithi Dblpbcjxfehh} [organizer]
+@session Programme | 
+@keynote Competitive Programming with AlphaCode | Yujia Li
+@keynote Improving Software Reliability using Machine Learning | Baishakhi Ray {Baishakhi Ray Dblphexbjgj}
+@keynote Can Transformers Code? | Łukasz Kaiser {Łukasz Kaiser Dblpdjxbhgc}
+@keynote Unsupervised Program Synthesis: Hierarchy and Perception | Kevin Ellis {Kevin Ellis Dblpbfaxfjfb}
+@session Papers | 
+A systematic evaluation of large language models of code | Frank F. Xu {Frank F. Xu Dblpbjaxefbj}; Uri Alon {Uri Alon Dblpeaxccfhyc}; Graham Neubig {Graham Neubig Dblpadxibff}; Vincent Josua Hellendoorn {Vincent Josua Hellendoorn Dblpbgexfhfb}
+A graph neural network-based performance model for deep learning applications | Shikhar Singh {Shikhar Singh Dblpcejxijhj}; James Hegarty {James Hegarty Dblpaaxiajb}; Hugh Leather {Hugh Leather Dblpehxffdf}; Benoit Steiner {Benoit Steiner Dblpbhhxjdhh}
+Productivity assessment of neural code completion | Albert Ziegler {Albert Ziegler Dblpgbxgah}; Eirini Kalliamvakou {Eirini Kalliamvakou Dblpchxbffh}; X. Alice Li {X. Alice Li Dblpciaxfifh}; Andrew Rice {Andrew Rice Dblpicxidaf}; Devon Rifkin {Devon Rifkin Dblpbgdxbfee}; Shawn Simister {Shawn Simister Dblpdcaxdgag}; Ganesh Sittampalam {Ganesh Sittampalam Dblpbaxfgjj}; Edward Aftandilian {Edward Aftandilian Dblpjixfcec}
+From perception to programs: regularize, overparameterize, and amortize | Hao Tang {Hao Tang Dblpahxfhfbyi}; Kevin Ellis {Kevin Ellis Dblpbfaxfjfb}
+Predictive synthesis of API-centric code | Daye Nam {Daye Nam Dblpcahxhbhc}; Baishakhi Ray {Baishakhi Ray Dblphexbjgj}; Seohyun Kim {Seohyun Kim Dblpbiexadbeyb}; Xianshan Qu {Xianshan Qu Dblpcacxdbag}; Satish Chandra {Satish Chandra Dblpcxsatishchandra}
+ExeBench: an ML-scale dataset of executable C functions | Jordi Armengol-Estapé {Jordi Armengol-Estapé Dblpcgdxchaa}; Jackson Woodruff {Jackson Woodruff Dblpcfdxhfej}; Alexander Brauckmann {Alexander Brauckmann Dblpcfjxdehb}; José Wesley de Souza Magalhães {José Wesley de Souza Magalhães Dblpcfaxddhh}; Michael F. P. O'Boyle {Michael F. P. O'Boyle Dblpahxfcb}
+Automatically debugging AutoML pipelines using maro: ML automated remediation oracle | Julian Dolby {Julian Dolby Dblpaixhaci}; Jason Tsay {Jason Tsay Dblpddxfhce}; Martin Hirzel {Martin Hirzel Dblpdexgedb}
+Syntax-guided program reduction for understanding neural code intelligence models | Md. Rafiqul Islam Rabin {Md. Rafiqul Islam Rabin Dblpccbxdjdc}; Aftab Hussain {Aftab Hussain Dblpcfxbeihyb}; Mohammad Amin Alipour {Mohammad Amin Alipour Dblpdgxddbh}

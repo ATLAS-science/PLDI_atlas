@@ -39,6 +39,7 @@ The meetings of 1979-2026. The exact numbers of the current build are in [`data/
   for 1994-1996, 2000, 2002-2006 and 2009-2026; only the tutorials for 2007.
   For 2005, 2006, 2009, 2010 and 2013 the names and chairs of the sessions are known, but which paper belongs to which
   session was worked out from the order and the titles of the papers. The files of these years say so.
+- **Workshops** with organizers of their own are atlases of their own: see [WORKSHOPS.md](WORKSHOPS.md).
 
 ## Where the data come from
 

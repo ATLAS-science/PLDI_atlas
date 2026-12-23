@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,session,Organizers,,,,ctsta2023.txt
+1,2023,talk,Organizing committee,Saman Amarasinghe (organizer); Fredrik Kjolstad (organizer); Michelle Strout (organizer),Organizers,,ctsta2023.txt
+1,2023,session,Programme,,,,ctsta2023.txt
+1,2023,talk,Software and Hardware for Sparse ML,Fredrik Kjolstad,Programme,,ctsta2023.txt
+1,2023,talk,Integrating Data Layout into Compilers and Code Generators,Mary Hall,Programme,,ctsta2023.txt
+1,2023,talk,Tackling the challenges of high-performance graph analytics at compiler level,Gokcen Kestor,Programme,,ctsta2023.txt
+1,2023,talk,Challenges and Opportunities for Sparse Compilers in LLM,Zihao Ye,Programme,,ctsta2023.txt
+1,2023,talk,The Sparse Abstract Machine,Olivia Hsu,Programme,,ctsta2023.txt
+1,2023,talk,TeAAL: A Declarative Framework for Modeling Sparse Tensor Accelerators,Nandeeka Nayak,Programme,,ctsta2023.txt
+1,2023,talk,Accelerating Sparse Matrix Computations with Code Specialization,Maryam Mehri Dehnavi,Programme,,ctsta2023.txt
+1,2023,talk,A General Distributed Framework for Contraction of a Sparse Tensor with a Tensor Network,Raghavendra Kanakagiri,Programme,,ctsta2023.txt
+1,2023,talk,Automatic Differentiation for Sparse Tensors,Amir Shaikhha,Programme,,ctsta2023.txt
+1,2023,talk,Compiler Support for Structured Data,Saman Amarasinghe,Programme,,ctsta2023.txt
+1,2023,talk,Learning workload-aware cost model for sparse tensor program,Jaeyeon Won,Programme,,ctsta2023.txt
+1,2023,talk,Autoscheduling for Sparse Tensor Contraction,Kirshanthan Sundararajah,Programme,,ctsta2023.txt
+1,2023,talk,Fantastic Sparse Masks and Where to Find Them,Shiwei Liu,Programme,,ctsta2023.txt
+1,2023,talk,Moving the MLIR Sparse Compilation Pipeline into Production,Aart Bik; Peiming Liu,Programme,,ctsta2023.txt

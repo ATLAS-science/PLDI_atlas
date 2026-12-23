@@ -1,0 +1,48 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,session,Organizers,,,,infer2020.txt
+1,2020,talk,Organizing committee,Jules Villard (organizer); Dulma Churchill (organizer); Nikos Gorogiannis (organizer); Ezgi Çiçek (organizer),Organizers,,infer2020.txt
+1,2020,session,Programme,,,,infer2020.txt
+1,2020,invited,Inferring things on Ada code,Boris Yakobowski,Programme,,infer2020.txt
+1,2020,talk,Static Performance Analysis,Ezgi Çiçek,Programme,,infer2020.txt
+1,2020,talk,Plugins for Detecting Deadlocks and Atomicity Violation and Performance Analysis,Tomas Fiedor; Dominik Harmim; Vladimir Marcin; Ondřej Pavela; Adam Rogalewicz; Tomáš Vojnar,Programme,,infer2020.txt
+1,2020,invited,Concise Explanations in Static Analysis Driven Code Reviews,Pavle Subotic,Programme,,infer2020.txt
+1,2020,talk,Infer#: An Automatic Bug Detector on .NET Programs,Shao Kun Deng; Matthew Jin; Xiaoyu Liu; Xin Shi; Neel Sundaresan,Programme,,infer2020.txt
+1,2020,invited,Experimenting with Infer at Scale,Stephen Magill,Programme,,infer2020.txt
+1,2020,panel,Infer team Q&A,Dulma Churchill; Ezgi Çiçek; Nikos Gorogiannis; Jules Villard,Programme,,infer2020.txt
+2,2021,session,Organizers,,,,infer2021.txt
+2,2021,talk,Organizing committee,Jules Villard (organizer); Dino Distefano (organizer); Ezgi Çiçek (organizer),Organizers,,infer2021.txt
+2,2021,session,Programme,,,,infer2021.txt
+2,2021,talk,Journey to null safety for Java at Facebook. An experience report.,Artem Pianykh; Mitya Lyubarskiy,Programme,,infer2021.txt
+2,2021,talk,Classifying and Prioritizing Facebook Infer's Warnings,Sofia Reis; João Francisco Roberto Martins; João F. Ferreira; Rui Abreu,Programme,,infer2021.txt
+2,2021,talk,Compositional checking of safety temporal properties,Radu Grigore,Programme,,infer2021.txt
+2,2021,talk,Differential Cost Analysis with Infer and Possible Extensions for Concrete Cost Analysis,Đorđe Žikelić; Pauline Bolignano; Bor-Yuh Evan Chang,Programme,,infer2021.txt
+2,2021,talk,Interactive Static Performance Analysis with Infer in the IDE,Jürgen Cito,Programme,,infer2021.txt
+3,2022,session,Organizers,,,,infer2022.txt
+3,2022,talk,Organizing committee,Dulma Churchill (organizer); Nikos Gorogiannis (organizer); Jules Villard (organizer),Organizers,,infer2022.txt
+3,2022,session,Programme,,,,infer2022.txt
+3,2022,talk,Three years of analyzing Ada code with Infer: a retrospective,Boris Yakobowski,Programme,,infer2022.txt
+3,2022,talk,Higher-order function specialization in Infer,Corentin De Souza,Programme,,infer2022.txt
+3,2022,talk,InfERL: Scalable and extensible static analysis for Erlang,Ákos Hajdu,Programme,,infer2022.txt
+3,2022,talk,Finding Real Bugs in Big Programs with Incorrectness Logic,Quang Loc Le; Azalea Raad; Jules Villard; Josh Berdine; Derek Dreyer; Peter W. O'Hearn,Programme,,infer2022.txt
+3,2022,talk,HIPPODROME: Data Race Repair using Static Analysis Summaries,Andreea Costea; Abhishek Tiwari; Sigmund Chianasta; Kishore R; Abhik Roychoudhury; Ilya Sergey,Programme,,infer2022.txt
+3,2022,talk,Infer#'s journey to bring Infer to the .NET world,Xin Shi; Xiaoyu Liu; Matthew Jin; Neel Sundaresan,Programme,,infer2022.txt
+3,2022,talk,Infer in the cloud: An Overview of Infer Usage via Sonatype Lift,Rishav Mishra; Stephen Magill,Programme,,infer2022.txt
+4,2023,session,Organizers,,,,infer2023.txt
+4,2023,talk,Organizing committee,Ákos Hajdu (organizer),Organizers,,infer2023.txt
+4,2023,session,Programme,,,,infer2023.txt
+4,2023,talk,A new Infer entry door: the Textual IR,David Pichardie,Programme,,infer2023.txt
+4,2023,talk,Switching Ada analyses from BufferOverrun to Pulse,Boris Yakobowski,Programme,,infer2023.txt
+4,2023,talk,Predictable inlining in OCaml,Pierre Oechsel,Programme,,infer2023.txt
+4,2023,talk,"Lineage, a Data-Flow Analysis for Erlang",Thibault Suzanne; Radu Grigore,Programme,,infer2023.txt
+4,2023,talk,C# Taint Analysis and Augmenting Static Analysis with Large Language Models,Matthew Jin,Programme,,infer2023.txt
+4,2023,talk,Learning to Boost Disjunctive Static Bug-Finders,Yoonseok Ko,Programme,,infer2023.txt
+4,2023,talk,Incremental Analysis in Infer,Benno Stein,Programme,,infer2023.txt
+5,2024,session,Organizers,,,,infer2024.txt
+5,2024,talk,Organizing committee,Ákos Hajdu (organizer); David Pichardie (organizer),Organizers,,infer2024.txt
+5,2024,session,Programme,,,,infer2024.txt
+5,2024,talk,State of the Infer Platform,Jules Villard,Programme,,infer2024.txt
+5,2024,talk,Finding Retain Cycles for Objective-C with Pulse,Dulma Churchill,Programme,,infer2024.txt
+5,2024,talk,Bridging the Gap For Security Analysis In Infer,Julien Vanegue,Programme,,infer2024.txt
+5,2024,talk,Infer Internals for Integrations and Infrastructure,Nikos Gorogiannis,Programme,,infer2024.txt
+5,2024,talk,Supercharging Infer: Enhancing Static Analysis with Dynamic Data at WhatsApp,Matteo Marescotti,Programme,,infer2024.txt
+5,2024,talk,Type-safe Nanopasses: How to write a safe and modern compiler front-end,Daniel Mercier,Programme,,infer2024.txt

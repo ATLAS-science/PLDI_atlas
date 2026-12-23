@@ -1,0 +1,23 @@
+# Settings of the Infer atlas. It has no repository of its own: it lives in the folder infer/ of the PLDI atlas,
+# and its page is docs/infer/ (build: ATLAS_SUB=infer).
+id: infer
+short: "Infer"
+name: "Infer Practitioners Workshop"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/PLDI_atlas
+site: https://atlas-science.github.io/PLDI_atlas/infer/
+intro: >-
+  Every circle is a person who took part in Infer, the Infer Practitioners Workshop:
+  a workshop on Infer, a free tool that reads a program and finds its mistakes without running it.
+  It met with PLDI every year from 2020 to 2024.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://pldi20.sigplan.org/home/infer2020, https://pldi21.sigplan.org/home/infer2021, https://pldi22.sigplan.org/home/infer-2022, https://pldi23.sigplan.org/home/infer-2023, https://pldi24.sigplan.org/home/infer-2024).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

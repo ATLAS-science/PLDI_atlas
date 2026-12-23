@@ -1,0 +1,13 @@
+# X10 2016 (6th X10), held with PLDI 2016
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Claudia Fohry {Claudia Fohry Dblpiaxjaic} [organizer]; Olivier Tardieu {Olivier Tardieu Dblpjdxfhdc} [organizer]
+@session Papers | 
+Control structure overloading in X10 | Louis Mandel {Louis Mandel Dblpjjxbceg}; Josh Milthorpe {Josh Milthorpe Dblpjgxbccb}; Olivier Tardieu {Olivier Tardieu Dblpjdxfhdc}
+A memory model for X10 | Andreas Zwinkau {Andreas Zwinkau Dblpbcxjafa}
+Cooperation vs. coordination for lifeline-based global load balancing in APGAS | Jonas Posner {Jonas Posner Dblpbfjxbfid}; Claudia Fohry {Claudia Fohry Dblpiaxjaic}
+Resilient X10 over MPI user level failure mitigation | Sara S. Hamouda {Sara S. Hamouda Dblpbgjxbaij}; Benjamin Herta {Benjamin Herta Dblpbbfxedhf}; Josh Milthorpe {Josh Milthorpe Dblpjgxbccb}; David Grove {David Grove Dblpgfxcieg}; Olivier Tardieu {Olivier Tardieu Dblpjdxfhdc}
+ActorX10: an actor library for X10 | Sascha Roloff {Sascha Roloff Dblpafxbbagb}; Alexander Pöppl {Alexander Pöppl Dblpbhdxafca}; Tobias Schwarzer {Tobias Schwarzer Dblpbdhxecid}; Stefan Wildermann {Stefan Wildermann Dblpcexfecc}; Michael Bader {Michael Bader Dblpbexbddd}; Michael Glaß {Michael Glaß Dblpfhxgcah}; Frank Hannig {Frank Hannig Dblpjexbbed}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+SWE-X10: an actor-based and locally coordinated solver for the shallow water equations | Alexander Pöppl {Alexander Pöppl Dblpbhdxafca}; Michael Bader {Michael Bader Dblpbexbddd}
+A case for distributed work-stealing in regular applications | Brendan Sheridan {Brendan Sheridan Dblpbebxafga}; Jeremy T. Fineman {Jeremy T. Fineman Dblpdhxcigi}

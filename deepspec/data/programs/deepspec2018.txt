@@ -1,0 +1,32 @@
+# DeepSpec 2018, held with PLDI 2018
+# source: https://pldi18.sigplan.org/track/deepspec-2018-papers (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Stephanie Weirich {Stephanie Weirich Dblpwxstephanieweirich} [organizer]; Steve Zdancewic {Steve Zdancewic Dblpjjxdedh} [organizer]
+@session Programme | 
+@talk The Science of Deep Specification | Andrew W. Appel {Andrew W. Appel Dblpaxawappel}
+@talk CakeML: from functions to machine code with proof all the way | Magnus O. Myreen {Magnus O. Myreen Dblpjcxcjff}
+@talk Vellvm - Modular Semantics via Interaction Trees | Steve Zdancewic {Steve Zdancewic Dblpjjxdedh}
+@talk Crellvm | Chung-Kil Hur {Chung-Kil Hur Dblphfxdcih}
+@talk Verifiable C, a logic and system for proving C programs correct | Qinxiang Cao {Qinxiang Cao Dblpbebxbabh}
+@talk Progress Report on the DeepSpec Web Server | Benjamin C. Pierce {Benjamin C. Pierce Dblppxbenjamincpierce}
+@talk QuickChick: Random Testing in Coq | Leonidas Lampropoulos {Leonidas Lampropoulos Dblpbcaxhgjg}
+@talk Real-Time CertiKOS: A Step Toward Resource Adaptive Certified OS Kernels | Zhong Shao {Zhong Shao Dblpdjjxajefyb}
+@talk Verification Around the Hardware-Software Interface: Instruction Set, Processors, and Side Channels | Adam Chlipala {Adam Chlipala Dblpfcxhjg}
+@talk Using Kami in the field - experiences integrating Kami into SiFive's Chisel/Scala-based design flow | Muralidaran Vijayaraghavan {Muralidaran Vijayaraghavan Dblpghxdaig}
+@talk Modularity for Decidability: Implementing and Semi-Automatically Verifying Distributed Systems | Mooly Sagiv {Mooly Sagiv Dblpsxssagiv}
+@talk Automation for High-Assurance Cryptography, for Primitives and Protocols | Andres Erbsen {Andres Erbsen Dblpcccxecce}
+@talk Towards a formal semantics for GHC Core | Stephanie Weirich {Stephanie Weirich Dblpwxstephanieweirich}
+@talk Debugging Debug Information and Beyond | Francesco Zappa Nardelli {Francesco Zappa Nardelli Dblpzxfrancescozappanardelli}
+@talk Multicore and Multithreaded Linking for Concurrent CertiKOS | Jieung Kim {Jieung Kim Dblpgexbaehf}
+@talk Verifying seL4 towards Concurrency | Thomas Sewell {Thomas Sewell Dblpjixbfjd}
+@talk Specifying and Verifying Concurrent Programs with Ghost State | William Mansky {William Mansky Dblpcjxidcb}
+@talk Simplicity for Smart Contracts | Russell O'Connor {Russell O'Connor Dblpfjxghdd}
+@talk Machine-Verified Machine Learning | Gordon Stewart {Gordon Stewart Dblpdfxbhecyb}
+@talk Verification of Union-Find in C | Shengyi Wang {Shengyi Wang Dblpihxhefa}
+@talk Narcissus: Deriving Correct-By-Construction Decoders and Encoders from Binary Formats | Clément Pit-Claudel {Clément Pit-Claudel Dblpbffxibee}
+@talk LLVM's IR and Call-By-Push-Value Lambda Calculus | Yannick Zakowski {Yannick Zakowski Dblpcafxedfi}
+@talk A Formal Equational Theory for Call-By-Push-Value | Christine Rizkallah {Christine Rizkallah Dblpfaxjigb}
+@talk Serializability for Distributed Protocols | Joonwon Choi {Joonwon Choi Dblpcafxhagd}
+@talk A Quick Hack to ask any SMT Solver if my Coq Goal is True | Samuel Gruetter {Samuel Gruetter Dblpbhhxiafa}

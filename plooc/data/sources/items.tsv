@@ -1,0 +1,22 @@
+# One row per programme item of PLOOC. Read by tools/import_items.py.
+year	kind	title	people	source
+2013	session	Organizers		https://people.csail.mit.edu/asolar/plooc2013
+2013	talk	Organizing committee	Armando Solar-Lezama [organizer]#95/6919;Sumit Gulwani [organizer]#g/SumitGulwani	https://people.csail.mit.edu/asolar/plooc2013
+2013	session	Programme		https://people.csail.mit.edu/asolar/plooc2013
+2013	keynote	Anatomy of a MOOC	Scott Rixner#44/5161	https://people.csail.mit.edu/asolar/plooc2013
+2013	talk	Massively Empowered Classrooms	Sriram K. Rajamani#r/SriramKRajamani	https://people.csail.mit.edu/asolar/plooc2013
+2013	talk	Actual Needs and Opportunities Based on Teaching a Programming Languages MOOC	Dan Grossman#g/DanGrossman	https://people.csail.mit.edu/asolar/plooc2013
+2013	talk	Caesar: Crowdsourced Code Review in the Classroom	Robert C. Miller#m/RobMiller	https://people.csail.mit.edu/asolar/plooc2013
+2013	talk	The AutoGrader Tool for Correcting Errors in Programming Assignments	Rishabh Singh#25/7056-1	https://people.csail.mit.edu/asolar/plooc2013
+2013	talk	Meeting the MOOC Challenge for Embedded Systems	Sanjit A. Seshia#s/SanjitASeshia	https://people.csail.mit.edu/asolar/plooc2013
+2013	talk	Formal methods for computer-aided STEM Education	Sumit Gulwani#g/SumitGulwani	https://people.csail.mit.edu/asolar/plooc2013
+2014	session	Organizers		https://people.csail.mit.edu/asolar/plooc2014
+2014	talk	Organizing committee	Armando Solar-Lezama [organizer]#95/6919;Swarat Chaudhuri [organizer]#37/6100	https://people.csail.mit.edu/asolar/plooc2014
+2014	session	Programme		https://people.csail.mit.edu/asolar/plooc2014
+2014	talk	Test-Driven Synthesis for Automated Grading and Feedback for Introductory Computer Science Assignments	Daniel Perelman#01/11515	https://people.csail.mit.edu/asolar/plooc2014
+2014	talk	MOOC Tutoring With Statistical Models	Martin T. Vechev#93/2189	https://people.csail.mit.edu/asolar/plooc2014
+2014	talk	Tap Here: A Diff-powered programming Tutorial Engine	Michal Moskal#28/721	https://people.csail.mit.edu/asolar/plooc2014
+2014	talk	Teaching Finite Automata with Automata Tutor	Loris D'Antoni#85/770	https://people.csail.mit.edu/asolar/plooc2014
+2014	talk	Build it Break it: A secure coding competition	Andrew Ruef#135/5976	https://people.csail.mit.edu/asolar/plooc2014
+2014	talk	Feedback Generation for Performance Problems in Introductory Programming Assignments	Ivan Radicek#143/7369	https://people.csail.mit.edu/asolar/plooc2014
+2014	talk	Semantic Clustering of Student Solutions	Rishabh Singh#25/7056-1	https://people.csail.mit.edu/asolar/plooc2014

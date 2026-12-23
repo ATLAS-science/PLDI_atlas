@@ -1,0 +1,21 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,session,Organizers,,,,plooc2013.txt
+1,2013,talk,Organizing committee,Armando Solar-Lezama (organizer); Sumit Gulwani (organizer),Organizers,,plooc2013.txt
+1,2013,session,Programme,,,,plooc2013.txt
+1,2013,keynote,Anatomy of a MOOC,Scott Rixner,Programme,,plooc2013.txt
+1,2013,talk,Massively Empowered Classrooms,Sriram K. Rajamani,Programme,,plooc2013.txt
+1,2013,talk,Actual Needs and Opportunities Based on Teaching a Programming Languages MOOC,Dan Grossman,Programme,,plooc2013.txt
+1,2013,talk,Caesar: Crowdsourced Code Review in the Classroom,Robert C. Miller,Programme,,plooc2013.txt
+1,2013,talk,The AutoGrader Tool for Correcting Errors in Programming Assignments,Rishabh Singh,Programme,,plooc2013.txt
+1,2013,talk,Meeting the MOOC Challenge for Embedded Systems,Sanjit A. Seshia,Programme,,plooc2013.txt
+1,2013,talk,Formal methods for computer-aided STEM Education,Sumit Gulwani,Programme,,plooc2013.txt
+2,2014,session,Organizers,,,,plooc2014.txt
+2,2014,talk,Organizing committee,Armando Solar-Lezama (organizer); Swarat Chaudhuri (organizer),Organizers,,plooc2014.txt
+2,2014,session,Programme,,,,plooc2014.txt
+2,2014,talk,Test-Driven Synthesis for Automated Grading and Feedback for Introductory Computer Science Assignments,Daniel Perelman,Programme,,plooc2014.txt
+2,2014,talk,MOOC Tutoring With Statistical Models,Martin T. Vechev,Programme,,plooc2014.txt
+2,2014,talk,Tap Here: A Diff-powered programming Tutorial Engine,Michal Moskal,Programme,,plooc2014.txt
+2,2014,talk,Teaching Finite Automata with Automata Tutor,Loris D'Antoni,Programme,,plooc2014.txt
+2,2014,talk,Build it Break it: A secure coding competition,Andrew Ruef,Programme,,plooc2014.txt
+2,2014,talk,Feedback Generation for Performance Problems in Introductory Programming Assignments,Ivan Radicek,Programme,,plooc2014.txt
+2,2014,talk,Semantic Clustering of Student Solutions,Rishabh Singh,Programme,,plooc2014.txt

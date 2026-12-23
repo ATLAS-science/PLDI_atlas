@@ -1,0 +1,10 @@
+# FMS 2018, held with PLDI 2018
+# source: https://pldi18.sigplan.org/track/FMS-2018-papers (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Somesh Jha {Somesh Jha Dblpjxsomeshjha} [organizer]; P. Madhusudan {P. Madhusudan Dblpmxpmadhusudan} [organizer]
+@session Programme | 
+@talk Designing hardware to be free of covert channels by construction | Andrew C. Myers {Andrew C. Myers Dblpmxandrewcmyers}
+@talk Everest: Verifying and Deploying Secure Components in the HTTPS Ecosystem | Nikhil Swamy {Nikhil Swamy Dblpbbxffgi}
+@talk Modular Verification of Deep Specifications of Security-Critical Components | Andrew W. Appel {Andrew W. Appel Dblpaxawappel}
+A Recursive Strategy for Symbolic Execution to Find Exploits in Hardware Designs | Rui Zhang {Rui Zhang Dblpgaxcfdgygi}; Cynthia Sturton {Cynthia Sturton Dblpfexhfgd}

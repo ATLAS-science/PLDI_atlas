@@ -1,0 +1,13 @@
+# WCIRE 2017, held with PLDI 2017
+# source: https://pldi17.sigplan.org/track/WCIRE-2017-2-papers (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Rudolf Eigenmann {Rudolf Eigenmann Dblpexrudolfeigenmann} [organizer]; Milind Kulkarni {Milind Kulkarni Dblpehxbaad} [organizer]; Samuel P. Midkiff {Samuel P. Midkiff Dblpjfxcedi} [organizer]; Louis-Noël Pouchet {Louis-Noël Pouchet Dblpebxfbcj} [organizer]
+@session Programme | 
+@talk The ROSE Compiler Framework | Louis-Noël Pouchet {Louis-Noël Pouchet Dblpebxfbcj}
+@talk The Spoofax Language Workbench | Eelco Visser {Eelco Visser Dblpaaxfhaf}
+@talk Peeking into a polyhedral compiler through the Periscop toolkit | Oleksandr Zinenko {Oleksandr Zinenko Dblpbfhxciad}
+@talk JetBrains Meta Programming System (MPS) | Oscar Rodriguez
+@talk Polyhedral Compilation and Accelerator Programming with PENCIL and PPCG | Chandan Reddy {Chandan Reddy Dblpibxgcfcyb}
+@panel Open Discussion: Building Infrastructure for Research and Education | Milind Kulkarni {Milind Kulkarni Dblpehxbaad}; Samuel P. Midkiff {Samuel P. Midkiff Dblpjfxcedi}; Louis-Noël Pouchet {Louis-Noël Pouchet Dblpebxfbcj}

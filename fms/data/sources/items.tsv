@@ -1,0 +1,17 @@
+# One row per programme item of FMS. Read by tools/import_items.py.
+year	kind	title	people	source
+2016	session	Organizers		https://pldi16.sigplan.org/track/FMS-2016-papers
+2016	talk	Organizing committee	Somesh Jha [organizer]#j/SomeshJha;P. Madhusudan [organizer]#m/PMadhusudan	https://pldi16.sigplan.org/track/FMS-2016-papers
+2016	session	Programme		https://pldi16.sigplan.org/track/FMS-2016-papers
+2016	talk	Privacy and Algorithmic Accountability	Anupam Datta#d/AnupamDatta	https://pldi16.sigplan.org/track/FMS-2016-papers
+2016	talk	Report on the NSF Workshop on Formal Methods for Security	Stephen Chong#13/2794;Joshua D. Guttman#91/7024	https://pldi16.sigplan.org/track/FMS-2016-papers
+2016	talk	Ironclad: Full Verification of Complex Systems	Bryan Parno#49/6324	https://pldi16.sigplan.org/track/FMS-2016-papers
+2016	talk	Scalable Security Analysis of Android Apps	Gogul Balakrishnan#86/5106	https://pldi16.sigplan.org/track/FMS-2016-papers
+2016	talk	Verifying Constant-Time Implementations	Michael Emmi#76/5819	https://pldi16.sigplan.org/track/FMS-2016-papers
+2018	session	Organizers		https://pldi18.sigplan.org/track/FMS-2018-papers
+2018	talk	Organizing committee	Somesh Jha [organizer]#j/SomeshJha;P. Madhusudan [organizer]#m/PMadhusudan	https://pldi18.sigplan.org/track/FMS-2018-papers
+2018	session	Programme		https://pldi18.sigplan.org/track/FMS-2018-papers
+2018	talk	Designing hardware to be free of covert channels by construction	Andrew C. Myers#m/AndrewCMyers	https://pldi18.sigplan.org/track/FMS-2018-papers
+2018	talk	Everest: Verifying and Deploying Secure Components in the HTTPS Ecosystem	Nikhil Swamy#11/5568	https://pldi18.sigplan.org/track/FMS-2018-papers
+2018	talk	Modular Verification of Deep Specifications of Security-Critical Components	Andrew W. Appel#a/AWAppel	https://pldi18.sigplan.org/track/FMS-2018-papers
+2018	paper	A Recursive Strategy for Symbolic Execution to Find Exploits in Hardware Designs	Rui Zhang#60/2536-68;Cynthia Sturton#54/7563	https://pldi18.sigplan.org/track/FMS-2018-papers

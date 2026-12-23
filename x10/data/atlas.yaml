@@ -1,0 +1,23 @@
+# Settings of the X10 atlas. It has no repository of its own: it lives in the folder x10/ of the PLDI atlas,
+# and its page is docs/x10/ (build: ATLAS_SUB=x10).
+id: x10
+short: "X10"
+name: "X10 Workshop"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/PLDI_atlas
+site: https://atlas-science.github.io/PLDI_atlas/x10/
+intro: >-
+  Every circle is a person who took part in X10, the X10 Workshop:
+  a workshop on X10, a programming language made by IBM for computers with very many processors.
+  It met with PLDI from 2011 to 2016.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers and the names of the chairs come from dblp (https://dblp.org/db/conf/pldi/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes of 2011, 2012 and 2014, and the talks without a paper.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

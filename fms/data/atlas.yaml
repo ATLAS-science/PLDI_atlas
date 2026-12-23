@@ -1,0 +1,23 @@
+# Settings of the FMS atlas. It has no repository of its own: it lives in the folder fms/ of the PLDI atlas,
+# and its page is docs/fms/ (build: ATLAS_SUB=fms).
+id: fms
+short: "FMS"
+name: "Workshop on Formal Methods and Security"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/PLDI_atlas
+site: https://atlas-science.github.io/PLDI_atlas/fms/
+intro: >-
+  Every circle is a person who took part in FMS, the Workshop on Formal Methods and Security:
+  a workshop on formal methods and security: how to prove, as in mathematics, that a program keeps its secrets.
+  It met with PLDI in 2016 and 2018.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://pldi16.sigplan.org/track/FMS-2016-papers, https://pldi18.sigplan.org/track/FMS-2018-papers).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

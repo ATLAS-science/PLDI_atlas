@@ -1,0 +1,12 @@
+# MAPS 2017 (1st MAPS), held with PLDI 2017
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Tatiana Shpeisman {Tatiana Shpeisman Dblpibxgfcb} [organizer]; Justin Gottschlich {Justin Gottschlich Dblpfgxcabd} [organizer]
+@session Papers | 
+A computational model for TensorFlow: an introduction | Martín Abadi {Martín Abadi Dblpaxmartinabadi}; Michael Isard {Michael Isard Dblpbhxfhfb}; Derek Gordon Murray {Derek Gordon Murray Dblpicxbice}
+Dyna: toward a self-optimizing declarative language for machine learning applications | Tim Vieira {Tim Vieira Dblpbchxacbe}; Matthew Francis-Landau {Matthew Francis-Landau Dblpbhjxcebj}; Nathaniel Wesley Filardo {Nathaniel Wesley Filardo Dblpbixbadaj}; Farzad Khorasani {Farzad Khorasani Dblpbehxcaga}; Jason Eisner {Jason Eisner Dblpdhxdcgd}
+Debugging probabilistic programs | Chandrakana Nandi {Chandrakana Nandi Dblpbfhxicea}; Dan Grossman {Dan Grossman Dblpgxdangrossman}; Adrian Sampson {Adrian Sampson Dblpcfxebgb}; Todd Mytkowicz {Todd Mytkowicz Dblpajxbchg}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}
+Combining the logical and the probabilistic in program analysis | Xin Zhang {Xin Zhang Dblphgxbfieydf}; Xujie Si {Xujie Si Dblpbecxieej}; Mayur Naik {Mayur Naik Dblpjcxghje}
+Learning a classifier for false positive error reports emitted by static code analysis tools | Ugur Koc {Ugur Koc Dblpbecxicad}; Parsa Saadatpanah {Parsa Saadatpanah Dblpccaxbabc}; Jeffrey S. Foster {Jeffrey S. Foster Dblpbixcafa}; Adam A. Porter {Adam A. Porter Dblppxadamaporter}
+Verified perceptron convergence theorem | Charlie Murphy {Charlie Murphy Dblpccaxbabb}; Patrick Gray {Patrick Gray Dblpbifxdfgh}; Gordon Stewart {Gordon Stewart Dblpdfxbhecyb}

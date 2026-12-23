@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,session,Organizers,,,,csc2023.txt
+1,2023,talk,Organizing committee,Maya Gokhale (organizer); Ganesh Gopalakrishnan (organizer); Jackson Mayo (organizer); Santosh Nagarakatte (organizer); Cindy Rubio-González (organizer); Stephen F. Siegel (organizer),Organizers,,csc2023.txt
+1,2023,session,Programme,,,,csc2023.txt
+1,2023,keynote,"Letting HPC Programmers Focus On Correctness First, Then On Performance",Ignacio Laguna,Programme,,csc2023.txt
+1,2023,talk,Lightning Talks CSC,Andrew R. Siegel; Sreepathi Pai; Harshitha Menon; Piotr Luszczek; Alyson Fox; Vivek Sarkar; Andrew W. Appel,Programme,,csc2023.txt
+1,2023,keynote,Formal Verification in Scientific Computing,Jean-Baptiste Jeannin,Programme,,csc2023.txt

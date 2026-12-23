@@ -1,0 +1,20 @@
+# ARRAY 2026 (12th ARRAY), held with PLDI 2026
+# source: https://pldi26.sigplan.org/home/ARRAY-2026; https://dblp.org/db/conf/array/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Ganesh Gopalakrishnan {Ganesh Gopalakrishnan Dblpgxggopalakrishnan} [organizer]; Artjoms Šinkarovs {Artjoms Sinkarovs Dblpbdgxfffe} [organizer]
+@session Programme | 
+@keynote Tiles, Bricks, and Layouts: How Aggregate Data Abstractions Aid in Optimizing Data Movement | Mary Hall {Mary Hall Dblphxmarywhall}
+@talk Relational Cell Morphing: Automated Verification of Relational Properties of Array Programs | Weihao Qu {Weihao Qu Dblpcbhxjcbh}; Marco Gaboardi {Marco Gaboardi Dblpiexddjg}; Hiroshi Unno {Hiroshi Unno Dblpcexgafi}; Eric Koskinen {Eric Koskinen Dblpdixfjac}
+@talk Graded Monoids for Dependently Typed Array Programming | Juuso Haavisto {Juuso Haavisto Dblpcebxfbhe}; Jeremy Gibbons {Jeremy Gibbons Dblpfdxbaja}
+@keynote The Shape of Things to Come | Jared Roesch {Jared Roesch Dblpbebxbhhj}
+@talk Tensor Algebra Equivalence Checker | Jubi Taneja {Jubi Taneja Dblpcajxjhhj}; Tom St. John {Tom St. John Dblpdjxbajfh}; Natalie Serrino {Natalie Serrino Dblpecdxejgd}
+@talk Rhyme: A Multi-Paradigm Declarative Query Language | Ran Guo {Ran Guo Dblpbdixdjbj}; Tiark Rompf {Tiark Rompf Dblpbjxhdhd}
+@talk Vectorizing Sparse Coiteration for Two-finger Loop Structure (Extended Abstract) | Kabilan Mahathevan {Kabilan Mahathevan Dblpeaexgdaa}; Kirshanthan Sundararajah {Kirshanthan Sundararajah Dblpbjixceja}
+@talk Lazy Arithmetic using Systolic Arrays for Closing the Verification Gap on Embedded Systems | Taisa Kushner {Taisa Kushner Dblpcbixcicj}; Ryan McCleeary {Ryan McCleeary Dblpbiaxfiaj}; Martin Brain {Martin Brain Dblpcfxcibe}
+@talk Towards a Linear-Algebraic Hypervisor | Breandan Considine {Breandan Considine Dblpcccxbhid}
+@talk Semantics as a Tool of Thought: Provenance-Aware Dimensional Checking in a Reactive Array IR | Christopher Buck {Christopher Buck Dblpgbxijfj}
+@session Papers | 
+Portable Anomaly Detection for Distributed PGAS Programs Based on Array Mapping Abstractions | Raneem Abu Yosef {Raneem Abu Yosef Dblpdfjxfgaa}; Thomas Huddleston {Thomas Huddleston Dblpedixhafb}; Kirshanthan Sundararajah {Kirshanthan Sundararajah Dblpbjixceja}; Martin Kong {Martin Kong Dblpbdaxggdd}
+Leveraging AI Ecosystem for Portable and Sustainable GPU Kernels in HPC | Yanbo Zhao {Yanbo Zhao Dblpfaxbahgf}; Zhaonan Meng {Zhaonan Meng Dblpdbgxcdbj}; Sai Krishna Teja Varma Manthena {Sai Krishna Teja Varma Manthena Dblpedixgjia}; Xu Liu {Xu Liu Dblpjdxdbghyb}; Ajay Panyala {Ajay Panyala Dblpbcbxbjaa}; Jiajia Li {Jiajia Li Dblpijxjadcyb}
+Refined Remora: Constraining Array Shapes | Vadym Matviichuk {Vadym Matviichuk Dblpedixgihc}; Olin Shivers {Olin Shivers Dblpsxolinshivers}

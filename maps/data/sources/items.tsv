@@ -1,0 +1,69 @@
+# One row per programme item of MAPS (MAPL). Read by tools/import_items.py.
+year	kind	title	people	source
+2017	session	Organizers		https://dblp.org/db/conf/pldi/
+2017	talk	Organizing committee	Tatiana Shpeisman [organizer]#81/6521;Justin Gottschlich [organizer]#56/2013	https://dblp.org/db/conf/pldi/
+2017	session	Papers		https://dblp.org/db/conf/pldi/
+2017	paper	A computational model for TensorFlow: an introduction	Martín Abadi#a/MartinAbadi;Michael Isard#17/5751;Derek Gordon Murray#82/1824	https://dblp.org/db/conf/pldi/
+2017	paper	Dyna: toward a self-optimizing declarative language for machine learning applications	Tim Vieira#127/0214;Matthew Francis-Landau#179/2419;Nathaniel Wesley Filardo#18/10309;Farzad Khorasani#147/2060;Jason Eisner#37/3263	https://dblp.org/db/conf/pldi/
+2017	paper	Debugging probabilistic programs	Chandrakana Nandi#157/8240;Dan Grossman#g/DanGrossman;Adrian Sampson#25/4161;Todd Mytkowicz#09/1276;Kathryn S. McKinley#m/KSMcKinley	https://dblp.org/db/conf/pldi/
+2017	paper	Combining the logical and the probabilistic in program analysis	Xin Zhang#76/1584-35;Xujie Si#142/8449;Mayur Naik#92/6794	https://dblp.org/db/conf/pldi/
+2017	paper	Learning a classifier for false positive error reports emitted by static code analysis tools	Ugur Koc#142/8203;Parsa Saadatpanah#220/1012;Jeffrey S. Foster#18/2050;Adam A. Porter#p/AdamAPorter	https://dblp.org/db/conf/pldi/
+2017	paper	Verified perceptron convergence theorem	Charlie Murphy#220/1011;Patrick Gray#185/3567;Gordon Stewart#35/1742-1	https://dblp.org/db/conf/pldi/
+2018	session	Organizers		https://dblp.org/db/conf/pldi/
+2018	talk	Organizing committee	Justin Gottschlich [organizer]#56/2013;Alvin Cheung [organizer]#16/4915	https://dblp.org/db/conf/pldi/
+2018	session	Papers		https://dblp.org/db/conf/pldi/
+2018	paper	Ariadne: analysis for machine learning programs	Julian Dolby#08/7028;Avraham Shinnar#12/5096;Allison Allain#220/3196;Jenna M. Reinen#283/2334	https://dblp.org/db/conf/pldi/
+2018	paper	Clone-hunter: accelerated bound checks elimination via binary code clone detection	Hongfa Xue#199/8992;Guru Venkataramani#62/4049;Tian Lan#31/83-1	https://dblp.org/db/conf/pldi/
+2018	paper	Obfuscation resilient search through executable classification	Fang-Hsiang Su#13/10469;Jonathan Bell#84/1826-1;Gail E. Kaiser#k/GailEKaiser;Baishakhi Ray#74/1969	https://dblp.org/db/conf/pldi/
+2018	paper	Retrieval on source code: a neural code search	Saksham Sachdev#220/7519;Hongyu Li#72/2639;Sifei Luan#220/7441;Seohyun Kim#184/0314-1;Koushik Sen#04/418;Satish Chandra#c/SatishChandra	https://dblp.org/db/conf/pldi/
+2018	paper	Diesel: DSL for linear algebra and neural net computations on GPUs	Venmugil Elango#140/7204;Norm Rubin#67/754;Mahesh Ravishankar#15/9083;Hariharan Sandanagobalane#70/3291;Vinod Grover#87/2753	https://dblp.org/db/conf/pldi/
+2018	paper	A design proposal for Gen: probabilistic programming with fast custom inference via code generation	Marco F. Cusumano-Towner#182/1972;Vikash K. Mansinghka#23/1731	https://dblp.org/db/conf/pldi/
+2018	paper	Relay: a new IR for machine learning frameworks	Jared Roesch#141/1779;Steven Lyubomirsky#205/7074;Logan Weber#220/7554;Josh Pollock#220/7671;Marisa Kirisame#220/7473;Tianqi Chen#94/8023-1;Zachary Tatlock#24/2888	https://dblp.org/db/conf/pldi/
+2018	paper	The three pillars of machine programming	Justin Gottschlich#56/2013;Armando Solar-Lezama#95/6919;Nesime Tatbul#t/NesimeTatbul;Michael Carbin#07/3119;Martin C. Rinard#r/MartinCRinard;Regina Barzilay#b/ReginaBarzilay;Saman P. Amarasinghe#a/SPAmarasinghe;Joshua B. Tenenbaum#t/JoshuaBTenenbaum;Tim Mattson#56/794	https://dblp.org/db/conf/pldi/
+2019	session	Organizers		https://dblp.org/db/conf/pldi/
+2019	talk	Organizing committee	Tim Mattson [organizer]#56/794;Abdullah Muzahid [organizer]#45/7115;Armando Solar-Lezama [organizer]#95/6919	https://dblp.org/db/conf/pldi/
+2019	session	Papers		https://dblp.org/db/conf/pldi/
+2019	paper	Machine learning in Python with no strings attached	Guillaume Baudart#137/3096;Martin Hirzel#34/6431;Kiran Kate#12/8321;Louis Mandel#99/1246;Avraham Shinnar#12/5096	https://dblp.org/db/conf/pldi/
+2019	paper	Triton: an intermediate language and compiler for tiled neural network computations	Philippe Tillet#145/7843;Hsiang-Tsung Kung#k/HTKung;David D. Cox#48/7659	https://dblp.org/db/conf/pldi/
+2019	paper	HackPPL: a universal probabilistic programming language	Jessica Ai#267/2815;Nimar S. Arora#75/3623;Ning Dong#31/3173;Beliz Gokkaya#267/2807;Thomas Jiang#267/2790;Anitha Kubendran#267/2812;Arun Kumar#30/4308;Michael Tingley#256/5314;Narjes Torabi#46/8335	https://dblp.org/db/conf/pldi/
+2019	paper	Neural query expansion for code search	Jason Liu#07/6819;Seohyun Kim#184/0314-1;Vijayaraghavan Murali#65/7449;Swarat Chaudhuri#37/6100;Satish Chandra#c/SatishChandra	https://dblp.org/db/conf/pldi/
+2019	paper	A case study on machine learning for synthesizing benchmarks	Andrés Goens#144/4631;Alexander Brauckmann#259/3471;Sebastian Ertel#83/11337;Chris Cummins#24/997;Hugh Leather#47/5535;Jerónimo Castrillón#04/5327	https://dblp.org/db/conf/pldi/
+2020	session	Organizers		https://pldi20.sigplan.org/home/mapl-2020
+2020	talk	Organizing committee	Justin Gottschlich [organizer]#56/2013;Mayur Naik [organizer]#92/6794;Koushik Sen [organizer]#04/418;Nesime Tatbul [organizer]#t/NesimeTatbul	https://pldi20.sigplan.org/home/mapl-2020
+2020	session	Programme		https://pldi20.sigplan.org/home/mapl-2020
+2020	keynote	Program Optimization for Machine Learning	Alex Aiken#a/AAiken	https://pldi20.sigplan.org/home/mapl-2020
+2020	session	Papers		https://pldi20.sigplan.org/home/mapl-2020
+2020	paper	Generating correctness proofs with neural networks	Alex Sanchez-Stern#163/3172;Yousef Alhessi#186/7733;Lawrence K. Saul#66/6611;Sorin Lerner#11/3644	https://dblp.org/db/conf/pldi/
+2020	paper	Semi-static type, shape, and symbolic shape inference for dynamic computation graphs	Momoko Hattori#267/2870;Shimpei Sawada#169/1333;Shinichiro Hamaji#267/2830;Masahiro Sakai#56/3777;Shunsuke Shimizu#168/3844	https://dblp.org/db/conf/pldi/
+2020	paper	On the challenges in programming mixed-precision deep neural networks	Ruizhe Zhao#130/9004;Wayne Luk#l/WayneLuk;Chao Xiong#126/4460;Xinyu Niu#121/9821;Kuen Hung Tsoi#39/6802	https://dblp.org/db/conf/pldi/
+2020	paper	Learning quantitative representation synthesis	Mayur Patil#67/11004;Farzin Houshmand#232/9988;Mohsen Lesani#82/2603	https://dblp.org/db/conf/pldi/
+2020	paper	Learned garbage collection	Lujing Cen#263/9893;Ryan Marcus#175/1473;Hongzi Mao#150/3252;Justin Gottschlich#56/2013;Mohammad Alizadeh#37/8397;Tim Kraska#26/6037	https://dblp.org/db/conf/pldi/
+2021	session	Organizers		https://pldi21.sigplan.org/home/maps-2021
+2021	talk	Organizing committee	Aws Albarghouthi [organizer]#90/8295;Işıl Dillig [organizer]#85/3688;Justin Gottschlich [organizer]#56/2013;Roopsha Samanta [organizer]#78/7445;Jesmin Jahan Tithi [organizer]#129/5477	https://pldi21.sigplan.org/home/maps-2021
+2021	session	Programme		https://pldi21.sigplan.org/home/maps-2021
+2021	keynote	Automated Test Generation: A Journey from Symbolic Execution to Smart Fuzzing and Beyond	Koushik Sen#04/418	https://pldi21.sigplan.org/home/maps-2021
+2021	talk	Engineering Uncertain Computations	Michael Carbin#07/3119	https://pldi21.sigplan.org/home/maps-2021
+2021	talk	Machine Learning for Autotuning Production Machine Learning Compilers	Phitchaya Mangpo Phothilimthana#127/3128	https://pldi21.sigplan.org/home/maps-2021
+2021	talk	Interactively Exploring Code Using Query-by-Example	Mukund Raghothaman#03/10548	https://pldi21.sigplan.org/home/maps-2021
+2021	session	Papers		https://pldi21.sigplan.org/home/maps-2021
+2021	paper	Generating bug-fixes using pretrained transformers	Dawn Drain#274/2078;Chen Wu#78/3213;Alexey Svyatkovskiy#198/0454;Neel Sundaresan#s/NeelSundaresan	https://dblp.org/db/conf/pldi/
+2021	paper	Learning to make compiler optimizations more effective	Rahim Mammadli#233/8610;Marija Selakovic#167/0216;Felix Wolf#w/FelixWolf;Michael Pradel#25/2188	https://dblp.org/db/conf/pldi/
+2021	paper	Pure tensor program rewriting via access patterns (representation pearl)	Gus Henry Smith#194/8207;Andrew Liu#21/501;Steven Lyubomirsky#205/7074;Scott Davidson#55/6396-4;Joseph McMahan#198/2533;Michael B. Taylor#09/3568;Luis Ceze#95/5263;Zachary Tatlock#24/2888	https://dblp.org/db/conf/pldi/
+2021	paper	ControlFlag: a self-supervised idiosyncratic pattern detection system for software control structures	Niranjan Hasabnis#115/4871;Justin Gottschlich#56/2013	https://dblp.org/db/conf/pldi/
+2021	paper	Predictive data locality optimization for higher-order tensor computations	Tharindu Rusira Patabandi#169/1127;Anand Venkat#141/4387;Abhishek Kulkarni#39/1592;Pushkar Ratnalikar#94/9707;Mary W. Hall#h/MaryWHall;Justin Gottschlich#56/2013	https://dblp.org/db/conf/pldi/
+2022	session	Organizers		https://pldi22.sigplan.org/home/maps-2022
+2022	talk	Organizing committee	Swarat Chaudhuri [organizer]#37/6100;Justin Gottschlich [organizer]#56/2013;Charles Sutton [organizer]#59/5879;Jesmin Jahan Tithi [organizer]#129/5477	https://pldi22.sigplan.org/home/maps-2022
+2022	session	Programme		https://pldi22.sigplan.org/home/maps-2022
+2022	keynote	Competitive Programming with AlphaCode	Yujia Li#	https://pldi22.sigplan.org/home/maps-2022
+2022	keynote	Improving Software Reliability using Machine Learning	Baishakhi Ray#74/1969	https://pldi22.sigplan.org/home/maps-2022
+2022	keynote	Can Transformers Code?	Łukasz Kaiser#39/1762	https://pldi22.sigplan.org/home/maps-2022
+2022	keynote	Unsupervised Program Synthesis: Hierarchy and Perception	Kevin Ellis#150/5951	https://pldi22.sigplan.org/home/maps-2022
+2022	session	Papers		https://pldi22.sigplan.org/home/maps-2022
+2022	paper	A systematic evaluation of large language models of code	Frank F. Xu#190/4519;Uri Alon#40/2257-2;Graham Neubig#03/8155;Vincent Josua Hellendoorn#164/5751	https://dblp.org/db/conf/pldi/
+2022	paper	A graph neural network-based performance model for deep learning applications	Shikhar Singh#249/8979;James Hegarty#00/8091;Hugh Leather#47/5535;Benoit Steiner#177/9377	https://dblp.org/db/conf/pldi/
+2022	paper	Productivity assessment of neural code completion	Albert Ziegler#61/607;Eirini Kalliamvakou#27/1557;X. Alice Li#280/5857;Andrew Rice#82/8305;Devon Rifkin#163/1544;Shawn Simister#320/3606;Ganesh Sittampalam#10/5699;Edward Aftandilian#98/5242	https://dblp.org/db/conf/pldi/
+2022	paper	From perception to programs: regularize, overparameterize, and amortize	Hao Tang#07/5751-8;Kevin Ellis#150/5951	https://dblp.org/db/conf/pldi/
+2022	paper	Predictive synthesis of API-centric code	Daye Nam#207/7172;Baishakhi Ray#74/1969;Seohyun Kim#184/0314-1;Xianshan Qu#202/3106;Satish Chandra#c/SatishChandra	https://dblp.org/db/conf/pldi/
+2022	paper	ExeBench: an ML-scale dataset of executable C functions	Jordi Armengol-Estapé#263/2700;Jackson Woodruff#253/7549;Alexander Brauckmann#259/3471;José Wesley de Souza Magalhães#250/3377;Michael F. P. O'Boyle#07/521	https://dblp.org/db/conf/pldi/
+2022	paper	Automatically debugging AutoML pipelines using maro: ML automated remediation oracle	Julian Dolby#08/7028;Jason Tsay#33/5724;Martin Hirzel#34/6431	https://dblp.org/db/conf/pldi/
+2022	paper	Syntax-guided program reduction for understanding neural code intelligence models	Md. Rafiqul Islam Rabin#221/3932;Aftab Hussain#25/1487-1;Mohammad Amin Alipour#36/3317	https://dblp.org/db/conf/pldi/

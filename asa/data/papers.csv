@@ -1,0 +1,21 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,session,Organizers,,,,asa2022.txt
+1,2022,talk,Organizing committee,Satish Chandra (organizer); Roshanak Zilouchian Moghaddam (organizer),Organizers,,asa2022.txt
+1,2022,session,Programme,,,,asa2022.txt
+1,2022,talk,Black Box Static Analyses with Deep Learning,Miltiadis Allamanis,Programme,,asa2022.txt
+1,2022,talk,Balancing the use of ML and Program Analysis for Bug finding,Willem Visser,Programme,,asa2022.txt
+1,2022,talk,Thinking Like a Developer? Comparing the Attention of Humans with Neural Models of Code,Michael Pradel,Programme,,asa2022.txt
+1,2022,talk,"Program Synthesis, Program Semantics, and Large Language Models",Charles Sutton,Programme,,asa2022.txt
+1,2022,talk,Automated Software Testing: Bridging The Gap With Deep Learning,Elizabeth Dinella,Programme,,asa2022.txt
+1,2022,talk,Precise Program Reasoning using Probabilistic Methods,Mukund Raghothaman,Programme,,asa2022.txt
+2,2023,session,Organizers,,,,asa2023.txt
+2,2023,talk,Organizing committee,Satish Chandra (organizer); Michael Pradel (organizer); Roshanak Zilouchian Moghaddam (organizer),Organizers,,asa2023.txt
+2,2023,session,Programme,,,,asa2023.txt
+2,2023,talk,How Programmers Interact with AI Assistants,Nadia Polikarpova,Programme,,asa2023.txt
+2,2023,talk,A Cambrian Explosion for Software Development Tools,Emery D. Berger,Programme,,asa2023.txt
+2,2023,talk,Towards Code-Aware AI Models for Code,Baishakhi Ray,Programme,,asa2023.txt
+2,2023,talk,Differentiable Symbolic Execution,Swarat Chaudhuri,Programme,,asa2023.txt
+2,2023,talk,Program Analysis at Uber Scale,Raj Barik,Programme,,asa2023.txt
+2,2023,talk,Why can't we all just get along? Training SA and AI tools to communicate,Yaniv David,Programme,,asa2023.txt
+2,2023,talk,AI-based Program Analysis via Relevance and Similarity,Kihong Heo,Programme,,asa2023.txt
+2,2023,talk,ItyFuzz: Snapshot-Based Fuzzer for Onchain Smart Contract Auditing,Koushik Sen,Programme,,asa2023.txt

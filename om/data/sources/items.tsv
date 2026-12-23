@@ -1,0 +1,15 @@
+# One row per programme item of OM. Read by tools/import_items.py.
+year	kind	title	people	source
+2001	session	Organizers		https://dblp.org/db/conf/pldi/
+2001	talk	Organizing committee	Rastislav Bodík [organizer]#20/1858;Vugranam C. Sreedhar [organizer]#s/VugranamCSreedhar	https://dblp.org/db/conf/pldi/
+2001	session	Papers		https://dblp.org/db/conf/pldi/
+2001	paper	Stuck in the Middle: Challenges and Trends in Optimizing Middleware	Daniel M. Yellin#53/3223	https://dblp.org/db/conf/pldi/
+2001	paper	Optimizing Component Interaction	Karin Högstedt#17/6172;Doug Kimelman#92/6514;Nan Wang#w/NanWang	https://dblp.org/db/conf/pldi/
+2001	paper	Using Cohort Scheduling to Enhance Server Performance (Extended Abstract)	James R. Larus#l/JamesRLarus;Michael Parkes#50/4490	https://dblp.org/db/conf/pldi/
+2001	paper	Middleware For Building Adaptive Systems Via Configuration	Sanjai Narain#94/888;Ravichander Vaidyanathan#83/2083;Stanley Moyer#81/1129;William Stephens#87/2428;Kirthika Parmeswaran#49/6003;Abdul-Rahim Shareef#62/6509	https://dblp.org/db/conf/pldi/
+2001	paper	Designing and Optimizing a Scalable CORBA Notification Service	Pradeep Gore#95/2850;Ron Cytron#c/RCytron;Douglas C. Schmidt#s/DouglasCSchmidt;Carlos O'Ryan#84/3010	https://dblp.org/db/conf/pldi/
+2001	paper	Issues in the Design of Adaptive Middleware Load Balancing	Ossama Othman#47/4;Douglas C. Schmidt#s/DouglasCSchmidt	https://dblp.org/db/conf/pldi/
+2001	paper	Evaluating and Optimizing Thread Pool Strategies for Real-Time CORBA	Irfan Pyarali#50/594;Marina Spivak#18/726;Ron Cytron#c/RCytron;Douglas C. Schmidt#s/DouglasCSchmidt	https://dblp.org/db/conf/pldi/
+2001	paper	Designing an Efficient and Scalable Server-side Asynchrony Model for CORBA	Darrell Brunsch#89/3441;Carlos O'Ryan#84/3010;Douglas C. Schmidt#s/DouglasCSchmidt	https://dblp.org/db/conf/pldi/
+2001	paper	Integration of QoS-Enabled Distributed Object Computing Middleware for Developing Next-Generation Distributed Application	Yamuna Krishnamurthy#77/3990;Vishal Kachroo#91/3465;David A. Karr#56/3333;Craig Rodrigues#29/3771;Douglas C. Schmidt#s/DouglasCSchmidt	https://dblp.org/db/conf/pldi/
+2001	paper	Language and Compiler Support for Adaptive Distributed Applications	Vikram S. Adve#78/4438;Vinh Vi Lam#25/1512;Brian Ensink#21/2804	https://dblp.org/db/conf/pldi/

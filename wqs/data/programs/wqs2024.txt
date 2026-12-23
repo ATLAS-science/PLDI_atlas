@@ -1,0 +1,22 @@
+# WQS 2024, held with PLDI 2024
+# source: https://pldi24.sigplan.org/home/wqs-2024 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Alessandra Di Pierro {Alessandra Di Pierro Dblppxalessandradipierro} [organizer]; Mingsheng Ying {Mingsheng Ying Dblpbdxgfcf} [organizer]; Nicola Assolini {Nicola Assolini Dblpdagxfjff} [organizer]; Carsten Blank {Carsten Blank Dblpdacxhhga} [organizer]
+@session Programme | 
+@keynote From ZX to first order logic: a survey of string diagrammatic calculi | Pawel Sobocinski {Pawel Sobocinski Dblpegxgaj}
+@talk Fock, the rules (... or how to ZX-calculus for continuous variable quantum computation) | Razin A. Shaikh {Razin A. Shaikh Dblpcdexdgii}; Lia Yeh {Lia Yeh Dblpcjcxiagg}; Stefano Gogioso {Stefano Gogioso Dblpbegxahaf}
+@keynote Quantum application development for multi-processor systems using CUDA-Q | Bettina Heim {Bettina Heim Dblpicxiadd}
+@talk Supporting End-Users in Realizing Quantum Computing Applications | Damian Rovara {Damian Rovara Dblpdhixgffb}; Nils Quetschlich {Nils Quetschlich Dblpbicxbagf}; Lukas Burgholzer {Lukas Burgholzer Dblpcebxedfc}; Robert Wille {Robert Wille Dblpjixbhee}
+@talk Dataflow-Based Optimization for QIR Programs | Junjie Luo; Haoyuan Zhang {Haoyuan Zhang Dblpbfixehbd}; Jianjun Zhao {Jianjun Zhao Dblphbxgjeiyb}
+@talk Towards an open-source framework to perform quantum calibration and characterization | Andrea Pasquale; Edoardo Pedicillo {Edoardo Pedicillo Dblpdfhxagag}; Stefano Carrazza {Stefano Carrazza Dblpbehxibaf}
+@keynote Quantum program analysis: Verification and Testing | Nengkun Yu {Nengkun Yu Dblpjdxjici}
+@talk A Static Analysis for High-Level Quantum Programming Languages | Nicola Assolini {Nicola Assolini Dblpdagxfjff}; Alessandra Di Pierro {Alessandra Di Pierro Dblppxalessandradipierro}; Isabella Mastroeni {Isabella Mastroeni Dblpcfxfjee}
+@talk Efficient Formal Verification of Quantum Error Correcting Programs | Qifan Huang {Qifan Huang Dblpdabxijdb}; Li Zhou {Li Zhou Dblpfexeaybd}; Wang Fang {Wang Fang Dblpeaaxhgdgyb}; Mingsheng Ying {Mingsheng Ying Dblpbdxgfcf}
+@talk Verifying Quantum Circuits in GAP | Scott Wesley {Scott Wesley Dblpcjhxfgae}
+@keynote Mitiq, a toolbox for quantum error mitigation and error suppression | Nathan Shammah {Nathan Shammah Dblpchexdajh}
+@talk Quantum Backtracking in Qrisp Applied to Sudoku Problems | Raphael Seidel {Raphael Seidel Dblpdaexefee}; René Zander {René Zander Dblpdgixgija}; Matic Petrič {Matic Petrič Dblpdgixghec}; Niklas Steinmann {Niklas Steinmann Dblpdgixghga}; David Liu {David Liu Dblpecxghig}; Nikolay Tcholtchev {Nikolay Tcholtchev Dblpibxhfjb}; Manfred Hauswirth {Manfred Hauswirth Dblphxmanfredhauswirth}
+@talk Classical Shadows for Property-Based Testing of Quantum Programs | Gabriel Joseph Pontolillo {Gabriel Joseph Pontolillo Dblpdcexafdb}; Connor Lenihan {Connor Lenihan Dblpdiixdehj}; Mohammad Reza Mousavi {Mohammad Reza Mousavi Dblpmxmohammadrezamousavi}; George Booth
+@talk Hybrid Quantum-Classical Machine Learning with String Diagrams | Alexander Koziell-Pipe {Alexander Koziell-Pipe Dblpechxjgid}; Aleks Kissinger {Aleks Kissinger Dblphcxhcga}
+@talk Classical Simulation of Quantum Circuits with Partial Interference Effects | Sinan Pehlivanoglu {Sinan Pehlivanoglu Dblpcjjxfijc}; Amr Sabry {Amr Sabry Dblpgfxgjde}

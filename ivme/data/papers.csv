@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,2003,session,Organizers,,,,ivme2003.txt
+1,2003,talk,Organizing committee,David Gregg (organizer); M. Anton Ertl (organizer),Organizers,,ivme2003.txt
+1,2003,session,Papers,,,,ivme2003.txt
+1,2003,paper,Embedding an interpreted language using higher-order functions and types,Norman Ramsey,Papers,,ivme2003.txt
+1,2003,paper,Executable JVM model for analytical reasoning: a study,Hanbing Liu; J Strother Moore,Papers,,ivme2003.txt
+1,2003,paper,A portable Virtual Machine target for Proof-Carrying Code,Michael Franz; Deepak Chandra; Andreas Gal; Vivek Haldar; Fermín Reig; Ning Wang,Papers,,ivme2003.txt
+1,2003,paper,Generation of fast interpreters for Huffman compressed bytecode,Mario Latendresse; Marc Feeley,Papers,,ivme2003.txt
+1,2003,paper,The case for virtual register machines,Brian Davis; Andrew Beatty; Kevin Casey; David Gregg; John Waldron,Papers,,ivme2003.txt
+1,2003,paper,Dynamic native optimization of interpreters,Gregory T. Sullivan; Derek Bruening; Iris Baron; Timothy Garnett; Saman P. Amarasinghe,Papers,,ivme2003.txt
+1,2003,paper,Joeq: a virtual machine and compiler infrastructure,John Whaley,Papers,,ivme2003.txt
+1,2003,paper,Engineering a customizable intermediate representation,Krzysztof Palacz; Jason Baker; Chapman Flack; Christian Grothoff; Hiroshi Yamauchi; Jan Vitek,Papers,,ivme2003.txt
+2,2004,session,Organizers,,,,ivme2004.txt
+2,2004,talk,Organizing committee,Michael Franz (organizer); Etienne M. Gagnon (organizer),Organizers,,ivme2004.txt
+2,2004,session,Papers,,,,ivme2004.txt
+2,2004,paper,Real-life JVM design for mobile devices,Bernd Mathiske,Papers,,ivme2004.txt
+2,2004,paper,Combining stack caching with dynamic superinstructions,M. Anton Ertl; David Gregg,Papers,,ivme2004.txt
+2,2004,paper,Code sharing among states for stack-caching interpreter,Jinzhan Peng; Gansha Wu; Guei-Yuan Lueh,Papers,,ivme2004.txt
+2,2004,paper,Interpreting programs in static single assignment form,Jeffery von Ronne; Ning Wang; Michael Franz,Papers,,ivme2004.txt
+2,2004,paper,Experiences with interpretation vs. translation in transmeta's code morphing software,Dean M. Deaver,Papers,,ivme2004.txt
+2,2004,paper,Complete translation of unsafe native code to safe bytecode,Brian Alliet; Adam Megacz,Papers,,ivme2004.txt
+2,2004,paper,Catenation and specialization for Tcl virtual machine performance,Benjamin Vitale; Tarek S. Abdelrahman,Papers,,ivme2004.txt
+2,2004,paper,Comparative performance analysis of mobile runtimes on Intel XScale® technology,Jason Domer; Murthi Nanja; Suresh Srinivas; Bhaktha Keshavachar,Papers,,ivme2004.txt
+2,2004,paper,Performance issues and resolutions for the .NET runtime virtual machine,Vance Morrison,Papers,,ivme2004.txt

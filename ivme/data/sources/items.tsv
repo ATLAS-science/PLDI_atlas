@@ -1,0 +1,25 @@
+# One row per programme item of IVME. Read by tools/import_items.py.
+year	kind	title	people	source
+2003	session	Organizers		https://dblp.org/db/conf/ivme/
+2003	talk	Organizing committee	David Gregg [organizer]#g/DavidGregg;M. Anton Ertl [organizer]#15/424	https://dblp.org/db/conf/ivme/
+2003	session	Papers		https://dblp.org/db/conf/ivme/
+2003	paper	Embedding an interpreted language using higher-order functions and types	Norman Ramsey#r/NormanRamsey	https://dblp.org/db/conf/ivme/
+2003	paper	Executable JVM model for analytical reasoning: a study	Hanbing Liu#96/6353;J Strother Moore#m/JStrotherMoore	https://dblp.org/db/conf/ivme/
+2003	paper	A portable Virtual Machine target for Proof-Carrying Code	Michael Franz#f/MichaelFranz;Deepak Chandra#28/4626;Andreas Gal#44/2121;Vivek Haldar#37/2181;Fermín Reig#25/2158;Ning Wang#46/2005	https://dblp.org/db/conf/ivme/
+2003	paper	Generation of fast interpreters for Huffman compressed bytecode	Mario Latendresse#71/6843;Marc Feeley#f/MarcFeeley	https://dblp.org/db/conf/ivme/
+2003	paper	The case for virtual register machines	Brian Davis#04/285;Andrew Beatty#59/3452;Kevin Casey#59/989;David Gregg#g/DavidGregg;John Waldron#04/4639	https://dblp.org/db/conf/ivme/
+2003	paper	Dynamic native optimization of interpreters	Gregory T. Sullivan#20/6484;Derek Bruening#69/5250;Iris Baron#322/3483;Timothy Garnett#82/5873;Saman P. Amarasinghe#a/SPAmarasinghe	https://dblp.org/db/conf/ivme/
+2003	paper	Joeq: a virtual machine and compiler infrastructure	John Whaley#29/3598	https://dblp.org/db/conf/ivme/
+2003	paper	Engineering a customizable intermediate representation	Krzysztof Palacz#49/5458;Jason Baker#69/2335;Chapman Flack#87/4965;Christian Grothoff#g/ChristianGrothoff;Hiroshi Yamauchi#67/1373;Jan Vitek#v/JanVitek	https://dblp.org/db/conf/ivme/
+2004	session	Organizers		https://dblp.org/db/conf/ivme/
+2004	talk	Organizing committee	Michael Franz [organizer]#f/MichaelFranz;Etienne M. Gagnon [organizer]#g/EtienneMGagnon	https://dblp.org/db/conf/ivme/
+2004	session	Papers		https://dblp.org/db/conf/ivme/
+2004	paper	Real-life JVM design for mobile devices	Bernd Mathiske#66/4864	https://dblp.org/db/conf/ivme/
+2004	paper	Combining stack caching with dynamic superinstructions	M. Anton Ertl#15/424;David Gregg#g/DavidGregg	https://dblp.org/db/conf/ivme/
+2004	paper	Code sharing among states for stack-caching interpreter	Jinzhan Peng#54/6166;Gansha Wu#18/1734;Guei-Yuan Lueh#14/6629	https://dblp.org/db/conf/ivme/
+2004	paper	Interpreting programs in static single assignment form	Jeffery von Ronne#69/5450;Ning Wang#46/2005;Michael Franz#f/MichaelFranz	https://dblp.org/db/conf/ivme/
+2004	paper	Experiences with interpretation vs. translation in transmeta's code morphing software	Dean M. Deaver#49/7788	https://dblp.org/db/conf/ivme/
+2004	paper	Complete translation of unsafe native code to safe bytecode	Brian Alliet#322/3629;Adam Megacz#45/6672	https://dblp.org/db/conf/ivme/
+2004	paper	Catenation and specialization for Tcl virtual machine performance	Benjamin Vitale#43/1537;Tarek S. Abdelrahman#a/TarekSAbdelrahman	https://dblp.org/db/conf/ivme/
+2004	paper	Comparative performance analysis of mobile runtimes on Intel XScale® technology	Jason Domer#175/7064;Murthi Nanja#78/1356;Suresh Srinivas#27/3155;Bhaktha Keshavachar#322/4077	https://dblp.org/db/conf/ivme/
+2004	paper	Performance issues and resolutions for the .NET runtime virtual machine	Vance Morrison#33/8783	https://dblp.org/db/conf/ivme/

@@ -1,0 +1,15 @@
+# IVME 2004, held with PLDI 2004
+# source: https://dblp.org/db/conf/ivme/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Michael Franz {Michael Franz Dblpfxmichaelfranz} [organizer]; Etienne M. Gagnon {Etienne M. Gagnon Dblpgxetiennemgagnon} [organizer]
+@session Papers | 
+Real-life JVM design for mobile devices | Bernd Mathiske {Bernd Mathiske Dblpggxeige}
+Combining stack caching with dynamic superinstructions | M. Anton Ertl {M. Anton Ertl Dblpbfxece}; David Gregg {David Gregg Dblpgxdavidgregg}
+Code sharing among states for stack-caching interpreter | Jinzhan Peng {Jinzhan Peng Dblpfexgbgg}; Gansha Wu {Gansha Wu Dblpbixbhde}; Guei-Yuan Lueh {Guei-Yuan Lueh Dblpbexggcj}
+Interpreting programs in static single assignment form | Jeffery von Ronne {Jeffery von Ronne Dblpgjxfefa}; Ning Wang {Ning Wang Dblpegxcaaf}; Michael Franz {Michael Franz Dblpfxmichaelfranz}
+Experiences with interpretation vs. translation in transmeta's code morphing software | Dean M. Deaver {Dean M. Deaver Dblpejxhhii}
+Complete translation of unsafe native code to safe bytecode | Brian Alliet {Brian Alliet Dblpdccxdgcj}; Adam Megacz {Adam Megacz Dblpefxgghc}
+Catenation and specialization for Tcl virtual machine performance | Benjamin Vitale {Benjamin Vitale Dblpedxbfdh}; Tarek S. Abdelrahman {Tarek S. Abdelrahman Dblpaxtareksabdelrahman}
+Comparative performance analysis of mobile runtimes on Intel XScale® technology | Jason Domer {Jason Domer Dblpbhfxhage}; Murthi Nanja {Murthi Nanja Dblphixbdfg}; Suresh Srinivas {Suresh Srinivas Dblpchxdbff}; Bhaktha Keshavachar {Bhaktha Keshavachar Dblpdccxeahh}
+Performance issues and resolutions for the .NET runtime virtual machine | Vance Morrison {Vance Morrison Dblpddxihid}

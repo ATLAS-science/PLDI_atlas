@@ -1,0 +1,19 @@
+# EGRAPHS 2025 (4th EGRAPHS), held with PLDI 2025
+# source: https://pldi25.sigplan.org/home/egraphs-2025 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Max Willsey {Max Willsey Dblpbjexcieg} [organizer]
+@session Programme | 
+@talk Cut Tracing with E-Graphs for Boolean FHE Circuit Synthesis | Julien de Castelnau {Julien de Castelnau Dblpebaxddge}; Mingfei Yu {Mingfei Yu Dblpciaxadjb}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
+@talk Optimizing Optimizations: Case Study on Detecting Specific Types of Mathematical Optimization Constraints with E-Graphs in JijModeling | Hiromi Ishii {Hiromi Ishii Dblpbghxgedh}; Taro Shimizu {Taro Shimizu Dblpbbixahfg}; Toshiki Teramura {Toshiki Teramura Dblpeajxjegb}
+@talk Using Equality Saturation and Stochastic Mutations for Molecular Dynamics Code Optimization | Oren Hecht {Oren Hecht Dblpdeexfggd}; Yotam M. Y. Feldman {Yotam M. Y. Feldman Dblpbjdxahhi}; Barak Hirshberg {Barak Hirshberg Dblpdjjxicia}; Hila Peleg {Hila Peleg Dblpbdaxjjde}
+@talk eqsat: An Equality Saturation Dialect for Non-destructive Rewriting | Jules Merckx {Jules Merckx Dblpeaaxhajj}; Alexandre Lopoukhine {Alexandre Lopoukhine Dblpdgaxgghh}; Samuel Coward {Samuel Coward Dblpchdxgacg}; Jianyi Cheng {Jianyi Cheng Dblpbjaxhhif}; Bjorn De Sutter {Bjorn De Sutter Dblpiaxfbbb}; Tobias Grosser {Tobias Grosser Dblpjbxjcdb}
+@talk Hatching Theory Instantiations with Yardbird | Cole Vick {Cole Vick Dblpcgcxdifb}; Samuel Thomas {Samuel Thomas Dblpcgixhfab}
+@talk Automated High-Level Synthesis Design Modularization via E-Graph Anti-Unification | Andy Wanna {Andy Wanna Dblpdgexadfi}; Cong Hao {Cong Hao Dblpbcjxcafj}; Theo Drane {Theo Drane Dblpcdxbajfe}
+@talk Destructive E-Graph Rewrites | Paul Zhang {Paul Zhang Dblpfgxfdei}; Yisu Remy Wang {Yisu Remy Wang Dblpbifxjjge}
+@talk Incremental Equality Saturation | Rupanshu Soi {Rupanshu Soi Dblpcifxfgfg}; Benjamin Driscoll {Benjamin Driscoll Dblpcifxfghb}; Ke Wang; Alex Aiken {Alex Aiken Dblpaxaaiken}
+@talk Oatlog: A performant ahead-of-time compiled e-graph engine | Loke Gustafsson; Erik Magnusson; Alejandro Luque Cerpa {Alejandro Luque Cerpa Dblpdbbxdhid}
+@talk Equality Saturation Guided by Large Language Models | Wentao Peng {Wentao Peng Dblpdhfxccjd}; Ruyi Ji {Ruyi Ji Dblpcbdxicie}; Yingfei Xiong {Yingfei Xiong Dblpicxcghd}
+@talk Machine Learning Guided Equality Saturation | Nicole Heinimann; Thomas Koehler {Thomas Koehler Dblpajxbcibyf}; Michel Steuwer {Michel Steuwer Dblpdfxbabab}
+@talk Omelets Need Onions: E-graphs Modulo Theories via Bottom Up E-Matching | Philip Zucker {Philip Zucker Dblpcijxgdeh}

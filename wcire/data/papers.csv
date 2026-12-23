@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,session,Organizers,,,,wcire2017.txt
+1,2017,talk,Organizing committee,Rudolf Eigenmann (organizer); Milind Kulkarni (organizer); Samuel P. Midkiff (organizer); Louis-Noël Pouchet (organizer),Organizers,,wcire2017.txt
+1,2017,session,Programme,,,,wcire2017.txt
+1,2017,talk,The ROSE Compiler Framework,Louis-Noël Pouchet,Programme,,wcire2017.txt
+1,2017,talk,The Spoofax Language Workbench,Eelco Visser,Programme,,wcire2017.txt
+1,2017,talk,Peeking into a polyhedral compiler through the Periscop toolkit,Oleksandr Zinenko,Programme,,wcire2017.txt
+1,2017,talk,JetBrains Meta Programming System (MPS),Oscar Rodriguez,Programme,,wcire2017.txt
+1,2017,talk,Polyhedral Compilation and Accelerator Programming with PENCIL and PPCG,Chandan Reddy,Programme,,wcire2017.txt
+1,2017,panel,Open Discussion: Building Infrastructure for Research and Education,Milind Kulkarni; Samuel P. Midkiff; Louis-Noël Pouchet,Programme,,wcire2017.txt
