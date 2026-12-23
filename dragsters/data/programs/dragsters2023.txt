@@ -1,0 +1,16 @@
+# DRAGSTERS 2023, held with PLDI 2023
+# source: https://pldi23.sigplan.org/home/dragsters-2023 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Gilbert Louis Bernstein {Gilbert Louis Bernstein Dblpbdcxdjah} [organizer]; Amir Shaikhha {Amir Shaikhha Dblpbedxgbig} [organizer]
+@session Programme | 
+@talk Matrix Decompositions over Database Joins | Dan Olteanu {Dan Olteanu Dblpoxdanolteanu}; Nils Vortmeier {Nils Vortmeier Dblpbccxiaff}; Dorde Zivanovic {Dorde Zivanovic Dblpdbhxhadd}
+@talk NASOQ: Numerically Accurate Sparsity-Oriented QP Solver | Kazem Cheshmi {Kazem Cheshmi Dblpbdjxidbi}; Maryam Mehri Dehnavi {Maryam Mehri Dehnavi Dblpbdcxiijb}
+@talk UniSparse: An Intermediate Language and Compiler for General Sparse Format Customization | Jie Liu {Jie Liu Dblpadxcbdeyhc}; Zhongyuan Zhao {Zhongyuan Zhao Dblpeaxjjfbye}; Zijian Ding {Zijian Ding Dblpbeixeifd}; Benjamin Brock {Benjamin Brock Dblpbfbxghai}; Hongbo Rong {Hongbo Rong Dblpccxdbeb}; Zhiru Zhang {Zhiru Zhang Dblpibxecch}
+@talk Unification as a means of completing partial data structures | Joachim Kristensen; Robin Kaarsgaard {Robin Kaarsgaard Dblpbgdxjiji}; Michael Kirkedal Thomsen {Michael Kirkedal Thomsen Dblphdxdfji}
+@talk Formalizing DRAGSTERS | Scott Kovach {Scott Kovach Dblpdcfxedgd}
+@talk Scaling Decision-Theoretic Probabilistic Programming Through Factorization | Minsung Cho {Minsung Cho Dblpcicxgbgf}; Steven Holtzen {Steven Holtzen Dblpbjaxifac}
+@keynote Portable Compilation of Sparse Computation | Fredrik Kjolstad {Fredrik Kjolstad Dblpgaxjgfg}
+@talk F-IVM: Analytics over Relational Databases under Updates | Ahmet Kara {Ahmet Kara Dblpcjxhbbhyc}; Milos Nikolic {Milos Nikolic Dblpfhxbadffyb}; Dan Olteanu {Dan Olteanu Dblpoxdanolteanu}; Haozhe Zhang {Haozhe Zhang Dblpcbixfdhiyb}
+@talk TeAAL: A Declarative Framework for Modeling Sparse Tensor Accelerators | Nandeeka Nayak {Nandeeka Nayak Dblpcjixifhg}; Toluwanimi O. Odemuyiwa {Toluwanimi O. Odemuyiwa Dblpdecxidbe}; Shubham Ugare {Shubham Ugare Dblpcchxdabe}; Christopher W. Fletcher {Christopher W. Fletcher Dblpcfxibgg}; Michael Pellauer {Michael Pellauer Dblpccxdjgj}; Joel S. Emer {Joel S. Emer Dblphdxccdb}

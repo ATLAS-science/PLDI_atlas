@@ -1,0 +1,159 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,session,Organizers,,,,array2014.txt
+1,2014,talk,Organizing committee,Laurie J. Hendren (organizer); Alex Rubinsteyn (organizer); Mary Sheeran (organizer); Jan Vitek (organizer),Organizers,,array2014.txt
+1,2014,session,Papers,,,,array2014.txt
+1,2014,paper,Exploiting Implicit Parallelism in Dynamic Array Programming Languages,Shams Mahmood Imam; Vivek Sarkar; David Leibs; Peter B. Kessler,Papers,,array2014.txt
+1,2014,paper,NOVA: A Functional Language for Data Parallelism,Alexander Collins; Dominik Grewe; Vinod Grover; Sean Lee; Adriana Susnea,Papers,,array2014.txt
+1,2014,paper,Abstracting Vector Architectures in Library Generators: Case Study Convolution Filters,Alen Stojanov; Georg Ofenbeck; Tiark Rompf; Markus Püschel,Papers,,array2014.txt
+1,2014,paper,Just-in-time Length Specialization of Dynamic Vector Code,Justin Talbot; Zachary DeVito; Pat Hanrahan,Papers,,array2014.txt
+1,2014,paper,A Local-View Array Library for Partitioned Global Address Space C++ Programs,Amir Kamil; Yili Zheng; Katherine A. Yelick,Papers,,array2014.txt
+1,2014,paper,GPGPU Composition with OCaml,Mathias Bourgoin; Emmanuel Chailloux,Papers,,array2014.txt
+1,2014,paper,Supporting Array Programming in X10,David Grove; Josh Milthorpe; Olivier Tardieu,Papers,,array2014.txt
+1,2014,paper,A Composable Array Function Interface for Heterogeneous Computing in Java,Juan José Fumero; Michel Steuwer; Christophe Dubach,Papers,,array2014.txt
+1,2014,paper,Just-in-time shape inference for array-based languages,Rahul Garg; Laurie J. Hendren,Papers,,array2014.txt
+1,2014,paper,Array Operators Using Multiple Dispatch: A design methodology for array implementations in dynamic languages,Jeff Bezanson; Jiahao Chen; Stefan Karpinski; Viral B. Shah; Alan Edelman,Papers,,array2014.txt
+1,2014,paper,"Co-dfns: Ancient Language, Modern Compiler",Aaron W. Hsu,Papers,,array2014.txt
+1,2014,paper,Extract and Extend Parallelism using C/C++ Extension for Array Notation on Multicore and Many-core Platforms: An Empirical Investigation with Quantitative Finance Examples,Shuo Li; Robert Geva,Papers,,array2014.txt
+1,2014,paper,On Predicting the Impact of Resource Redistributions in Streaming Applications,Merijn Verstraaten; Sven-Bodo Scholz,Papers,,array2014.txt
+1,2014,paper,Loo.py: transformation-based code generation for GPUs and CPUs,Andreas Klöckner,Papers,,array2014.txt
+1,2014,paper,Bounds Checking: An Instance of Hybrid Analysis,Troels Henriksen; Cosmin E. Oancea,Papers,,array2014.txt
+1,2014,paper,Multi-Target C Code Generation from MATLAB,João Bispo; Luís Reis; João M. P. Cardoso,Papers,,array2014.txt
+1,2014,paper,Compiling a Subset of APL Into a Typed Intermediate Language,Martin Elsman; Martin Dybdal,Papers,,array2014.txt
+2,2015,session,Organizers,,,,array2015.txt
+2,2015,talk,Organizing committee,Laurie J. Hendren (organizer); Hidehiko Masuhara (organizer); Mary Sheeran (organizer); Jan Vitek (organizer),Organizers,,array2015.txt
+2,2015,session,Papers,,,,array2015.txt
+2,2015,paper,Loo.py: from fortran to performance via transformation and substitution rules,Andreas Klöckner,Papers,,array2015.txt
+2,2015,paper,Techniques for efficient MATLAB-to-C compilation,João Bispo; Luís Reis; João M. P. Cardoso,Papers,,array2015.txt
+2,2015,paper,Compiling APL to accelerate through a typed array intermediate language,Michael Budde; Martin Dybdal; Martin Elsman,Papers,,array2015.txt
+2,2015,paper,Velociraptor: a compiler toolkit for array-based languages targeting CPUs and GPUs,Rahul Garg; Sameer Jagdale; Laurie J. Hendren,Papers,,array2015.txt
+2,2015,paper,Performance search engine driven by prior knowledge of optimization,Youngsung Kim; Pavol Cerný; John M. Dennis,Papers,,array2015.txt
+2,2015,paper,High-level accelerated array programming in the web browser,Mathias Bourgoin; Emmanuel Chailloux,Papers,,array2015.txt
+2,2015,paper,Accelerating information experts through compiler design,Aaron W. Hsu,Papers,,array2015.txt
+2,2015,paper,Fusing convolution kernels through tiling,Mahesh Ravishankar; Paulius Micikevicius; Vinod Grover,Papers,,array2015.txt
+2,2015,paper,Array programming in pascal,W. Paul Cockshott; Ciaran Mcreesh; Susanne Oehler; Youssef Gdura,Papers,,array2015.txt
+2,2015,paper,Abstract expressionism for parallel performance,Robert Bernecky; Sven-Bodo Scholz,Papers,,array2015.txt
+3,2016,session,Organizers,,,,array2016.txt
+3,2016,talk,Organizing committee,Martin Elsman (organizer); Clemens Grelck (organizer); Andreas Klöckner (organizer); David A. Padua (organizer),Organizers,,array2016.txt
+3,2016,session,Papers,,,,array2016.txt
+3,2016,paper,Data-race detection: the missing piece for an end-to-end semantic equivalence checker for parallelizing transformations of array-intensive programs,Kunal Banerjee; Soumyadip Banerjee; Santonu Sarkar,Papers,,array2016.txt
+3,2016,paper,Array program transformation with Loo.py by example: high-order finite elements,Andreas Klöckner; Lucas C. Wilcox; Timothy C. Warburton,Papers,,array2016.txt
+3,2016,paper,Design and GPGPU performance of Futhark's redomap construct,Troels Henriksen; Ken Friis Larsen; Cosmin E. Oancea,Papers,,array2016.txt
+3,2016,paper,Object support in an array-based GPGPU extension for Ruby,Matthias Springer; Hidehiko Masuhara,Papers,,array2016.txt
+3,2016,paper,The key to a data parallel compiler,Aaron W. Hsu,Papers,,array2016.txt
+3,2016,paper,TTC: a tensor transposition compiler for multiple architectures,Paul Springer; Aravind Sankaran; Paolo Bientinesi,Papers,,array2016.txt
+3,2016,paper,Automatic generation of parallel C code for stencil applications written in MATLAB,Johannes Spazier; Steffen Christgau; Bettina Schnor,Papers,,array2016.txt
+3,2016,paper,SSA-based MATLAB-to-C compilation and optimization,Luís Reis; João Bispo; João M. P. Cardoso,Papers,,array2016.txt
+3,2016,paper,Extending C++ with co-array semantics,Antoine Tran Tan; Hartmut Kaiser,Papers,,array2016.txt
+4,2017,session,Organizers,,,,array2017.txt
+4,2017,talk,Organizing committee,Martin Elsman (organizer); Clemens Grelck (organizer); Andreas Klöckner (organizer); David A. Padua (organizer); Edgar Solomonik (organizer),Organizers,,array2017.txt
+4,2017,session,Papers,,,,array2017.txt
+4,2017,paper,"Quad Ropes: immutable, declarative arrays with parallelizable operations",Florian Biermann; Peter Sestoft,Papers,,array2017.txt
+4,2017,paper,"An ELI-to-C compiler: design, implementation, and performance",Hanfeng Chen; Wai-Mee Ching; Laurie J. Hendren,Papers,,array2017.txt
+4,2017,paper,Array programming in Whiley,David J. Pearce,Papers,,array2017.txt
+4,2017,paper,Flexible data views: design and implementation,Leo Osvald; Tiark Rompf,Papers,,array2017.txt
+4,2017,paper,Portable vectorization and parallelization of C++ multi-dimensional array computations,Laurent Plagne; Kavoos Bojnourdi,Papers,,array2017.txt
+4,2017,paper,Efficient array slicing on the Intel Xeon Phi coprocessor,Benjamin Andreassen Bjørnseth; Jan Christian Meyer; Lasse Natvig,Papers,,array2017.txt
+4,2017,paper,Modular array-based GPU computing in a dynamically-typed language,Matthias Springer; Peter Wauligmann; Hidehiko Masuhara,Papers,,array2017.txt
+4,2017,paper,HPTT: a high-performance tensor transposition C++ library,Paul Springer; Tong Su; Paolo Bientinesi,Papers,,array2017.txt
+5,2018,session,Organizers,,,,array2018.txt
+5,2018,talk,Organizing committee,Sven-Bodo Scholz (organizer); Olin Shivers (organizer),Organizers,,array2018.txt
+5,2018,session,Papers,,,,array2018.txt
+5,2018,paper,A Rosetta Stone for array languages,Artjoms Sinkarovs; Robert Bernecky; Hans-Nikolai Vießmann; Sven-Bodo Scholz,Papers,,array2018.txt
+5,2018,paper,Petalisp: run time code generation for operations on strided arrays,Marco Heisig; Harald Köstler,Papers,,array2018.txt
+5,2018,paper,Profile-based vectorization for MATLAB,Patryk Kiepas; Jaroslaw Kozlak; Claude Tadonki; Corinne Ancourt,Papers,,array2018.txt
+5,2018,paper,Parallel programming with arrays in Kappa,Beatrice Åkerblom; Elias Castegren; Tobias Wrigstad,Papers,,array2018.txt
+5,2018,paper,Rank polymorphism viewed as a constraint problem,Justin Slepak; Panagiotis Manolios; Olin Shivers,Papers,,array2018.txt
+5,2018,paper,Proving a core code for FDM correct by 2 + dw tests,Magne Haveraaen,Papers,,array2018.txt
+5,2018,paper,Inner array inlining for structure of arrays layout,Matthias Springer; Yaozhu Sun; Hidehiko Masuhara,Papers,,array2018.txt
+5,2018,paper,An array API for finite difference methods,Eva Burrows; Helmer André Friis; Magne Haveraaen,Papers,,array2018.txt
+6,2019,session,Organizers,,,,array2019.txt
+6,2019,talk,Organizing committee,Jeremy Gibbons (organizer),Organizers,,array2019.txt
+6,2019,session,Papers,,,,array2019.txt
+6,2019,paper,Array processing on steroids for the SKA radio-telescope (keynote),Peter J. Braam,Papers,,array2019.txt
+6,2019,paper,Finite difference methods fengshui: alignment through a mathematics of arrays,Benjamin Chetioui; Lenore Mullin; Ole Abusdal; Magne Haveraaen; Jaakko Järvi; Sandra Macià,Papers,,array2019.txt
+6,2019,paper,Data-parallel flattening by expansion,Martin Elsman; Troels Henriksen; Niels Gustav Westphal Serup,Papers,,array2019.txt
+6,2019,paper,ALPyNA: acceleration of loops in Python for novel architectures,Dejice Jacob; Jeremy Singer,Papers,,array2019.txt
+6,2019,paper,High-level synthesis of functional patterns with Lift,Martin Kristien; Bruno Bodin; Michel Steuwer; Christophe Dubach,Papers,,array2019.txt
+6,2019,paper,Toward generalized tensor algebra for ab initio quantum chemistry methods,Erdal Mutlu; Karol Kowalski; Sriram Krishnamoorthy,Papers,,array2019.txt
+6,2019,paper,TeIL: a type-safe imperative tensor intermediate language,Norman A. Rink; Jerónimo Castrillón,Papers,,array2019.txt
+6,2019,paper,Convolutional neural networks in APL,Artjoms Sinkarovs; Robert Bernecky; Sven-Bodo Scholz,Papers,,array2019.txt
+6,2019,paper,Records with rank polymorphism,Justin Slepak; Olin Shivers; Panagiotis Manolios,Papers,,array2019.txt
+6,2019,paper,Linear algebraic depth-first search,Daniele G. Spampinato; Upasana Sridhar; Tze Meng Low,Papers,,array2019.txt
+7,2021,session,Organizers,,,,array2021.txt
+7,2021,talk,Organizing committee,Tze Meng Low (organizer); Jeremy Gibbons (organizer),Organizers,,array2021.txt
+7,2021,session,Papers,,,,array2021.txt
+7,2021,paper,Towards size-dependent types for array programming,Troels Henriksen; Martin Elsman,Papers,,array2021.txt
+7,2021,paper,Padding in the mathematics of arrays,Benjamin Chetioui; Ole Abusdal; Magne Haveraaen; Jaakko Järvi; Lenore Mullin,Papers,,array2021.txt
+7,2021,paper,Acceleration of lattice models for pricing portfolios of fixed-income derivatives,Wojciech Michal Pawlak; Marek Hlava; Martin Metaksov; Cosmin E. Oancea,Papers,,array2021.txt
+7,2021,paper,Array languages make neural networks fast,Artjoms Sinkarovs; Hans-Nikolai Vießmann; Sven-Bodo Scholz,Papers,,array2021.txt
+8,2022,session,Organizers,,,,array2022.txt
+8,2022,talk,Organizing committee,Troels Henriksen (organizer); Tze Meng Low (organizer),Organizers,,array2022.txt
+8,2022,session,Programme,,,,array2022.txt
+8,2022,talk,Distributed parallel computing with Futhark,Michaël El Kharroubi; Baptiste Coudray; Orestis Malaspinas,Programme,,array2022.txt
+8,2022,talk,Mech: An Array Programming Language for Robots (extended abstract),Corey Montella,Programme,,array2022.txt
+8,2022,talk,Probabilistic Array Programming on Galois Fields (extended abstract),Breandan Considine; Jin L. C. Guo; Xujie Si,Programme,,array2022.txt
+8,2022,session,Papers,,,,array2022.txt
+8,2022,paper,Parallel scan as a multidimensional array problem,Artjoms Sinkarovs; Sven-Bodo Scholz,Papers,,array2022.txt
+8,2022,paper,Distributed parallel computing with Futhark: a functional language to generate distributed parallel code,Michaël El Kharroubi; Baptiste Coudray; Orestis Malaspinas,Papers,,array2022.txt
+8,2022,paper,From functional to imperative: combining destination-passing style and views,Zhitao Lin; Christophe Dubach,Papers,,array2022.txt
+8,2022,paper,Using q-learning to select the best among functionally equivalent implementations,Meggie van den Oever; Lauren E. Grimley; Richard Michael Veras,Papers,,array2022.txt
+8,2022,paper,Combinatory logic and combinators in array languages,Conor Hoekstra,Papers,,array2022.txt
+9,2023,session,Organizers,,,,array2023.txt
+9,2023,talk,Organizing committee,Troels Henriksen (organizer); Mary Sheeran (organizer); Martin Elsman (organizer),Organizers,,array2023.txt
+9,2023,session,Programme,,,,array2023.txt
+9,2023,keynote,Performance vs. Correctness When Writing Low-Level HPC/Tensor/Array Code,Gilbert Louis Bernstein,Programme,,array2023.txt
+9,2023,talk,Array Programming via Multi-Dimensional Homomorphisms,Ari Rasch; Richard Schulze; Sergei Gorlatch,Programme,,array2023.txt
+9,2023,talk,OptiTrust: an Interactive Optimization Framework,Thomas Koehler; Arthur Charguéraud; Begatim Bytyqi; Damien Rouhling; Yann Barsamian,Programme,,array2023.txt
+9,2023,talk,Opportunities for Linear Algebraic Graph Databases,Yuttapichai Kerdcharoen; Upasana Sridhar; Tze Meng Low,Programme,,array2023.txt
+9,2023,session,Papers,,,,array2023.txt
+9,2023,paper,A MultiGPU Performance-Portable Solution for Array Programming Based on Kokkos,Pedro Valero-Lara; Jeffrey S. Vetter,Papers,,array2023.txt
+9,2023,paper,HERO-ML: A Very High-Level Array Language for Executable Modelling of Data Parallel Algorithms,Björn Lisper; Linus Källberg,Papers,,array2023.txt
+9,2023,paper,"U-Net CNN in APL: Exploring Zero-Framework, Zero-Library Machine Learning",Aaron W. Hsu; Rodrigo Girão Serrão,Papers,,array2023.txt
+9,2023,paper,Polymorphic Types with Polynomial Sizes,Jean-Louis Colaço; Baptiste Pauget; Marc Pouzet,Papers,,array2023.txt
+9,2023,paper,Towards Structured Algebraic Programming,Daniele G. Spampinato; Denis Jelovina; Jiawei Zhuang; Albert-Jan Nicholas Yzelman,Papers,,array2023.txt
+9,2023,paper,Faster APL with Lazy Extensions,Andrew Sengul,Papers,,array2023.txt
+10,2024,session,Organizers,,,,array2024.txt
+10,2024,talk,Organizing committee,Aaron Hsu (organizer); Artjoms Sinkarovs (organizer),Organizers,,array2024.txt
+10,2024,session,Programme,,,,array2024.txt
+10,2024,talk,AUTOMAP: Inferring Rank-Polymorphic Function Applications with Integer Linear Programming,Robert Schenck; Nikolaj Hey Hinnerskov; Troels Henriksen; Magnus Madsen; Martin Elsman,Programme,,array2024.txt
+10,2024,talk,"An LLP (q, k) Parser Generator",Lilje Henrich Due; Troels Henriksen,Programme,,array2024.txt
+10,2024,talk,Mechanical Proofs in an Array-Combinator Language,Nikolaj Hey Hinnerskov; Robert Schenck; Cosmin E. Oancea,Programme,,array2024.txt
+10,2024,talk,Translating Concepts of the Futhark Programming Language into an Extended Pi-Calculus,Chris Oliver Paulsen; Lars Jensen; Julian Teule; Hans Hüttel,Programme,,array2024.txt
+10,2024,talk,Apple Array Allocation,Vanessa McHale,Programme,,array2024.txt
+10,2024,talk,Zero-Overhead Parallel Scans for Multi-Core CPUs,Ivo Gabe de Wolff; David van Balen; Gabriele Keller; Trevor L. McDonell,Programme,,array2024.txt
+10,2024,talk,Nano-parsing: A Data-parallel Architecture for Perverse Parsing Environments,Aaron Hsu; Brandon Wilson,Programme,,array2024.txt
+10,2024,talk,On Structural Under and GPUs,Juuso Haavisto,Programme,,array2024.txt
+10,2024,talk,The Landscape of Formal Verification in APL: a Review with a Case Study in Quantum Computing,Santiago Núñez-Corrales; Phuong Cao; Bach Hoang,Programme,,array2024.txt
+10,2024,session,Papers,,,,array2024.txt
+10,2024,paper,Points for Free: Embedding Pointful Array Programming in Python,Jakub Bachurski; Alan Mycroft,Papers,,array2024.txt
+10,2024,paper,Work Assisting: Linking Task-Parallel Work Stealing with Data-Parallel Self Scheduling,Ivo Gabe de Wolff; Gabriele Keller,Papers,,array2024.txt
+10,2024,paper,Shray: An Owner-Compute Distributed Shared-Memory System,Stefan Schrijvers; Thomas Koopman; Sven-Bodo Scholz,Papers,,array2024.txt
+11,2025,session,Organizers,,,,array2025.txt
+11,2025,talk,Organizing committee,Sven-Bodo Scholz (organizer); Artjoms Sinkarovs (organizer),Organizers,,array2025.txt
+11,2025,session,Programme,,,,array2025.txt
+11,2025,keynote,Efficient array (and data) processing by leveraging structure,Amir Shaikhha,Programme,,array2025.txt
+11,2025,talk,(De/Re)-Composition of Array Computations via Multi-Dimensional Homomorphisms,Ari Rasch; Richard Schulze,Programme,,array2025.txt
+11,2025,talk,An MDH-Based DSL for Array Computations,Richard Schulze; Ari Rasch,Programme,,array2025.txt
+11,2025,talk,Kuiper: verified and efficient GPU programming,Guido Martínez; Jonáš Fiala; Abhinav Jangda; Angelica Moreira; Nikhil Swamy; Tyler Sorensen,Programme,,array2025.txt
+11,2025,session,Papers,,,,array2025.txt
+11,2025,paper,Structuring Arrays with Algebraic Shapes,Jakub Bachurski; Alan Mycroft; Dominic Orchard,Papers,,array2025.txt
+11,2025,paper,Accelerating the Static Analysis of Neural Networks by Batch Representation of Abstract Values,Guillaume Berthelot; Arnault Ioualalen; Matthieu Martel,Papers,,array2025.txt
+11,2025,paper,Gate Fusion Is Map Fusion,Martin Elsman; Troels Henriksen,Papers,,array2025.txt
+11,2025,paper,Array Programming on GPUs: Challenges and Opportunities,Xinyi Li; Mark Baranowski; Harvey Dam; Ganesh Gopalakrishnan,Papers,,array2025.txt
+12,2026,session,Organizers,,,,array2026.txt
+12,2026,talk,Organizing committee,Ganesh Gopalakrishnan (organizer); Artjoms Sinkarovs (organizer),Organizers,,array2026.txt
+12,2026,session,Programme,,,,array2026.txt
+12,2026,keynote,"Tiles, Bricks, and Layouts: How Aggregate Data Abstractions Aid in Optimizing Data Movement",Mary Hall,Programme,,array2026.txt
+12,2026,talk,Relational Cell Morphing: Automated Verification of Relational Properties of Array Programs,Weihao Qu; Marco Gaboardi; Hiroshi Unno; Eric Koskinen,Programme,,array2026.txt
+12,2026,talk,Graded Monoids for Dependently Typed Array Programming,Juuso Haavisto; Jeremy Gibbons,Programme,,array2026.txt
+12,2026,keynote,The Shape of Things to Come,Jared Roesch,Programme,,array2026.txt
+12,2026,talk,Tensor Algebra Equivalence Checker,Jubi Taneja; Tom St. John; Natalie Serrino,Programme,,array2026.txt
+12,2026,talk,Rhyme: A Multi-Paradigm Declarative Query Language,Ran Guo; Tiark Rompf,Programme,,array2026.txt
+12,2026,talk,Vectorizing Sparse Coiteration for Two-finger Loop Structure (Extended Abstract),Kabilan Mahathevan; Kirshanthan Sundararajah,Programme,,array2026.txt
+12,2026,talk,Lazy Arithmetic using Systolic Arrays for Closing the Verification Gap on Embedded Systems,Taisa Kushner; Ryan McCleeary; Martin Brain,Programme,,array2026.txt
+12,2026,talk,Towards a Linear-Algebraic Hypervisor,Breandan Considine,Programme,,array2026.txt
+12,2026,talk,Semantics as a Tool of Thought: Provenance-Aware Dimensional Checking in a Reactive Array IR,Christopher Buck,Programme,,array2026.txt
+12,2026,session,Papers,,,,array2026.txt
+12,2026,paper,Portable Anomaly Detection for Distributed PGAS Programs Based on Array Mapping Abstractions,Raneem Abu Yosef; Thomas Huddleston; Kirshanthan Sundararajah; Martin Kong,Papers,,array2026.txt
+12,2026,paper,Leveraging AI Ecosystem for Portable and Sustainable GPU Kernels in HPC,Yanbo Zhao; Zhaonan Meng; Sai Krishna Teja Varma Manthena; Xu Liu; Ajay Panyala; Jiajia Li,Papers,,array2026.txt
+12,2026,paper,Refined Remora: Constraining Array Shapes,Vadym Matviichuk; Olin Shivers,Papers,,array2026.txt

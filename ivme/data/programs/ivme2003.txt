@@ -1,0 +1,14 @@
+# IVME 2003, held with PLDI 2003
+# source: https://dblp.org/db/conf/ivme/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | David Gregg {David Gregg Dblpgxdavidgregg} [organizer]; M. Anton Ertl {M. Anton Ertl Dblpbfxece} [organizer]
+@session Papers | 
+Embedding an interpreted language using higher-order functions and types | Norman Ramsey {Norman Ramsey Dblprxnormanramsey}
+Executable JVM model for analytical reasoning: a study | Hanbing Liu {Hanbing Liu Dblpjgxgdfd}; J Strother Moore {J Strother Moore Dblpmxjstrothermoore}
+A portable Virtual Machine target for Proof-Carrying Code | Michael Franz {Michael Franz Dblpfxmichaelfranz}; Deepak Chandra {Deepak Chandra Dblpcixegcg}; Andreas Gal {Andreas Gal Dblpeexcbcb}; Vivek Haldar {Vivek Haldar Dblpdhxcbib}; Fermín Reig {Fermín Reig Dblpcfxcbfi}; Ning Wang {Ning Wang Dblpegxcaaf}
+Generation of fast interpreters for Huffman compressed bytecode | Mario Latendresse {Mario Latendresse Dblphbxgied}; Marc Feeley {Marc Feeley Dblpfxmarcfeeley}
+The case for virtual register machines | Brian Davis {Brian Davis Dblpaexcif}; Andrew Beatty {Andrew Beatty Dblpfjxdefc}; Kevin Casey {Kevin Casey Dblpfjxjij}; David Gregg {David Gregg Dblpgxdavidgregg}; John Waldron {John Waldron Dblpaexegdj}
+Dynamic native optimization of interpreters | Gregory T. Sullivan {Gregory T. Sullivan Dblpcaxgeie}; Derek Bruening {Derek Bruening Dblpgjxfcfa}; Iris Baron {Iris Baron Dblpdccxdeid}; Timothy Garnett {Timothy Garnett Dblpicxfihd}; Saman P. Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}
+Joeq: a virtual machine and compiler infrastructure | John Whaley {John Whaley Dblpcjxdfji}
+Engineering a customizable intermediate representation | Krzysztof Palacz {Krzysztof Palacz Dblpejxfefi}; Jason Baker {Jason Baker Dblpgjxcddf}; Chapman Flack {Chapman Flack Dblpihxejgf}; Christian Grothoff {Christian Grothoff Dblpgxchristiangrothoff}; Hiroshi Yamauchi {Hiroshi Yamauchi Dblpghxbdhd}; Jan Vitek {Jan Vitek Dblpvxjanvitek}

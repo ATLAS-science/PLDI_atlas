@@ -1,0 +1,10 @@
+# ARRAY 2021 (7th ARRAY), held with PLDI 2021
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Tze Meng Low {Tze Meng Low Dblpddxgdhi} [organizer]; Jeremy Gibbons {Jeremy Gibbons Dblpfdxbaja} [organizer]
+@session Papers | 
+Towards size-dependent types for array programming | Troels Henriksen {Troels Henriksen Dblpbejxjchi}; Martin Elsman {Martin Elsman Dblpjhxcagb}
+Padding in the mathematics of arrays | Benjamin Chetioui {Benjamin Chetioui Dblpcecxjefi}; Ole Abusdal {Ole Abusdal Dblpcecxjefd}; Magne Haveraaen {Magne Haveraaen Dblpffxegdg}; Jaakko Järvi {Jaakko Järvi Dblpebxcibc}; Lenore Mullin {Lenore Mullin Dblpadxbbji}
+Acceleration of lattice models for pricing portfolios of fixed-income derivatives | Wojciech Michal Pawlak {Wojciech Michal Pawlak Dblpcffxabhc}; Marek Hlava {Marek Hlava Dblpdafxhhgh}; Martin Metaksov {Martin Metaksov Dblpdafxhdhh}; Cosmin Eugen Oancea {Cosmin E. Oancea Dblpgjxcajc}
+Array languages make neural networks fast | Artjoms Sinkarovs {Artjoms Sinkarovs Dblpbdgxfffe}; Hans-Nikolai Vießmann {Hans-Nikolai Vießmann Dblpbigxaaae}; Sven-Bodo Scholz {Sven-Bodo Scholz Dblpbjxdieb}

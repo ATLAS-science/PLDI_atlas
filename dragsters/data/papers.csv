@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,session,Organizers,,,,dragsters2023.txt
+1,2023,talk,Organizing committee,Gilbert Louis Bernstein (organizer); Amir Shaikhha (organizer),Organizers,,dragsters2023.txt
+1,2023,session,Programme,,,,dragsters2023.txt
+1,2023,talk,Matrix Decompositions over Database Joins,Dan Olteanu; Nils Vortmeier; Dorde Zivanovic,Programme,,dragsters2023.txt
+1,2023,talk,NASOQ: Numerically Accurate Sparsity-Oriented QP Solver,Kazem Cheshmi; Maryam Mehri Dehnavi,Programme,,dragsters2023.txt
+1,2023,talk,UniSparse: An Intermediate Language and Compiler for General Sparse Format Customization,Jie Liu; Zhongyuan Zhao; Zijian Ding; Benjamin Brock; Hongbo Rong; Zhiru Zhang,Programme,,dragsters2023.txt
+1,2023,talk,Unification as a means of completing partial data structures,Joachim Kristensen; Robin Kaarsgaard; Michael Kirkedal Thomsen,Programme,,dragsters2023.txt
+1,2023,talk,Formalizing DRAGSTERS,Scott Kovach,Programme,,dragsters2023.txt
+1,2023,talk,Scaling Decision-Theoretic Probabilistic Programming Through Factorization,Minsung Cho; Steven Holtzen,Programme,,dragsters2023.txt
+1,2023,keynote,Portable Compilation of Sparse Computation,Fredrik Kjolstad,Programme,,dragsters2023.txt
+1,2023,talk,F-IVM: Analytics over Relational Databases under Updates,Ahmet Kara; Milos Nikolic; Dan Olteanu; Haozhe Zhang,Programme,,dragsters2023.txt
+1,2023,talk,TeAAL: A Declarative Framework for Modeling Sparse Tensor Accelerators,Nandeeka Nayak; Toluwanimi O. Odemuyiwa; Shubham Ugare; Christopher W. Fletcher; Michael Pellauer; Joel S. Emer,Programme,,dragsters2023.txt

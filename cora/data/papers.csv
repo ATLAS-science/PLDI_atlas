@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,session,Organizers,,,,cora2022.txt
+1,2022,talk,Organizing committee,Constantin Enea (organizer); Azadeh Farzan (organizer); Eric Koskinen (organizer),Organizers,,cora2022.txt
+1,2022,session,Programme,,,,cora2022.txt
+1,2022,talk,Practical Smart Contract Sharding with Commutativity Analysis,Ilya Sergey,Programme,,cora2022.txt
+1,2022,talk,Commutativity reasoning for automated distributed coordination,Mohsen Lesani,Programme,,cora2022.txt
+1,2022,talk,A Tree Clock Data Structure for Causal Orderings in Concurrent Executions,Andreas Pavlogiannis,Programme,,cora2022.txt
+1,2022,talk,Commutativity condition synthesis and language support for commute blocks,Eric Koskinen,Programme,,cora2022.txt
+1,2022,talk,Servois2: An Extended Commutativity Condition Synthesizer,Adam Chen,Programme,,cora2022.txt
+1,2022,talk,Commutativity Reasoning in the Civl Verifier,Shaz Qadeer,Programme,,cora2022.txt
+1,2022,talk,Commutativity in quantum computing,Jens Palsberg,Programme,,cora2022.txt
+1,2022,talk,Safety Proof Simplification Through Commutativity,Azadeh Farzan,Programme,,cora2022.txt
+1,2022,talk,Commutativity and Approximate Computing,Martin C. Rinard,Programme,,cora2022.txt
+1,2022,talk,Extending Commutativity via Safe Abstraction,Dominik Klumpp,Programme,,cora2022.txt
+1,2022,talk,Weakening Mazurkiewicz Traces,Umang Mathur,Programme,,cora2022.txt
+1,2022,talk,Mergeable Replicated Datatypes,Suresh Jagannathan,Programme,,cora2022.txt
+1,2022,talk,Testing Distributed Protocols using Communication Closure,Constantin Enea,Programme,,cora2022.txt
+1,2022,talk,Pretend synchrony: synchronous verification of asynchronous distributed programs,Klaus von Gleissenthall,Programme,,cora2022.txt

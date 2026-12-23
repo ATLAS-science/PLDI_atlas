@@ -1,0 +1,14 @@
+# Infer 2022 (3rd Infer), held with PLDI 2022
+# source: https://pldi22.sigplan.org/home/infer-2022 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Dulma Churchill {Dulma Churchill Dblpedixhbhh} [organizer]; Nikos Gorogiannis {Nikos Gorogiannis Dblpigxefdf} [organizer]; Jules Villard {Jules Villard Dblphjxgdhg} [organizer]
+@session Programme | 
+@talk Three years of analyzing Ada code with Infer: a retrospective | Boris Yakobowski {Boris Yakobowski Dblpibxdfdi}
+@talk Higher-order function specialization in Infer | Corentin De Souza
+@talk InfERL: Scalable and extensible static analysis for Erlang | Ákos Hajdu {Ákos Hajdu Dblpbfaxhibh}
+@talk Finding Real Bugs in Big Programs with Incorrectness Logic | Quang Loc Le {Quang Loc Le Dblpdcxiaji}; Azalea Raad {Azalea Raad Dblpiexjfci}; Jules Villard {Jules Villard Dblphjxgdhg}; Josh Berdine {Josh Berdine Dblpgbxbgcd}; Derek Dreyer {Derek Dreyer Dblpdxderekdreyer}; Peter W. O'Hearn {Peter W. O'Hearn Dblpoxpeterwohearn}
+@talk HIPPODROME: Data Race Repair using Static Analysis Summaries | Andreea Costea {Andreea Costea Dblpbdjxcfda}; Abhishek Tiwari {Abhishek Tiwari Dblpjbxbigbyb}; Sigmund Chianasta {Sigmund Chianasta Dblpcjjxbhgj}; Kishore R {Kishore R Dblpcjjxbgce}; Abhik Roychoudhury {Abhik Roychoudhury Dblpaexfiie}; Ilya Sergey {Ilya Sergey Dblphhxjhha}
+@talk Infer#'s journey to bring Infer to the .NET world | Xin Shi {Xin Shi Dblphaxebbf}; Xiaoyu Liu {Xiaoyu Liu Dblphixgbjf}; Matthew Jin {Matthew Jin Dblpiexgbad}; Neel Sundaresan {Neel Sundaresan Dblpsxneelsundaresan}
+@talk Infer in the cloud: An Overview of Infer Usage via Sonatype Lift | Rishav Mishra {Rishav Mishra Dblpeebxbeee}; Stephen Magill {Stephen Magill Dblpdaxfdga}

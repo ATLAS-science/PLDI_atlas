@@ -1,0 +1,15 @@
+# ASA 2023, held with PLDI 2023
+# source: https://pldi23.sigplan.org/home/asa-2023 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Satish Chandra {Satish Chandra Dblpcxsatishchandra} [organizer]; Michael Pradel {Michael Pradel Dblpcfxcbii} [organizer]; Roshanak Zilouchian Moghaddam {Roshanak Zilouchian Moghaddam Dblpigxjbe} [organizer]
+@session Programme | 
+@talk How Programmers Interact with AI Assistants | Nadia Polikarpova {Nadia Polikarpova Dblpbdxheij}
+@talk A Cambrian Explosion for Software Development Tools | Emery D. Berger {Emery D. Berger Dblpjixeeih}
+@talk Towards Code-Aware AI Models for Code | Baishakhi Ray {Baishakhi Ray Dblphexbjgj}
+@talk Differentiable Symbolic Execution | Swarat Chaudhuri {Swarat Chaudhuri Dblpdhxgbaa}
+@talk Program Analysis at Uber Scale | Raj Barik {Raj Barik Dblpicxdcie}
+@talk Why can't we all just get along? Training SA and AI tools to communicate | Yaniv David {Yaniv David Dblpbefxbade}
+@talk AI-based Program Analysis via Relevance and Similarity | Kihong Heo {Kihong Heo Dblpbhxbbfbf}
+@talk ItyFuzz: Snapshot-Based Fuzzer for Onchain Smart Contract Auditing | Koushik Sen {Koushik Sen Dblpaexebi}

@@ -1,0 +1,14 @@
+# DeepSpec 2017, held with PLDI 2017
+# source: https://pldi17.sigplan.org/track/dsw-2017-papers (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Lennart Beringer {Lennart Beringer Dblpbxlberinger} [organizer]; Adam Chlipala {Adam Chlipala Dblpfcxhjg} [organizer]
+@session Programme | 
+@talk Building Faith in Experts: Applying Formal Verification to Cryptography | Dominic Rizzo {Dominic Rizzo Dblpajxfafd}
+@talk Correct-by-Construction Generation of Fast Code for Elliptic Curves | Adam Chlipala {Adam Chlipala Dblpfcxhjg}
+@talk Introduction to verification using the VST | Lennart Beringer {Lennart Beringer Dblpbxlberinger}
+@talk Using formal tools to develop high-assurance software for autonomous ground vehicles | Aleksey Nogin {Aleksey Nogin Dblpdhxciea}
+@talk Verifying concurrent C programs with the Verified Software Toolchain | Andrew W. Appel {Andrew W. Appel Dblpaxawappel}
+@talk Challenges in Analysing Virtualisation Stacks | Michael Tautschnig {Michael Tautschnig Dblpbixbdcd}
+@talk CertiKOS: A Breakthrough toward Hacker-Resistant Operating Systems | Zhong Shao {Zhong Shao Dblpdjjxajefyb}

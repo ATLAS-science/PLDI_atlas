@@ -1,0 +1,85 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,session,Organizers,,,,egraphs2022.txt
+1,2022,talk,Organizing committee,Zachary Tatlock (organizer); Max Willsey (organizer),Organizers,,egraphs2022.txt
+1,2022,session,Programme,,,,egraphs2022.txt
+1,2022,talk,Sketch-Guided Equality Saturation,Thomas Koehler,Programme,,egraphs2022.txt
+1,2022,talk,Synthesizing Mathematical Identities with E-graphs,Ian Briggs; Pavel Panchekha,Programme,,egraphs2022.txt
+1,2022,talk,Logging an Egg: Datalog on E-Graphs,Philip Zucker,Programme,,egraphs2022.txt
+1,2022,talk,Chasing an egg,Yihong Zhang,Programme,,egraphs2022.txt
+1,2022,talk,ECTAs: E-Graphs Better (at Encoding),James Koppel; Zheng Guo; Edsko de Vries; Armando Solar-Lezama; Nadia Polikarpova,Programme,,egraphs2022.txt
+1,2022,talk,"E-Graphs, VSAs, and Tree Automata: a Rosetta Stone",Yisu Remy Wang; James Koppel; Altan Haan; Josh Pollock,Programme,,egraphs2022.txt
+1,2022,talk,Equality Saturation as a Tactic for Proof Assistants,Andrés Goens; Siddharth Bhat,Programme,,egraphs2022.txt
+1,2022,talk,Towards Optimising Certified Programs by Proof Rewriting,Kiran Gopinathan; Ilya Sergey,Programme,,egraphs2022.txt
+1,2022,talk,Quiche: A Python Implementation of E-Graphs,Rebecca Swords,Programme,,egraphs2022.txt
+1,2022,talk,Optimizing Large Integer Multiplier on FPGAs Using Equality Saturation,Ecenur Ustun; Jiaqi Yin; Zhiru Zhang,Programme,,egraphs2022.txt
+1,2022,talk,Wasm-mutate: Fuzzing WebAssembly Compilers with E-Graphs,Javier Cabrera Arteaga; Nicholas Fitzgerald; Martin Monperrus; Benoit Baudry,Programme,,egraphs2022.txt
+1,2022,talk,QuEgg: Automatic Optimization of Quantum Circuits Using Equality Graphs,Spencer King,Programme,,egraphs2022.txt
+1,2022,talk,On the Optimization of Equivalent Concurrent Computations,Henrich Lauko; Lukáš Korenčik; Peter Goodman,Programme,,egraphs2022.txt
+1,2022,talk,Abstract Interpretation on E-Graphs,Samuel Coward; George A. Constantinides; Theo Drane,Programme,,egraphs2022.txt
+1,2022,talk,Colored E-Graph: Supporting Multiple Equivalence Relations with Resource Sharing,Eytan Singher; Shachar Itzhaky,Programme,,egraphs2022.txt
+1,2022,talk,"Toward a Unified Framework for Program Optimization, Bug-Finding, and Repair",Jordan Schmerge; Jake Vossen; Jedidiah McClurg,Programme,,egraphs2022.txt
+2,2023,session,Organizers,,,,egraphs2023.txt
+2,2023,talk,Organizing committee,Zachary Tatlock (organizer); Max Willsey (organizer),Organizers,,egraphs2023.txt
+2,2023,session,Programme,,,,egraphs2023.txt
+2,2023,keynote,ægraphs: Acyclic E-graphs for Efficient Optimization in a Production Compiler,Chris Fallin,Programme,,egraphs2023.txt
+2,2023,keynote,Building an SQL Optimizer with Egg,Runji Wang,Programme,,egraphs2023.txt
+2,2023,talk,Automating Constraint-Aware Datapath Optimization using E-Graphs,Samuel Coward; George A. Constantinides; Theo Drane,Programme,,egraphs2023.txt
+2,2023,talk,egglog In Practice: Automatically Improving Floating-point Error,Oliver Flatt; Yihong Zhang,Programme,,egraphs2023.txt
+2,2023,talk,Optimizing Stateful Dataflow with Local Rewrites,Shadaj Laddad; Conor Power; Tyler Hou; Alvin Cheung; Joseph M. Hellerstein,Programme,,egraphs2023.txt
+2,2023,talk,Egg-smol Python: A Pythonic Library for E-graphs,Saul Shanabrook,Programme,,egraphs2023.txt
+2,2023,talk,KestRel: Relational Verification using E-Graphs for Program Alignment,Robert Dickerson; Benjamin Delaware,Programme,,egraphs2023.txt
+2,2023,talk,Partially Complete Quantifier Elimination,Isabel Garcia-Contreras; Hari Govind V. K.; Sharon Shoham; Arie Gurfinkel,Programme,,egraphs2023.txt
+2,2023,talk,Ensuring the termination of equality saturation for terminating term rewriting systems,Yihong Zhang; Oliver Flatt,Programme,,egraphs2023.txt
+2,2023,talk,Optimizing Beta-Reduction in E-Graphs,Emmanuel Anaya Gonzalez; Cole Kurashige; Aditya Giridharan; Nadia Polikarpova,Programme,,egraphs2023.txt
+2,2023,talk,Improving Term Extraction with Acyclic Constraints,Mike He; Haichen Dong; Sharad Malik; Aarti Gupta,Programme,,egraphs2023.txt
+2,2023,talk,E-graph Extraction Using ZDDs,Eli Rosenthal,Programme,,egraphs2023.txt
+3,2024,session,Organizers,,,,egraphs2024.txt
+3,2024,talk,Organizing committee,Max Willsey (organizer),Organizers,,egraphs2024.txt
+3,2024,session,Programme,,,,egraphs2024.txt
+3,2024,talk,E-graphs and Automated Reasoning: Looking back to look forward,Philip Zucker,Programme,,egraphs2024.txt
+3,2024,talk,Equivalence Hypergraphs: E-Graphs for Monoidal Theories,Aleksei Tiurin; Chris Barrett; Dan Ghica,Programme,,egraphs2024.txt
+3,2024,talk,Slotted E-Graphs,Rudi Schneider; Thomas Koehler; Michel Steuwer,Programme,,egraphs2024.txt
+3,2024,talk,Towards Relational Contextual Equality Saturation,Tyler Hou; Shadaj Laddad; Joseph M. Hellerstein,Programme,,egraphs2024.txt
+3,2024,talk,Performant Dynamically Typed E-Graphs in Pure Julia,Alessandro Cheli; Niklas Heim,Programme,,egraphs2024.txt
+3,2024,talk,EGSTRA: E-Graph-Based Strategy for Test Suite Reduction and Abstraction,Sabrina Reis; Matthew Sottile,Programme,,egraphs2024.txt
+3,2024,talk,Powered by Less: Low Power Circuit Synthesis,Samuel Coward; Theo Drane; Emiliano Morini; George A. Constantinides,Programme,,egraphs2024.txt
+3,2024,talk,Algorithm-Aware Hardware Optimization using E-Graph Rewriting: how should we marry software and hardware?,Jianyi Cheng; Samuel Coward; Rafael Barbalho; Theo Drane,Programme,,egraphs2024.txt
+3,2024,talk,Loop Saturation for Scalable High-Level Synthesis,Camille Bossut; Qirun Zhang; Cong Hao,Programme,,egraphs2024.txt
+3,2024,talk,SpEQ: Translation of Sparse Codes using Equivalences,Avery Laird; Bangtian Liu; Nikolaj Bjørner; Maryam Mehri Dehnavi,Programme,,egraphs2024.txt
+3,2024,talk,Automated Proof Generation for Associative and Distributive Rewriting with E-Graphs,Adrian Lehmann; Ben Caldwell; John Reppy; Robert Rand,Programme,,egraphs2024.txt
+3,2024,talk,superVer: Verifying Probabilistic Independence of Systems of Expressions using Equality Saturation,Alexander Treff; Pajam Pauls; Maximilian Orlt; Marc Gourjon,Programme,,egraphs2024.txt
+3,2024,talk,Bridging Syntax and Semantics of Lean Expressions in E-Graphs,Marcus Rossel; Andrés Goens,Programme,,egraphs2024.txt
+3,2024,talk,Disequalities in E-Graphs: An Experiment,George Zakhour; Pascal Weisenburger; Guido Salvaneschi,Programme,,egraphs2024.txt
+4,2025,session,Organizers,,,,egraphs2025.txt
+4,2025,talk,Organizing committee,Max Willsey (organizer),Organizers,,egraphs2025.txt
+4,2025,session,Programme,,,,egraphs2025.txt
+4,2025,talk,Cut Tracing with E-Graphs for Boolean FHE Circuit Synthesis,Julien de Castelnau; Mingfei Yu; Giovanni De Micheli,Programme,,egraphs2025.txt
+4,2025,talk,Optimizing Optimizations: Case Study on Detecting Specific Types of Mathematical Optimization Constraints with E-Graphs in JijModeling,Hiromi Ishii; Taro Shimizu; Toshiki Teramura,Programme,,egraphs2025.txt
+4,2025,talk,Using Equality Saturation and Stochastic Mutations for Molecular Dynamics Code Optimization,Oren Hecht; Yotam M. Y. Feldman; Barak Hirshberg; Hila Peleg,Programme,,egraphs2025.txt
+4,2025,talk,eqsat: An Equality Saturation Dialect for Non-destructive Rewriting,Jules Merckx; Alexandre Lopoukhine; Samuel Coward; Jianyi Cheng; Bjorn De Sutter; Tobias Grosser,Programme,,egraphs2025.txt
+4,2025,talk,Hatching Theory Instantiations with Yardbird,Cole Vick; Samuel Thomas,Programme,,egraphs2025.txt
+4,2025,talk,Automated High-Level Synthesis Design Modularization via E-Graph Anti-Unification,Andy Wanna; Cong Hao; Theo Drane,Programme,,egraphs2025.txt
+4,2025,talk,Destructive E-Graph Rewrites,Paul Zhang; Yisu Remy Wang,Programme,,egraphs2025.txt
+4,2025,talk,Incremental Equality Saturation,Rupanshu Soi; Benjamin Driscoll; Ke Wang; Alex Aiken,Programme,,egraphs2025.txt
+4,2025,talk,Oatlog: A performant ahead-of-time compiled e-graph engine,Loke Gustafsson; Erik Magnusson; Alejandro Luque Cerpa,Programme,,egraphs2025.txt
+4,2025,talk,Equality Saturation Guided by Large Language Models,Wentao Peng; Ruyi Ji; Yingfei Xiong,Programme,,egraphs2025.txt
+4,2025,talk,Machine Learning Guided Equality Saturation,Nicole Heinimann; Thomas Koehler; Michel Steuwer,Programme,,egraphs2025.txt
+4,2025,talk,Omelets Need Onions: E-graphs Modulo Theories via Bottom Up E-Matching,Philip Zucker,Programme,,egraphs2025.txt
+5,2026,session,Organizers,,,,egraphs2026.txt
+5,2026,talk,Organizing committee,Max Willsey (organizer),Organizers,,egraphs2026.txt
+5,2026,session,Programme,,,,egraphs2026.txt
+5,2026,talk,From Rewriting to Fixpoints: Solving Recursive Equations with E-Graphs,Samuel Coward; Cheng Zhang; Philip Zucker; Alexandra Silva,Programme,,egraphs2026.txt
+5,2026,talk,Lifting E-Graphs: A Function Isn't a Constant,Philip Zucker,Programme,,egraphs2026.txt
+5,2026,talk,Predicate E-Graphs with Symbolic Conditional Rewriting,Anders Ågren Thuné; Johannes Borgström; Lars-Henrik Eriksson; John Högberg; Tjark Weber; Tobias Wrigstad,Programme,,egraphs2026.txt
+5,2026,talk,A Semi-Persistent E-Graph with Native AC Canonization and Leapfrog AC Matching,Remi Delmas,Programme,,egraphs2026.txt
+5,2026,talk,Associativity and Commutativity in Equality Saturation,Tarik Rosin; Marcel Ullrich; Sebastian Hack,Programme,,egraphs2026.txt
+5,2026,talk,Augmenting Rewrite Rule Sets via Knuth-Bendix Completion,Michael Schifferer; Marcel Ullrich; Sebastian Hack,Programme,,egraphs2026.txt
+5,2026,talk,E-graphs modulo theories,Sofia Brookie,Programme,,egraphs2026.txt
+5,2026,talk,Rewrite System Showdown: Stochastic Search vs. EqSat,Qiantan Hong; Rupanshu Soi; Yihong Zhang; Alex Aiken,Programme,,egraphs2026.txt
+5,2026,talk,A Joint Approach to Instruction Scheduling and Algebraic Rewriting with E-Graphs,Qiantan Hong; Rupanshu Soi; Alex Aiken,Programme,,egraphs2026.txt
+5,2026,talk,Answer Set Programming for Egg Extraction and More,Ziyi Yang; Ilya Sergey,Programme,,egraphs2026.txt
+5,2026,talk,CERES: Making Equality Saturation Memory-Scalable,Akash Pardeshi; Devansh Jain; Saatvik Lochan; Mihir Tandon; Marco Frigo; Chamika Sudusinghe; Damitha Lenadora; Charith Mendis,Programme,,egraphs2026.txt
+5,2026,talk,Relational E-matching in an SMT solver,Amar Shah; Marijn Heule; Bryan Parno; Max Willsey,Programme,,egraphs2026.txt
+5,2026,talk,E-Stitch: Top-Down Library Learning for E-Graphs,Kavi Gupta; Maddy Bowers; Armando Solar-Lezama,Programme,,egraphs2026.txt
+5,2026,talk,"Optimizing Optimizations, Declaratively: Optimizing the Higher-Order Functions in Mathematical Optimization with egglog",Hiromi Ishii,Programme,,egraphs2026.txt
+5,2026,talk,Poseidon: Profile-Guided Numerical Rewriting at Full-Application Scale,Siyuan Brant Qian; Vimarsh Sathia; Ivan Ivanov; Jan Hueckelheim; Paul Hovland; William S. Moses,Programme,,egraphs2026.txt

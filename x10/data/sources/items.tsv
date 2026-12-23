@@ -1,0 +1,32 @@
+# One row per programme item of X10. Read by tools/import_items.py.
+year	kind	title	people	source
+2013	session	Organizers		https://dblp.org/db/conf/pldi/
+2013	talk	Organizing committee	Michael Hind [organizer]#40/6652;David Grove [organizer]#65/2846	https://dblp.org/db/conf/pldi/
+2013	session	Papers		https://dblp.org/db/conf/pldi/
+2013	paper	A tutorial on X10 and its implementation	David Grove#65/2846	https://dblp.org/db/conf/pldi/
+2013	paper	First steps to compiling Matlab to X10	Vineet Kumar#88/5106;Laurie J. Hendren#h/LaurieJHendren	https://dblp.org/db/conf/pldi/
+2013	paper	Invasive computing in HPC with X10	Hans-Joachim Bungartz#b/HansJoachimBungartz;Christoph Riesinger#140/0943;Martin Schreiber#07/9637;Gregor Snelting#s/GregorSnelting;Andreas Zwinkau#12/9050	https://dblp.org/db/conf/pldi/
+2013	paper	Achieving load-balancing in power system parallel contingency analysis using X10 programming language	Siddhartha Kumar Khaitan#53/7534;James D. McCalley#67/3462	https://dblp.org/db/conf/pldi/
+2013	paper	X10 at scale	Olivier Tardieu#93/5732	https://dblp.org/db/conf/pldi/
+2013	paper	Hybrid parallel task placement in X10	Jeeva Paudel#39/7538;Olivier Tardieu#93/5732;José Nelson Amaral#a/JoseNelsonAmaral	https://dblp.org/db/conf/pldi/
+2013	paper	Java interoperability in managed X10	Mikio Takeuchi#74/6968;David Cunningham#09/4798;David Grove#65/2846;Vijay A. Saraswat#s/VijayASaraswat	https://dblp.org/db/conf/pldi/
+2015	session	Organizers		https://dblp.org/db/conf/pldi/
+2015	talk	Organizing committee	Olivier Tardieu [organizer]#93/5732;José Nelson Amaral [organizer]#a/JoseNelsonAmaral	https://dblp.org/db/conf/pldi/
+2015	session	Papers		https://dblp.org/db/conf/pldi/
+2015	paper	Revisiting loop transformations with x10 clocks	Tomofumi Yuki#14/8025	https://dblp.org/db/conf/pldi/
+2015	paper	Local parallel iteration in x10	Josh Milthorpe#96/1221	https://dblp.org/db/conf/pldi/
+2015	paper	Cutting out the middleman: OS-level support for x10 activities	Manuel Mohr#82/9655;Sebastian Buchwald#13/8696;Andreas Zwinkau#12/9050;Christoph Erhardt#43/11521;Benjamin Oechslein#95/7453;Jens Schedel#92/9714;Daniel Lohmann#57/863	https://dblp.org/db/conf/pldi/
+2015	paper	Optimization of x10 programs with ROSE compiler infrastructure	Michihiro Horie#06/1678;Mikio Takeuchi#74/6968;Kiyokuni Kawachiya#43/3549;David Grove#65/2846	https://dblp.org/db/conf/pldi/
+2015	paper	The APGAS library: resilient parallel and distributed programming in Java 8	Olivier Tardieu#93/5732	https://dblp.org/db/conf/pldi/
+2015	paper	Towards an efficient fault-tolerance scheme for GLB	Claudia Fohry#80/9082;Marco Bungart#159/1580;Jonas Posner#159/1583	https://dblp.org/db/conf/pldi/
+2015	paper	Scalable parallel numerical constraint solver using global load balancing	Daisuke Ishii#11/680;Kazuki Yoshizoe#19/5077;Toyotaro Suzumura#99/844	https://dblp.org/db/conf/pldi/
+2016	session	Organizers		https://dblp.org/db/conf/pldi/
+2016	talk	Organizing committee	Claudia Fohry [organizer]#80/9082;Olivier Tardieu [organizer]#93/5732	https://dblp.org/db/conf/pldi/
+2016	session	Papers		https://dblp.org/db/conf/pldi/
+2016	paper	Control structure overloading in X10	Louis Mandel#99/1246;Josh Milthorpe#96/1221;Olivier Tardieu#93/5732	https://dblp.org/db/conf/pldi/
+2016	paper	A memory model for X10	Andreas Zwinkau#12/9050	https://dblp.org/db/conf/pldi/
+2016	paper	Cooperation vs. coordination for lifeline-based global load balancing in APGAS	Jonas Posner#159/1583;Claudia Fohry#80/9082	https://dblp.org/db/conf/pldi/
+2016	paper	Resilient X10 over MPI user level failure mitigation	Sara S. Hamouda#169/1089;Benjamin Herta#115/4375;Josh Milthorpe#96/1221;David Grove#65/2846;Olivier Tardieu#93/5732	https://dblp.org/db/conf/pldi/
+2016	paper	ActorX10: an actor library for X10	Sascha Roloff#05/11061;Alexander Pöppl#173/0520;Tobias Schwarzer#137/4283;Stefan Wildermann#24/5422;Michael Bader#14/1333;Michael Glaß#57/6207;Frank Hannig#94/1143;Jürgen Teich#t/JurgenTeich	https://dblp.org/db/conf/pldi/
+2016	paper	SWE-X10: an actor-based and locally coordinated solver for the shallow water equations	Alexander Pöppl#173/0520;Michael Bader#14/1333	https://dblp.org/db/conf/pldi/
+2016	paper	A case for distributed work-stealing in regular applications	Brendan Sheridan#141/0560;Jeremy T. Fineman#37/2868	https://dblp.org/db/conf/pldi/

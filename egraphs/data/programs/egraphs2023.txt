@@ -1,0 +1,19 @@
+# EGRAPHS 2023 (2nd EGRAPHS), held with PLDI 2023
+# source: https://pldi23.sigplan.org/home/egraphs-2023 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Zachary Tatlock {Zachary Tatlock Dblpcexciii} [organizer]; Max Willsey {Max Willsey Dblpbjexcieg} [organizer]
+@session Programme | 
+@keynote ægraphs: Acyclic E-graphs for Efficient Optimization in a Production Compiler | Chris Fallin {Chris Fallin Dblpfgxjccg}
+@keynote Building an SQL Optimizer with Egg | Runji Wang {Runji Wang Dblpcfgxjfjc}
+@talk Automating Constraint-Aware Datapath Optimization using E-Graphs | Samuel Coward {Samuel Coward Dblpchdxgacg}; George A. Constantinides {George A. Constantinides Dblpdixbjgg}; Theo Drane {Theo Drane Dblpcdxbajfe}
+@talk egglog In Practice: Automatically Improving Floating-point Error | Oliver Flatt {Oliver Flatt Dblpcgcxdjii}; Yihong Zhang {Yihong Zhang Dblpchexgfafye}
+@talk Optimizing Stateful Dataflow with Local Rewrites | Shadaj Laddad {Shadaj Laddad Dblpciaxidba}; Conor Power {Conor Power Dblpdcxhhii}; Tyler Hou {Tyler Hou Dblpdejxhgjj}; Alvin Cheung {Alvin Cheung Dblpbgxejbf}; Joseph M. Hellerstein {Joseph M. Hellerstein Dblphxjosephmhellerstein}
+@talk Egg-smol Python: A Pythonic Library for E-graphs | Saul Shanabrook {Saul Shanabrook Dblpcdexegji}
+@talk KestRel: Relational Verification using E-Graphs for Program Alignment | Robert Dickerson {Robert Dickerson Dblpcfixafed}; Benjamin Delaware {Benjamin Delaware Dblpaixdehi}
+@talk Partially Complete Quantifier Elimination | Isabel Garcia-Contreras {Isabel Garcia-Contreras Dblpbifxbaee}; Hari Govind V. K. {Hari Govind V. K. Dblpcaexcfdf}; Sharon Shoham {Sharon Shoham Dblpjcxbci}; Arie Gurfinkel {Arie Gurfinkel Dblpeexdfdc}
+@talk Ensuring the termination of equality saturation for terminating term rewriting systems | Yihong Zhang {Yihong Zhang Dblpchexgfafye}; Oliver Flatt {Oliver Flatt Dblpcgcxdjii}
+@talk Optimizing Beta-Reduction in E-Graphs | Emmanuel Anaya Gonzalez {Emmanuel Anaya Gonzalez Dblpdhixbgcc}; Cole Kurashige {Cole Kurashige Dblpdjaxdfai}; Aditya Giridharan {Aditya Giridharan Dblpdjaxddfg}; Nadia Polikarpova {Nadia Polikarpova Dblpbdxheij}
+@talk Improving Term Extraction with Acyclic Constraints | Mike He {Mike He Dblpbgaxfdjh}; Haichen Dong {Haichen Dong Dblpdexeide}; Sharad Malik {Sharad Malik Dblphjxgjde}; Aarti Gupta {Aarti Gupta Dblpbixcccj}
+@talk E-graph Extraction Using ZDDs | Eli Rosenthal {Eli Rosenthal Dblpcaaxigag}

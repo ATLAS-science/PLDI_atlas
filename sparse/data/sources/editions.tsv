@@ -1,0 +1,4 @@
+# One row per edition of Sparse. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2024	0	pldi	June 25, 2024	Copenhagen, Denmark	https://pldi24.sigplan.org/home/sparse-2024
+2	2025	0	pldi	June 16, 2025	Seoul, South Korea	https://pldi25.sigplan.org/home/sparse-2025

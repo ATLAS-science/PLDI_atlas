@@ -1,0 +1,12 @@
+# FMS 2016, held with PLDI 2016
+# source: https://pldi16.sigplan.org/track/FMS-2016-papers (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Somesh Jha {Somesh Jha Dblpjxsomeshjha} [organizer]; P. Madhusudan {P. Madhusudan Dblpmxpmadhusudan} [organizer]
+@session Programme | 
+@talk Privacy and Algorithmic Accountability | Anupam Datta {Anupam Datta Dblpdxanupamdatta}
+@talk Report on the NSF Workshop on Formal Methods for Security | Stephen Chong {Stephen Chong Dblpbdxchje}; Joshua D. Guttman {Joshua D. Guttman Dblpjbxhace}
+@talk Ironclad: Full Verification of Complex Systems | Bryan Parno {Bryan Parno Dblpejxgdce}
+@talk Scalable Security Analysis of Android Apps | Gogul Balakrishnan {Gogul Balakrishnan Dblpigxfbag}
+@talk Verifying Constant-Time Implementations | Michael Emmi {Michael Emmi Dblphgxfibj}

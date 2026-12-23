@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:abdul-rahim-shareef-dblpgcxgfaj, dblp: "62/6509"}
+  - {id: name:brian-ensink-dblpcbxciae, dblp: "21/2804"}
+  - {id: name:carlos-o-ryan-dblpiexdaba, dblp: "84/3010"}
+  - {id: name:craig-rodrigues-dblpcjxdhhb, dblp: "29/3771"}
+  - {id: name:daniel-m-yellin-dblpfdxdccd, dblp: "53/3223"}
+  - {id: name:darrell-brunsch-dblpijxdeeb, dblp: "89/3441"}
+  - {id: name:david-a-karr-dblpfgxdddd, dblp: "56/3333"}
+  - {id: name:doug-kimelman-dblpjcxgfbe, dblp: "92/6514"}
+  - {id: name:douglas-c-schmidt-dblpsxdouglascschmidt, dblp: "s/DouglasCSchmidt"}
+  - {id: name:irfan-pyarali-dblpfaxfje, dblp: "50/594"}
+  - {id: name:james-r-larus-dblplxjamesrlarus, dblp: "l/JamesRLarus"}
+  - {id: name:karin-hogstedt-dblpbhxgbhc, dblp: "17/6172"}
+  - {id: name:kirthika-parmeswaran-dblpejxgaad, dblp: "49/6003"}
+  - {id: name:marina-spivak-dblpbixhcg, dblp: "18/726"}
+  - {id: name:michael-parkes-dblpfaxeeja, dblp: "50/4490"}
+  - {id: name:nan-wang-dblpwxnanwang, dblp: "w/NanWang"}
+  - {id: name:ossama-othman-dblpehxe, dblp: "47/4"}
+  - {id: name:pradeep-gore-dblpjfxcifa, dblp: "95/2850"}
+  - {id: name:rastislav-bodik-dblpcaxbifi, dblp: "20/1858"}
+  - {id: name:ravichander-vaidyanathan-dblpidxcaid, dblp: "83/2083"}
+  - {id: name:ron-cytron-dblpcxrcytron, dblp: "c/RCytron"}
+  - {id: name:sanjai-narain-dblpjexiii, dblp: "94/888"}
+  - {id: name:stanley-moyer-dblpibxbbcj, dblp: "81/1129"}
+  - {id: name:vikram-s-adve-dblphixeedi, dblp: "78/4438"}
+  - {id: name:vinh-vi-lam-dblpcfxbfbc, dblp: "25/1512"}
+  - {id: name:vishal-kachroo-dblpjbxdegf, dblp: "91/3465"}
+  - {id: name:vugranam-c-sreedhar-dblpsxvugranamcsreedhar, dblp: "s/VugranamCSreedhar"}
+  - {id: name:william-stephens-dblpihxceci, dblp: "87/2428"}
+  - {id: name:yamuna-krishnamurthy-dblphhxdjja, dblp: "77/3990"}

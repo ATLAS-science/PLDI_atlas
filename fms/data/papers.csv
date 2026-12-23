@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,session,Organizers,,,,fms2016.txt
+1,2016,talk,Organizing committee,Somesh Jha (organizer); P. Madhusudan (organizer),Organizers,,fms2016.txt
+1,2016,session,Programme,,,,fms2016.txt
+1,2016,talk,Privacy and Algorithmic Accountability,Anupam Datta,Programme,,fms2016.txt
+1,2016,talk,Report on the NSF Workshop on Formal Methods for Security,Stephen Chong; Joshua D. Guttman,Programme,,fms2016.txt
+1,2016,talk,Ironclad: Full Verification of Complex Systems,Bryan Parno,Programme,,fms2016.txt
+1,2016,talk,Scalable Security Analysis of Android Apps,Gogul Balakrishnan,Programme,,fms2016.txt
+1,2016,talk,Verifying Constant-Time Implementations,Michael Emmi,Programme,,fms2016.txt
+2,2018,session,Organizers,,,,fms2018.txt
+2,2018,talk,Organizing committee,Somesh Jha (organizer); P. Madhusudan (organizer),Organizers,,fms2018.txt
+2,2018,session,Programme,,,,fms2018.txt
+2,2018,talk,Designing hardware to be free of covert channels by construction,Andrew C. Myers,Programme,,fms2018.txt
+2,2018,talk,Everest: Verifying and Deploying Secure Components in the HTTPS Ecosystem,Nikhil Swamy,Programme,,fms2018.txt
+2,2018,talk,Modular Verification of Deep Specifications of Security-Critical Components,Andrew W. Appel,Programme,,fms2018.txt
+2,2018,paper,A Recursive Strategy for Symbolic Execution to Find Exploits in Hardware Designs,Rui Zhang; Cynthia Sturton,Programme,,fms2018.txt

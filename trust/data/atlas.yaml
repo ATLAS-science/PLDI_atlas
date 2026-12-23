@@ -1,0 +1,23 @@
+# Settings of the TRUST atlas. It has no repository of its own: it lives in the folder trust/ of the PLDI atlas,
+# and its page is docs/trust/ (build: ATLAS_SUB=trust).
+id: trust
+short: "TRUST"
+name: "Workshop on Reproducible Research Methodologies and New Publication Models in Computer Engineering"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/PLDI_atlas
+site: https://atlas-science.github.io/PLDI_atlas/trust/
+intro: >-
+  Every circle is a person who took part in TRUST, the Workshop on Reproducible Research Methodologies and New Publication Models in Computer Engineering:
+  a workshop on how to write about an experiment so that others can repeat it.
+  It met with PLDI 2014.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers and the names of the chairs come from dblp (https://dblp.org/db/conf/pldi/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

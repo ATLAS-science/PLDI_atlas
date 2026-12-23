@@ -1,0 +1,23 @@
+# Settings of the OM atlas. It has no repository of its own: it lives in the folder om/ of the PLDI atlas,
+# and its page is docs/om/ (build: ATLAS_SUB=om).
+id: om
+short: "OM"
+name: "Workshop on Optimization of Middleware and Distributed Systems"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/PLDI_atlas
+site: https://atlas-science.github.io/PLDI_atlas/om/
+intro: >-
+  Every circle is a person who took part in OM, the Workshop on Optimization of Middleware and Distributed Systems:
+  a workshop on middleware: the software between the programs and the network that lets many computers work together.
+  It met with PLDI 2001; its papers stand in one volume with LCTES 2001.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers and the names of the chairs come from dblp (https://dblp.org/db/conf/pldi/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

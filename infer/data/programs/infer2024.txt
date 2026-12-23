@@ -1,0 +1,13 @@
+# Infer 2024 (5th Infer), held with PLDI 2024
+# source: https://pldi24.sigplan.org/home/infer-2024 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Ákos Hajdu {Ákos Hajdu Dblpbfaxhibh} [organizer]; David Pichardie {David Pichardie Dblpdhxghci} [organizer]
+@session Programme | 
+@talk State of the Infer Platform | Jules Villard {Jules Villard Dblphjxgdhg}
+@talk Finding Retain Cycles for Objective-C with Pulse | Dulma Churchill {Dulma Churchill Dblpedixhbhh}
+@talk Bridging the Gap For Security Analysis In Infer | Julien Vanegue {Julien Vanegue Dblphhxideb}
+@talk Infer Internals for Integrations and Infrastructure | Nikos Gorogiannis {Nikos Gorogiannis Dblpigxefdf}
+@talk Supercharging Infer: Enhancing Static Analysis with Dynamic Data at WhatsApp | Matteo Marescotti {Matteo Marescotti Dblpbgixbbej}
+@talk Type-safe Nanopasses: How to write a safe and modern compiler front-end | Daniel Mercier {Daniel Mercier Dblpbigxhdjh}

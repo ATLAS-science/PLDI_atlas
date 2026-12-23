@@ -1,0 +1,18 @@
+# Podelski Fest 2024 (1st Podelski Fest), held with PLDI 2024
+# source: https://pldi24.sigplan.org/home/podelski-2024 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Thomas Wies {Thomas Wies Dblpcdxfdji} [organizer]; Martin Schäf {Martin Schäf Dblpebxhfag} [organizer]; Andrey Rybalchenko {Andrey Rybalchenko Dblprxandreyrybalchenko} [organizer]
+@session Programme | 
+@talk Abstract Interpretation, Software Model Checking, and Beyond - A Celebration of the Work of Andreas Podelski | Thomas Ball {Thomas Ball Dblpcjgxbfheyb}
+@talk Find, Use, and Conserve Tools for Formal Methods | Dirk Beyer {Dirk Beyer Dblpbxdirkbeyerb}
+@talk Session Types for People who Love Automata | Thomas Wies {Thomas Wies Dblpcdxfdji}
+@talk Concurrent ∀∃-Hyperproperties | Ernst-Rüdiger Olderog {Ernst-Rüdiger Olderog Dblpoxernstrudigerolderog}
+@talk Optimal Quantum Programs | Jens Palsberg {Jens Palsberg Dblppxjpalsberg}
+@talk Model Checking Distributed Software Systems | Rupak Majumdar {Rupak Majumdar Dblphbxbjib}
+@talk Liveness to Safety for Distributed Systems | Lenore Zuck {Lenore Zuck Dblpzxldzuck}
+@talk On the Power of Temporal Prophecy | Jochen Hoenicke {Jochen Hoenicke Dblphjxdcgf}
+@talk Reasoning About Hilbert's Choice Operator in SMT | Byron Cook {Byron Cook Dblpdgxbbd}
+@talk Living inside a Theorem Proving Universe | Natarajan Shankar {Natarajan Shankar Dblpddxbgcd}
+@talk Closing Remarks | Andreas Podelski {Andreas Podelski Dblppxapodelski}

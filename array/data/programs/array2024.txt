@@ -1,0 +1,19 @@
+# ARRAY 2024 (10th ARRAY), held with PLDI 2024
+# source: https://pldi24.sigplan.org/home/ARRAY-2024; https://dblp.org/db/conf/array/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Aaron Hsu {Aaron Hsu Dblpbcjxacee} [organizer]; Artjoms Šinkarovs {Artjoms Sinkarovs Dblpbdgxfffe} [organizer]
+@session Programme | 
+@talk AUTOMAP: Inferring Rank-Polymorphic Function Applications with Integer Linear Programming | Robert Schenck {Robert Schenck Dblpdbexgigeyb}; Nikolaj Hey Hinnerskov {Nikolaj Hey Hinnerskov Dblpdfixgcfg}; Troels Henriksen {Troels Henriksen Dblpbejxjchi}; Magnus Madsen {Magnus Madsen Dblpedxbaaic}; Martin Elsman {Martin Elsman Dblpjhxcagb}
+@talk An LLP (q, k) Parser Generator | Lilje Henrich Due; Troels Henriksen {Troels Henriksen Dblpbejxjchi}
+@talk Mechanical Proofs in an Array-Combinator Language | Nikolaj Hey Hinnerskov {Nikolaj Hey Hinnerskov Dblpdfixgcfg}; Robert Schenck {Robert Schenck Dblpdbexgigeyb}; Cosmin Oancea {Cosmin E. Oancea Dblpgjxcajc}
+@talk Translating Concepts of the Futhark Programming Language into an Extended Pi-Calculus | Chris Oliver Paulsen {Chris Oliver Paulsen Dblpdjdxdedi}; Lars Jensen {Lars Jensen Dblpdjdxajhj}; Julian Teule {Julian Teule Dblpdjdxabag}; Hans Hüttel {Hans Hüttel Dblpcfxddei}
+@talk Apple Array Allocation | Vanessa McHale
+@talk Zero-Overhead Parallel Scans for Multi-Core CPUs | Ivo Gabe de Wolff {Ivo Gabe de Wolff Dblpbjcxadji}; David van Balen {David van Balen Dblpdhdxbhfd}; Gabriele Keller {Gabriele Keller Dblpihxgbch}; Trevor L. McDonell {Trevor L. McDonell Dblpdbxjbbh}
+@talk Nano-parsing: A Data-parallel Architecture for Perverse Parsing Environments | Aaron Hsu {Aaron Hsu Dblpbcjxacee}; Brandon Wilson {Brandon Wilson Dblpiexgghh}
+@talk On Structural Under and GPUs | Juuso Haavisto {Juuso Haavisto Dblpcebxfbhe}
+@talk The Landscape of Formal Verification in APL: a Review with a Case Study in Quantum Computing | Santiago Núñez-Corrales {Santiago Núñez-Corrales Dblpdigxcfef}; Phuong Cao {Phuong Cao Dblpbbhxhjgh}; Bach Hoang {Bach Hoang Dblpchcxhcfc}
+@session Papers | 
+Points for Free: Embedding Pointful Array Programming in Python | Jakub Bachurski {Jakub Bachurski Dblpdhixeiei}; Alan Mycroft {Alan Mycroft Dblpmxalanmycroft}
+Work Assisting: Linking Task-Parallel Work Stealing with Data-Parallel Self Scheduling | Ivo Gabe de Wolff {Ivo Gabe de Wolff Dblpbjcxadji}; Gabriele Keller {Gabriele Keller Dblpihxgbch}
+Shray: An Owner-Compute Distributed Shared-Memory System | Stefan Schrijvers {Stefan Schrijvers Dblpdhixeeji}; Thomas Koopman {Thomas Koopman Dblpcdixajjd}; Sven-Bodo Scholz {Sven-Bodo Scholz Dblpbjxdieb}

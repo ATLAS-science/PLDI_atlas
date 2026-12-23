@@ -1,0 +1,26 @@
+# DeepSpec 2019, held with PLDI 2019
+# source: https://pldi19.sigplan.org/home/deepspec-2019 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Zhong Shao {Zhong Shao Dblpdjjxajefyb} [organizer]; Lennart Beringer {Lennart Beringer Dblpbxlberinger} [organizer]
+@session Programme | 
+@talk Overview of the DeepSpec Expedition and its Capstone Application | Benjamin C. Pierce {Benjamin C. Pierce Dblppxbenjamincpierce}
+@talk Project Updates from Participating Sites | Andrew W. Appel {Andrew W. Appel Dblpaxawappel}; Adam Chlipala {Adam Chlipala Dblpfcxhjg}; Zhong Shao {Zhong Shao Dblpdjjxajefyb}
+@talk Closure Conversion is Safe for Space | Zoe Paraskevopoulou {Zoe Paraskevopoulou Dblpbghxbfjj}; Andrew W. Appel {Andrew W. Appel Dblpaxawappel}
+@talk Fast, Verified Partial Evaluation | Adam Chlipala {Adam Chlipala Dblpfcxhjg}
+@talk Stack-Aware CompCert | Yuting Wang {Yuting Wang Dblpajxicgjyb}
+@talk Abstraction, Subsumption, and Linking in VST | Lennart Beringer {Lennart Beringer Dblpbxlberinger}; Andrew W. Appel {Andrew W. Appel Dblpaxawappel}
+@talk Compositional Verification of Preemptive OS Kernels with Temporal and Spatial Isolation | Mengqi Liu {Mengqi Liu Dblpcdjxfegh}
+@talk Modular Correctness Proofs at the Hardware-Software Interface | Joonwon Choi {Joonwon Choi Dblpcafxhagd}
+@talk Interaction Trees: Representing Recursive and Impure Programs in Coq | Steve Zdancewic {Steve Zdancewic Dblpjjxdedh}
+@talk Connecting Separation Logic with First-Order Reasoning on Memory | William Mansky {William Mansky Dblpcjxidcb}; Wolf Honore {Wolf Honore Dblpcdaxhihj}
+@talk Typed Programming with Algebraic Effects (in terms of ambient values, functions, and control) | Daan Leijen {Daan Leijen Dblplxdaanleijen}
+@talk Implementation and Verification of Modular Effectful Systems in Coq using FreeSpec | Yann Régis-Gianas {Yann Régis-Gianas Dblpeexedii}
+@talk Names, Places, and Things: Generic Traversals over Generic Syntax with Binding | James McKinna {James McKinna Dblpdbxdcgf}
+@talk Development of the RISC-V ISA Formal Specification | Rishiyur S. Nikhil {Rishiyur S. Nikhil Dblpjbxdeg}
+@talk Automated Formal Memory Consistency Verification of Hardware | Yatin Manerkar {Yatin Manerkar Dblpbhdxjibh}
+@talk Project Oak: Control Data in Distributed Systems, Verify All The Things | Ben Laurie {Ben Laurie Dblpbexcdgd}
+@talk Refinement-Based Game Semantics for CompCert | Jérémie Koenig {Jérémie Koenig Dblpbfdxcgfg}
+@talk Coinductive Reasoning about Interaction Trees | Chung-Kil Hur {Chung-Kil Hur Dblphfxdcih}
+@talk Coverage Guided, Property Based Testing | Leonidas Lampropoulos {Leonidas Lampropoulos Dblpbcaxhgjg}

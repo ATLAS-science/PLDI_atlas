@@ -1,0 +1,14 @@
+# PLOOC 2013 (1st PLOOC), held with PLDI 2013
+# source: https://people.csail.mit.edu/asolar/plooc2013 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj} [organizer]; Sumit Gulwani {Sumit Gulwani Dblpgxsumitgulwani} [organizer]
+@session Programme | 
+@keynote Anatomy of a MOOC | Scott Rixner {Scott Rixner Dblpeexfbgb}
+@talk Massively Empowered Classrooms | Sriram K. Rajamani {Sriram K. Rajamani Dblprxsriramkrajamani}
+@talk Actual Needs and Opportunities Based on Teaching a Programming Languages MOOC | Dan Grossman {Dan Grossman Dblpgxdangrossman}
+@talk Caesar: Crowdsourced Code Review in the Classroom | Robert C. Miller {Robert C. Miller Dblpmxrobmiller}
+@talk The AutoGrader Tool for Correcting Errors in Programming Assignments | Rishabh Singh {Rishabh Singh Dblpcfxhafgyb}
+@talk Meeting the MOOC Challenge for Embedded Systems | Sanjit A. Seshia {Sanjit A. Seshia Dblpsxsanjitaseshia}
+@talk Formal methods for computer-aided STEM Education | Sumit Gulwani {Sumit Gulwani Dblpgxsumitgulwani}

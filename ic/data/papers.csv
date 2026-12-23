@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,session,Organizers,,,,ic2017.txt
+1,2017,talk,Organizing committee,Sebastian Erdweg (organizer); Matthew A. Hammer (organizer),Organizers,,ic2017.txt
+1,2017,session,Programme,,,,ic2017.txt
+1,2017,keynote,Incrementalizing the Rust Compiler,Nicholas D. Matsakis,Programme,,ic2017.txt
+1,2017,talk,IncAL: A DSL for Incremental Program Analysis with Lattices,Tamás Szabó; Markus Völter; Sebastian Erdweg,Programme,,ic2017.txt
+1,2017,talk,Automated Incrementalization through Synthesis,Rohin Shah; Rastislav Bodík,Programme,,ic2017.txt
+1,2017,talk,IceDust Calculation Strategy Composition Performance in Web Applications,Daco Harkes; Eelco Visser,Programme,,ic2017.txt
+1,2017,talk,Automatic Incrementalization of Functional Reports,Ken Friis Larsen; Fritz Henglein,Programme,,ic2017.txt
+1,2017,talk,Incremental Relational Lenses,Rudi Horn; James Cheney,Programme,,ic2017.txt
+1,2017,talk,Privacy-aware Distributed Incremental Computation,Mirko Köhler; Philipp Haller; Sebastian Erdweg; Mira Mezini; Guido Salvaneschi,Programme,,ic2017.txt
+1,2017,talk,Tuning Data and Control Structures for Incremental Computation,Kyle Headley,Programme,,ic2017.txt

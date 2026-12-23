@@ -1,0 +1,14 @@
+# ARRAY 2017 (4th ARRAY), held with PLDI 2017
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Martin Elsman {Martin Elsman Dblpjhxcagb} [organizer]; Clemens Grelck {Clemens Grelck Dblpfexbdad} [organizer]; Andreas Klöckner {Andreas Klöckner Dblpagxhfij} [organizer]; David A. Padua {David A. Padua Dblppxdavidapadua} [organizer]; Edgar Solomonik {Edgar Solomonik Dblpfjxijgf} [organizer]
+@session Papers | 
+Quad Ropes: immutable, declarative arrays with parallelizable operations | Florian Biermann {Florian Biermann Dblpbbhxidfb}; Peter Sestoft {Peter Sestoft Dblpcdxgeii}
+An ELI-to-C compiler: design, implementation, and performance | Hanfeng Chen {Hanfeng Chen Dblpfgxbigb}; Wai-Mee Ching {Wai-Mee Ching Dblpfjxebcg}; Laurie J. Hendren {Laurie J. Hendren Dblphxlauriejhendren}
+Array programming in Whiley | David J. Pearce {David J. Pearce Dblppxdavidjpearce}
+Flexible data views: design and implementation | Leo Osvald {Leo Osvald Dblpbbgxfacj}; Tiark Rompf {Tiark Rompf Dblpbjxhdhd}
+Portable vectorization and parallelization of C++ multi-dimensional array computations | Laurent Plagne {Laurent Plagne Dblpgjxcjgh}; Kavoos Bojnourdi {Kavoos Bojnourdi Dblpcccxhhbf}
+Efficient array slicing on the Intel Xeon Phi coprocessor | Benjamin Andreassen Bjørnseth {Benjamin Andreassen Bjørnseth Dblpbhjxdahh}; Jan Christian Meyer {Jan Christian Meyer Dblpbdxffgg}; Lasse Natvig {Lasse Natvig Dblpnxlassenatvig}
+Modular array-based GPU computing in a dynamically-typed language | Matthias Springer {Matthias Springer Dblpbghxgfec}; Peter Wauligmann {Peter Wauligmann Dblpcccxhcig}; Hidehiko Masuhara {Hidehiko Masuhara Dblpijxdaha}
+HPTT: a high-performance tensor transposition C++ library | Paul Springer {Paul Springer Dblpbfjxcada}; Tong Su {Tong Su Dblpjjxfcff}; Paolo Bientinesi {Paolo Bientinesi Dblpbxpaolobientinesi}

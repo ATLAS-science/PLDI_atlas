@@ -1,0 +1,46 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:david-gregg-dblpgxdavidgregg,David Gregg,,2,0,0,0,0,1,0,2003,2004,2003 2004,5,1,high,one spelling of the name
+name:michael-franz-dblpfxmichaelfranz,Michael Franz,,2,0,0,0,0,1,0,2003,2004,2003 2004,6,0,high,one spelling of the name
+name:ning-wang-dblpegxcaaf,Ning Wang,,2,0,0,0,0,0,0,2003,2004,2003 2004,6,0,high,one spelling of the name
+name:m-anton-ertl-dblpbfxece,M. Anton Ertl,,1,0,0,0,0,1,0,2003,2004,2003 2004,1,1,high,one spelling of the name
+name:adam-megacz-dblpefxgghc,Adam Megacz,,1,0,0,0,0,0,0,2004,2004,2004,1,6,high,one spelling of the name
+name:andreas-gal-dblpeexcbcb,Andreas Gal,,1,0,0,0,0,0,0,2003,2003,2003,5,0,high,one spelling of the name
+name:andrew-beatty-dblpfjxdefc,Andrew Beatty,,1,0,0,0,0,0,0,2003,2003,2003,4,1,high,one spelling of the name
+name:benjamin-vitale-dblpedxbfdh,Benjamin Vitale,,1,0,0,0,0,0,0,2004,2004,2004,1,7,high,one spelling of the name
+name:bernd-mathiske-dblpggxeige,Bernd Mathiske,,1,0,0,0,0,0,0,2004,2004,2004,0,10,high,one spelling of the name
+name:bhaktha-keshavachar-dblpdccxeahh,Bhaktha Keshavachar,,1,0,0,0,0,0,0,2004,2004,2004,3,4,high,one spelling of the name
+name:brian-alliet-dblpdccxdgcj,Brian Alliet,,1,0,0,0,0,0,0,2004,2004,2004,1,6,high,one spelling of the name
+name:brian-davis-dblpaexcif,Brian Davis,,1,0,0,0,0,0,0,2003,2003,2003,4,1,high,one spelling of the name
+name:chapman-flack-dblpihxejgf,Chapman Flack,,1,0,0,0,0,0,0,2003,2003,2003,5,2,high,one spelling of the name
+name:christian-grothoff-dblpgxchristiangrothoff,Christian Grothoff,,1,0,0,0,0,0,0,2003,2003,2003,5,2,high,one spelling of the name
+name:dean-m-deaver-dblpejxhhii,Dean M. Deaver,,1,0,0,0,0,0,0,2004,2004,2004,0,11,high,one spelling of the name
+name:deepak-chandra-dblpcixegcg,Deepak Chandra,,1,0,0,0,0,0,0,2003,2003,2003,5,0,high,one spelling of the name
+name:derek-bruening-dblpgjxfcfa,Derek Bruening,,1,0,0,0,0,0,0,2003,2003,2003,4,3,high,one spelling of the name
+name:fermin-reig-dblpcfxcbfi,Fermín Reig,,1,0,0,0,0,0,0,2003,2003,2003,5,0,high,one spelling of the name
+name:gansha-wu-dblpbixbhde,Gansha Wu,,1,0,0,0,0,0,0,2004,2004,2004,2,5,high,one spelling of the name
+name:gregory-t-sullivan-dblpcaxgeie,Gregory T. Sullivan,,1,0,0,0,0,0,0,2003,2003,2003,4,3,high,one spelling of the name
+name:guei-yuan-lueh-dblpbexggcj,Guei-Yuan Lueh,,1,0,0,0,0,0,0,2004,2004,2004,2,5,high,one spelling of the name
+name:hanbing-liu-dblpjgxgdfd,Hanbing Liu,,1,0,0,0,0,0,0,2003,2003,2003,1,8,high,one spelling of the name
+name:hiroshi-yamauchi-dblpghxbdhd,Hiroshi Yamauchi,,1,0,0,0,0,0,0,2003,2003,2003,5,2,high,one spelling of the name
+name:iris-baron-dblpdccxdeid,Iris Baron,,1,0,0,0,0,0,0,2003,2003,2003,4,3,high,one spelling of the name
+name:j-strother-moore-dblpmxjstrothermoore,J Strother Moore,,1,0,0,0,0,0,0,2003,2003,2003,1,8,high,one spelling of the name
+name:jan-vitek-dblpvxjanvitek,Jan Vitek,,1,0,0,0,0,0,0,2003,2003,2003,5,2,high,one spelling of the name
+name:jason-baker-dblpgjxcddf,Jason Baker,,1,0,0,0,0,0,0,2003,2003,2003,5,2,high,one spelling of the name
+name:jason-domer-dblpbhfxhage,Jason Domer,,1,0,0,0,0,0,0,2004,2004,2004,3,4,high,one spelling of the name
+name:jeffery-von-ronne-dblpgjxfefa,Jeffery von Ronne,,1,0,0,0,0,0,0,2004,2004,2004,2,0,high,one spelling of the name
+name:jinzhan-peng-dblpfexgbgg,Jinzhan Peng,,1,0,0,0,0,0,0,2004,2004,2004,2,5,high,one spelling of the name
+name:john-waldron-dblpaexegdj,John Waldron,,1,0,0,0,0,0,0,2003,2003,2003,4,1,high,one spelling of the name
+name:john-whaley-dblpcjxdfji,John Whaley,,1,0,0,0,0,0,0,2003,2003,2003,0,12,high,one spelling of the name
+name:kevin-casey-dblpfjxjij,Kevin Casey,,1,0,0,0,0,0,0,2003,2003,2003,4,1,high,one spelling of the name
+name:krzysztof-palacz-dblpejxfefi,Krzysztof Palacz,,1,0,0,0,0,0,0,2003,2003,2003,5,2,high,one spelling of the name
+name:marc-feeley-dblpfxmarcfeeley,Marc Feeley,,1,0,0,0,0,0,0,2003,2003,2003,1,9,high,one spelling of the name
+name:mario-latendresse-dblphbxgied,Mario Latendresse,,1,0,0,0,0,0,0,2003,2003,2003,1,9,high,one spelling of the name
+name:murthi-nanja-dblphixbdfg,Murthi Nanja,,1,0,0,0,0,0,0,2004,2004,2004,3,4,high,one spelling of the name
+name:norman-ramsey-dblprxnormanramsey,Norman Ramsey,,1,0,0,0,0,0,0,2003,2003,2003,0,13,high,one spelling of the name
+name:saman-p-amarasinghe-dblpaxspamarasinghe,Saman P. Amarasinghe,,1,0,0,0,0,0,0,2003,2003,2003,4,3,high,one spelling of the name
+name:suresh-srinivas-dblpchxdbff,Suresh Srinivas,,1,0,0,0,0,0,0,2004,2004,2004,3,4,high,one spelling of the name
+name:tarek-s-abdelrahman-dblpaxtareksabdelrahman,Tarek S. Abdelrahman,,1,0,0,0,0,0,0,2004,2004,2004,1,7,high,one spelling of the name
+name:timothy-garnett-dblpicxfihd,Timothy Garnett,,1,0,0,0,0,0,0,2003,2003,2003,4,3,high,one spelling of the name
+name:vance-morrison-dblpddxihid,Vance Morrison,,1,0,0,0,0,0,0,2004,2004,2004,0,14,high,one spelling of the name
+name:vivek-haldar-dblpdhxcbib,Vivek Haldar,,1,0,0,0,0,0,0,2003,2003,2003,5,0,high,one spelling of the name
+name:etienne-m-gagnon-dblpgxetiennemgagnon,Etienne M. Gagnon,,0,0,0,0,0,1,0,2004,2004,2004,0,-1,medium,"speaker or session chair only, known by name"

@@ -1,0 +1,23 @@
+# ARRAY 2014 (1st ARRAY), held with PLDI 2014
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Laurie J. Hendren {Laurie J. Hendren Dblphxlauriejhendren} [organizer]; Alex Rubinsteyn {Alex Rubinsteyn Dblpcbxbadaa} [organizer]; Mary Sheeran {Mary Sheeran Dblpegxgbje} [organizer]; Jan Vitek {Jan Vitek Dblpvxjanvitek} [organizer]
+@session Papers | 
+Exploiting Implicit Parallelism in Dynamic Array Programming Languages | Shams Mahmood Imam {Shams Mahmood Imam Dblpbbjxjjcb}; Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}; David Leibs {David Leibs Dblpidxgigg}; Peter B. Kessler {Peter B. Kessler Dblpbcxebfd}
+NOVA: A Functional Language for Data Parallelism | Alexander Collins {Alexander Collins Dblpbbfxhjdj}; Dominik Grewe {Dominik Grewe Dblpggxjcji}; Vinod Grover {Vinod Grover Dblpihxchfd}; Sean Lee {Sean Lee Dblphixjbbg}; Adriana Susnea {Adriana Susnea Dblpbcjxhfff}
+Abstracting Vector Architectures in Library Generators: Case Study Convolution Filters | Alen Stojanov {Alen Stojanov Dblpbdgxaihg}; Georg Ofenbeck {Georg Ofenbeck Dblpbgxhbie}; Tiark Rompf {Tiark Rompf Dblpbjxhdhd}; Markus Püschel {Markus Püschel Dblpdhxgdff}
+Just-in-time Length Specialization of Dynamic Vector Code | Justin Talbot {Justin Talbot Dblphbxccfa}; Zachary DeVito {Zachary DeVito Dblpidxigdg}; Pat Hanrahan {Pat Hanrahan Dblphxpathanrahan}
+A Local-View Array Library for Partitioned Global Address Space C++ Programs | Amir Kamil {Amir Kamil Dblphdxfjcj}; Yili Zheng {Yili Zheng Dblpifxeahf}; Katherine A. Yelick {Katherine A. Yelick Dblpyxkayelick}
+GPGPU Composition with OCaml | Mathias Bourgoin {Mathias Bourgoin Dblpbbfxhjda}; Emmanuel Chailloux {Emmanuel Chailloux Dblpeexbjea}
+Supporting Array Programming in X10 | David Grove {David Grove Dblpgfxcieg}; Josh Milthorpe {Josh Milthorpe Dblpjgxbccb}; Olivier Tardieu {Olivier Tardieu Dblpjdxfhdc}
+A Composable Array Function Interface for Heterogeneous Computing in Java | Juan José Fumero {Juan José Fumero Dblpbfbxhfdi}; Michel Steuwer {Michel Steuwer Dblpdfxbabab}; Christophe Dubach {Christophe Dubach Dblpfexeaea}
+Just-in-time shape inference for array-based languages | Rahul Garg {Rahul Garg Dblpffxbceiyd}; Laurie J. Hendren {Laurie J. Hendren Dblphxlauriejhendren}
+Array Operators Using Multiple Dispatch: A design methodology for array implementations in dynamic languages | Jeff Bezanson {Jeff Bezanson Dblpbbjxejfb}; Jiahao Chen {Jiahao Chen Dblpbejxcggbyb}; Stefan Karpinski {Stefan Karpinski Dblpcdxfjib}; Viral B. Shah {Viral B. Shah Dblpbbjxfbbc}; Alan Edelman {Alan Edelman Dblphjxebgg}
+Co-dfns: Ancient Language, Modern Compiler | Aaron W. Hsu {Aaron W. Hsu Dblpbfbxhfcb}
+Extract and Extend Parallelism using C/C++ Extension for Array Notation on Multicore and Many-core Platforms: An Empirical Investigation with Quantitative Finance Examples | Shuo Li {Shuo Li Dblpejxfjf}; Robert Geva {Robert Geva Dblpdcxbdfd}
+On Predicting the Impact of Resource Redistributions in Streaming Applications | Merijn Verstraaten {Merijn Verstraaten Dblpjjxbaeea}; Sven-Bodo Scholz {Sven-Bodo Scholz Dblpbjxdieb}
+Loo.py: transformation-based code generation for GPUs and CPUs | Andreas Klöckner {Andreas Klöckner Dblpagxhfij}
+Bounds Checking: An Instance of Hybrid Analysis | Troels Henriksen {Troels Henriksen Dblpbejxjchi}; Cosmin E. Oancea {Cosmin E. Oancea Dblpgjxcajc}
+Multi-Target C Code Generation from MATLAB | João Bispo {João Bispo Dblpiaxgiac}; Luís Reis {Luís Reis Dblpbedxegea}; João M. P. Cardoso {João M. P. Cardoso Dblpgbxeccc}
+Compiling a Subset of APL Into a Typed Intermediate Language | Martin Elsman {Martin Elsman Dblpjhxcagb}; Martin Dybdal {Martin Dybdal Dblpbfbxhfbh}

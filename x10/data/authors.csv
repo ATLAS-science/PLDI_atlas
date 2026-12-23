@@ -1,0 +1,47 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:olivier-tardieu-dblpjdxfhdc,Olivier Tardieu,,5,0,0,0,0,2,0,2013,2016,2013 2015 2016,7,0,high,one spelling of the name
+name:david-grove-dblpgfxcieg,David Grove,,4,0,0,0,0,1,0,2013,2016,2013 2015 2016,9,0,high,one spelling of the name
+name:andreas-zwinkau-dblpbcxjafa,Andreas Zwinkau,,3,0,0,0,0,0,0,2013,2016,2013 2015 2016,10,1,high,one spelling of the name
+name:josh-milthorpe-dblpjgxbccb,Josh Milthorpe,,3,0,0,0,0,0,0,2015,2016,2015 2016,5,0,high,one spelling of the name
+name:claudia-fohry-dblpiaxjaic,Claudia Fohry,,2,0,0,0,0,1,0,2015,2016,2015 2016,2,3,high,one spelling of the name
+name:alexander-poppl-dblpbhdxafca,Alexander Pöppl,,2,0,0,0,0,0,0,2016,2016,2016,7,2,high,one spelling of the name
+name:jonas-posner-dblpbfjxbfid,Jonas Posner,,2,0,0,0,0,0,0,2015,2016,2015 2016,2,3,high,one spelling of the name
+name:michael-bader-dblpbexbddd,Michael Bader,,2,0,0,0,0,0,0,2016,2016,2016,7,2,high,one spelling of the name
+name:mikio-takeuchi-dblphexgjgi,Mikio Takeuchi,,2,0,0,0,0,0,0,2013,2015,2013 2015,5,0,high,one spelling of the name
+name:jose-nelson-amaral-dblpaxjosenelsonamaral,José Nelson Amaral,,1,0,0,0,0,1,0,2013,2015,2013 2015,2,0,high,one spelling of the name
+name:benjamin-herta-dblpbbfxedhf,Benjamin Herta,,1,0,0,0,0,0,0,2016,2016,2016,4,0,high,one spelling of the name
+name:benjamin-oechslein-dblpjfxhefd,Benjamin Oechslein,,1,0,0,0,0,0,0,2015,2015,2015,6,1,high,one spelling of the name
+name:brendan-sheridan-dblpbebxafga,Brendan Sheridan,,1,0,0,0,0,0,0,2016,2016,2016,1,5,high,one spelling of the name
+name:christoph-erhardt-dblpedxbbfcb,Christoph Erhardt,,1,0,0,0,0,0,0,2015,2015,2015,6,1,high,one spelling of the name
+name:christoph-riesinger-dblpbeaxajed,Christoph Riesinger,,1,0,0,0,0,0,0,2013,2013,2013,4,1,high,one spelling of the name
+name:daisuke-ishii-dblpbbxgia,Daisuke Ishii,,1,0,0,0,0,0,0,2015,2015,2015,2,4,high,one spelling of the name
+name:daniel-lohmann-dblpfhxigd,Daniel Lohmann,,1,0,0,0,0,0,0,2015,2015,2015,6,1,high,one spelling of the name
+name:david-cunningham-dblpajxehji,David Cunningham,,1,0,0,0,0,0,0,2013,2013,2013,3,0,high,one spelling of the name
+name:frank-hannig-dblpjexbbed,Frank Hannig,,1,0,0,0,0,0,0,2016,2016,2016,7,2,high,one spelling of the name
+name:gregor-snelting-dblpsxgregorsnelting,Gregor Snelting,,1,0,0,0,0,0,0,2013,2013,2013,4,1,high,one spelling of the name
+name:hans-joachim-bungartz-dblpbxhansjoachimbungartz,Hans-Joachim Bungartz,,1,0,0,0,0,0,0,2013,2013,2013,4,1,high,one spelling of the name
+name:james-d-mccalley-dblpghxdegc,James D. McCalley,,1,0,0,0,0,0,0,2013,2013,2013,1,6,high,one spelling of the name
+name:jeeva-paudel-dblpdjxhfdi,Jeeva Paudel,,1,0,0,0,0,0,0,2013,2013,2013,2,0,high,one spelling of the name
+name:jens-schedel-dblpjcxjhbe,Jens Schedel,,1,0,0,0,0,0,0,2015,2015,2015,6,1,high,one spelling of the name
+name:jeremy-t-fineman-dblpdhxcigi,Jeremy T. Fineman,,1,0,0,0,0,0,0,2016,2016,2016,1,5,high,one spelling of the name
+name:jurgen-teich-dblptxjurgenteich,Jürgen Teich,,1,0,0,0,0,0,0,2016,2016,2016,7,2,high,one spelling of the name
+name:kazuki-yoshizoe-dblpbjxfahh,Kazuki Yoshizoe,,1,0,0,0,0,0,0,2015,2015,2015,2,4,high,one spelling of the name
+name:kiyokuni-kawachiya-dblpedxdfej,Kiyokuni Kawachiya,,1,0,0,0,0,0,0,2015,2015,2015,3,0,high,one spelling of the name
+name:laurie-j-hendren-dblphxlauriejhendren,Laurie J. Hendren,,1,0,0,0,0,0,0,2013,2013,2013,1,7,high,one spelling of the name
+name:louis-mandel-dblpjjxbceg,Louis Mandel,,1,0,0,0,0,0,0,2016,2016,2016,2,0,high,one spelling of the name
+name:manuel-mohr-dblpicxjgff,Manuel Mohr,,1,0,0,0,0,0,0,2015,2015,2015,6,1,high,one spelling of the name
+name:marco-bungart-dblpbfjxbfia,Marco Bungart,,1,0,0,0,0,0,0,2015,2015,2015,2,3,high,one spelling of the name
+name:martin-schreiber-dblpahxjgdh,Martin Schreiber,,1,0,0,0,0,0,0,2013,2013,2013,4,1,high,one spelling of the name
+name:michael-glass-dblpfhxgcah,Michael Glaß,,1,0,0,0,0,0,0,2016,2016,2016,7,2,high,one spelling of the name
+name:michihiro-horie-dblpagxbghi,Michihiro Horie,,1,0,0,0,0,0,0,2015,2015,2015,3,0,high,one spelling of the name
+name:sara-s-hamouda-dblpbgjxbaij,Sara S. Hamouda,,1,0,0,0,0,0,0,2016,2016,2016,4,0,high,one spelling of the name
+name:sascha-roloff-dblpafxbbagb,Sascha Roloff,,1,0,0,0,0,0,0,2016,2016,2016,7,2,high,one spelling of the name
+name:sebastian-buchwald-dblpbdxigjg,Sebastian Buchwald,,1,0,0,0,0,0,0,2015,2015,2015,6,1,high,one spelling of the name
+name:siddhartha-kumar-khaitan-dblpfdxhfde,Siddhartha Kumar Khaitan,,1,0,0,0,0,0,0,2013,2013,2013,1,6,high,one spelling of the name
+name:stefan-wildermann-dblpcexfecc,Stefan Wildermann,,1,0,0,0,0,0,0,2016,2016,2016,7,2,high,one spelling of the name
+name:tobias-schwarzer-dblpbdhxecid,Tobias Schwarzer,,1,0,0,0,0,0,0,2016,2016,2016,7,2,high,one spelling of the name
+name:tomofumi-yuki-dblpbexiacf,Tomofumi Yuki,,1,0,0,0,0,0,0,2015,2015,2015,0,8,high,one spelling of the name
+name:toyotaro-suzumura-dblpjjxiee,Toyotaro Suzumura,,1,0,0,0,0,0,0,2015,2015,2015,2,4,high,one spelling of the name
+name:vijay-a-saraswat-dblpsxvijayasaraswat,Vijay A. Saraswat,,1,0,0,0,0,0,0,2013,2013,2013,3,0,high,one spelling of the name
+name:vineet-kumar-dblpiixfbag,Vineet Kumar,,1,0,0,0,0,0,0,2013,2013,2013,1,7,high,one spelling of the name
+name:michael-hind-dblpeaxggfc,Michael Hind,,0,0,0,0,0,1,0,2013,2013,2013,0,-1,medium,"speaker or session chair only, known by name"

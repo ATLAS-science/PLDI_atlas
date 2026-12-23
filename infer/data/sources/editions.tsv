@@ -1,0 +1,7 @@
+# One row per edition of Infer. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2020	1	pldi	June 16, 2020	London, UK (held online)	https://pldi20.sigplan.org/home/infer2020
+2	2021	2	pldi	June 21, 2021	Montreal, Canada (held online)	https://pldi21.sigplan.org/home/infer2021
+3	2022	3	pldi	June 13, 2022	San Diego, CA, USA	https://pldi22.sigplan.org/home/infer-2022
+4	2023	4	pldi	June 18, 2023	Orlando, FL, USA	https://pldi23.sigplan.org/home/infer-2023
+5	2024	5	pldi	June 24, 2024	Copenhagen, Denmark	https://pldi24.sigplan.org/home/infer-2024

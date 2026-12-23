@@ -1,0 +1,23 @@
+# EGRAPHS 2022 (1st EGRAPHS), held with PLDI 2022
+# source: https://pldi22.sigplan.org/home/egraphs-2022 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Zachary Tatlock {Zachary Tatlock Dblpcexciii} [organizer]; Max Willsey {Max Willsey Dblpbjexcieg} [organizer]
+@session Programme | 
+@talk Sketch-Guided Equality Saturation | Thomas Koehler {Thomas Koehler Dblpajxbcibyf}
+@talk Synthesizing Mathematical Identities with E-graphs | Ian Briggs {Ian Briggs Dblpbfgxbjfd}; Pavel Panchekha {Pavel Panchekha Dblpbdcxbhji}
+@talk Logging an Egg: Datalog on E-Graphs | Philip Zucker {Philip Zucker Dblpcijxgdeh}
+@talk Chasing an egg | Yihong Zhang
+@talk ECTAs: E-Graphs Better (at Encoding) | James Koppel {James Koppel Dblpcadxiaij}; Zheng Guo {Zheng Guo Dblpfbxbjgeyd}; Edsko de Vries {Edsko de Vries Dblpbgxejii}; Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj}; Nadia Polikarpova {Nadia Polikarpova Dblpbdxheij}
+@talk E-Graphs, VSAs, and Tree Automata: a Rosetta Stone | Yisu Remy Wang {Yisu Remy Wang Dblpbifxjjge}; James Koppel {James Koppel Dblpcadxiaij}; Altan Haan {Altan Haan Dblpcghxjfic}; Josh Pollock {Josh Pollock Dblpccaxhghb}
+@talk Equality Saturation as a Tactic for Proof Assistants | Andrés Goens {Andrés Goens Dblpbeexegdb}; Siddharth Bhat {Siddharth Bhat Dblpcaixbjae}
+@talk Towards Optimising Certified Programs by Proof Rewriting | Kiran Gopinathan {Kiran Gopinathan Dblpcbixhgje}; Ilya Sergey {Ilya Sergey Dblphhxjhha}
+@talk Quiche: A Python Implementation of E-Graphs | Rebecca Swords {Rebecca Swords Dblpbbixdegc}
+@talk Optimizing Large Integer Multiplier on FPGAs Using Equality Saturation | Ecenur Ustun {Ecenur Ustun Dblpcbexjibh}; Jiaqi Yin {Jiaqi Yin Dblpcbfxeaff}; Zhiru Zhang {Zhiru Zhang Dblpibxecch}
+@talk Wasm-mutate: Fuzzing WebAssembly Compilers with E-Graphs | Javier Cabrera Arteaga {Javier Cabrera Arteaga Dblpcfaxccfe}; Nicholas Fitzgerald {Nicholas Fitzgerald Dblpifxjgig}; Martin Monperrus {Martin Monperrus Dblpgcxfcjc}; Benoit Baudry {Benoit Baudry Dblpfhxddca}
+@talk QuEgg: Automatic Optimization of Quantum Circuits Using Equality Graphs | Spencer King {Spencer King Dblpebhxfiah}
+@talk On the Optimization of Equivalent Concurrent Computations | Henrich Lauko {Henrich Lauko Dblpbhixcijh}; Lukáš Korenčik {Lukáš Korenčik Dblpciexhbfb}; Peter Goodman {Peter Goodman Dblpbhjxagid}
+@talk Abstract Interpretation on E-Graphs | Samuel Coward {Samuel Coward Dblpchdxgacg}; George A. Constantinides {George A. Constantinides Dblpdixbjgg}; Theo Drane {Theo Drane Dblpcdxbajfe}
+@talk Colored E-Graph: Supporting Multiple Equivalence Relations with Resource Sharing | Eytan Singher {Eytan Singher Dblpchexcaii}; Shachar Itzhaky {Shachar Itzhaky Dblpgcxigdg}
+@talk Toward a Unified Framework for Program Optimization, Bug-Finding, and Repair | Jordan Schmerge {Jordan Schmerge Dblpcjbxcgdf}; Jake Vossen {Jake Vossen Dblpcjbxdfhb}; Jedidiah McClurg {Jedidiah McClurg Dblpbcexcjga}

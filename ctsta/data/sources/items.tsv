@@ -1,0 +1,19 @@
+# One row per programme item of CTSTA. Read by tools/import_items.py.
+year	kind	title	people	source
+2023	session	Organizers		https://pldi23.sigplan.org/home/ctsta-2023
+2023	talk	Organizing committee	Saman Amarasinghe [organizer]#410/1450;Fredrik Kjolstad [organizer]#60/9656;Michelle Strout [organizer]#06/29	https://pldi23.sigplan.org/home/ctsta-2023
+2023	session	Programme		https://pldi23.sigplan.org/home/ctsta-2023
+2023	talk	Software and Hardware for Sparse ML	Fredrik Kjolstad#60/9656	https://pldi23.sigplan.org/home/ctsta-2023
+2023	talk	Integrating Data Layout into Compilers and Code Generators	Mary Hall#h/MaryWHall	https://pldi23.sigplan.org/home/ctsta-2023
+2023	talk	Tackling the challenges of high-performance graph analytics at compiler level	Gokcen Kestor#91/9691	https://pldi23.sigplan.org/home/ctsta-2023
+2023	talk	Challenges and Opportunities for Sparse Compilers in LLM	Zihao Ye#126/0507-1	https://pldi23.sigplan.org/home/ctsta-2023
+2023	talk	The Sparse Abstract Machine	Olivia Hsu#298/3557	https://pldi23.sigplan.org/home/ctsta-2023
+2023	talk	TeAAL: A Declarative Framework for Modeling Sparse Tensor Accelerators	Nandeeka Nayak#298/8576	https://pldi23.sigplan.org/home/ctsta-2023
+2023	talk	Accelerating Sparse Matrix Computations with Code Specialization	Maryam Mehri Dehnavi#132/8891	https://pldi23.sigplan.org/home/ctsta-2023
+2023	talk	A General Distributed Framework for Contraction of a Sparse Tensor with a Tensor Network	Raghavendra Kanakagiri#248/6427	https://pldi23.sigplan.org/home/ctsta-2023
+2023	talk	Automatic Differentiation for Sparse Tensors	Amir Shaikhha#143/6186	https://pldi23.sigplan.org/home/ctsta-2023
+2023	talk	Compiler Support for Structured Data	Saman Amarasinghe#410/1450	https://pldi23.sigplan.org/home/ctsta-2023
+2023	talk	Learning workload-aware cost model for sparse tensor program	Jaeyeon Won#199/2833	https://pldi23.sigplan.org/home/ctsta-2023
+2023	talk	Autoscheduling for Sparse Tensor Contraction	Kirshanthan Sundararajah#198/2490	https://pldi23.sigplan.org/home/ctsta-2023
+2023	talk	Fantastic Sparse Masks and Where to Find Them	Shiwei Liu#	https://pldi23.sigplan.org/home/ctsta-2023
+2023	talk	Moving the MLIR Sparse Compilation Pipeline into Production	Aart Bik#76/5528;Peiming Liu#238/5405	https://pldi23.sigplan.org/home/ctsta-2023

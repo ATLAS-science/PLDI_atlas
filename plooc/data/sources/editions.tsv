@@ -1,0 +1,4 @@
+# One row per edition of PLOOC. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2013	1	pldi	June 21, 2013	Seattle, WA, USA	https://people.csail.mit.edu/asolar/plooc2013
+2	2014	2	pldi	June 13, 2014	Edinburgh, UK	https://people.csail.mit.edu/asolar/plooc2014

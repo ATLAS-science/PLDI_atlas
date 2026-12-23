@@ -1,0 +1,77 @@
+# One row per programme item of DeepSpec. Read by tools/import_items.py.
+year	kind	title	people	source
+2017	session	Organizers		https://pldi17.sigplan.org/track/dsw-2017-papers
+2017	talk	Organizing committee	Lennart Beringer [organizer]#b/LBeringer;Adam Chlipala [organizer]#52/796	https://pldi17.sigplan.org/track/dsw-2017-papers
+2017	session	Programme		https://pldi17.sigplan.org/track/dsw-2017-papers
+2017	talk	Building Faith in Experts: Applying Formal Verification to Cryptography	Dominic Rizzo#09/5053	https://pldi17.sigplan.org/track/dsw-2017-papers
+2017	talk	Correct-by-Construction Generation of Fast Code for Elliptic Curves	Adam Chlipala#52/796	https://pldi17.sigplan.org/track/dsw-2017-papers
+2017	talk	Introduction to verification using the VST	Lennart Beringer#b/LBeringer	https://pldi17.sigplan.org/track/dsw-2017-papers
+2017	talk	Using formal tools to develop high-assurance software for autonomous ground vehicles	Aleksey Nogin#37/2840	https://pldi17.sigplan.org/track/dsw-2017-papers
+2017	talk	Verifying concurrent C programs with the Verified Software Toolchain	Andrew W. Appel#a/AWAppel	https://pldi17.sigplan.org/track/dsw-2017-papers
+2017	talk	Challenges in Analysing Virtualisation Stacks	Michael Tautschnig#18/1323	https://pldi17.sigplan.org/track/dsw-2017-papers
+2017	talk	CertiKOS: A Breakthrough toward Hacker-Resistant Operating Systems	Zhong Shao#399/0945-1	https://pldi17.sigplan.org/track/dsw-2017-papers
+2018	session	Organizers		https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	Organizing committee	Stephanie Weirich [organizer]#w/StephanieWeirich;Steve Zdancewic [organizer]#99/3437	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	session	Programme		https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	The Science of Deep Specification	Andrew W. Appel#a/AWAppel	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	CakeML: from functions to machine code with proof all the way	Magnus O. Myreen#92/2955	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	Vellvm - Modular Semantics via Interaction Trees	Steve Zdancewic#99/3437	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	Crellvm	Chung-Kil Hur#75/3287	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	Verifiable C, a logic and system for proving C programs correct	Qinxiang Cao#141/1017	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	Progress Report on the DeepSpec Web Server	Benjamin C. Pierce#p/BenjaminCPierce	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	QuickChick: Random Testing in Coq	Leonidas Lampropoulos#120/7696	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	Real-Time CertiKOS: A Step Toward Resource Adaptive Certified OS Kernels	Zhong Shao#399/0945-1	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	Verification Around the Hardware-Software Interface: Instruction Set, Processors, and Side Channels	Adam Chlipala#52/796	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	Using Kami in the field - experiences integrating Kami into SiFive's Chisel/Scala-based design flow	Muralidaran Vijayaraghavan#67/3086	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	Modularity for Decidability: Implementing and Semi-Automatically Verifying Distributed Systems	Mooly Sagiv#s/SSagiv	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	Automation for High-Assurance Cryptography, for Primitives and Protocols	Andres Erbsen#222/4224	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	Towards a formal semantics for GHC Core	Stephanie Weirich#w/StephanieWeirich	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	Debugging Debug Information and Beyond	Francesco Zappa Nardelli#z/FrancescoZappaNardelli	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	Multicore and Multithreaded Linking for Concurrent CertiKOS	Jieung Kim#64/10475	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	Verifying seL4 towards Concurrency	Thomas Sewell#98/1593	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	Specifying and Verifying Concurrent Programs with Ghost State	William Mansky#29/8321	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	Simplicity for Smart Contracts	Russell O'Connor#59/6733	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	Machine-Verified Machine Learning	Gordon Stewart#35/1742-1	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	Verification of Union-Find in C	Shengyi Wang#87/7450	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	Narcissus: Deriving Correct-By-Construction Decoders and Encoders from Binary Formats	Clément Pit-Claudel#155/8144	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	LLVM's IR and Call-By-Push-Value Lambda Calculus	Yannick Zakowski#205/4358	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	A Formal Equational Theory for Call-By-Push-Value	Christine Rizkallah#50/9861	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	Serializability for Distributed Protocols	Joonwon Choi#205/7063	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2018	talk	A Quick Hack to ask any SMT Solver if my Coq Goal is True	Samuel Gruetter#177/8050	https://pldi18.sigplan.org/track/deepspec-2018-papers
+2019	session	Organizers		https://pldi19.sigplan.org/home/deepspec-2019
+2019	talk	Organizing committee	Zhong Shao [organizer]#399/0945-1;Lennart Beringer [organizer]#b/LBeringer	https://pldi19.sigplan.org/home/deepspec-2019
+2019	session	Programme		https://pldi19.sigplan.org/home/deepspec-2019
+2019	talk	Overview of the DeepSpec Expedition and its Capstone Application	Benjamin C. Pierce#p/BenjaminCPierce	https://pldi19.sigplan.org/home/deepspec-2019
+2019	talk	Project Updates from Participating Sites	Andrew W. Appel#a/AWAppel;Adam Chlipala#52/796;Zhong Shao#399/0945-1	https://pldi19.sigplan.org/home/deepspec-2019
+2019	talk	Closure Conversion is Safe for Space	Zoe Paraskevopoulou#167/1599;Andrew W. Appel#a/AWAppel	https://pldi19.sigplan.org/home/deepspec-2019
+2019	talk	Fast, Verified Partial Evaluation	Adam Chlipala#52/796	https://pldi19.sigplan.org/home/deepspec-2019
+2019	talk	Stack-Aware CompCert	Yuting Wang#09/8269-1	https://pldi19.sigplan.org/home/deepspec-2019
+2019	talk	Abstraction, Subsumption, and Linking in VST	Lennart Beringer#b/LBeringer;Andrew W. Appel#a/AWAppel	https://pldi19.sigplan.org/home/deepspec-2019
+2019	talk	Compositional Verification of Preemptive OS Kernels with Temporal and Spatial Isolation	Mengqi Liu#239/5467	https://pldi19.sigplan.org/home/deepspec-2019
+2019	talk	Modular Correctness Proofs at the Hardware-Software Interface	Joonwon Choi#205/7063	https://pldi19.sigplan.org/home/deepspec-2019
+2019	talk	Interaction Trees: Representing Recursive and Impure Programs in Coq	Steve Zdancewic#99/3437	https://pldi19.sigplan.org/home/deepspec-2019
+2019	talk	Connecting Separation Logic with First-Order Reasoning on Memory	William Mansky#29/8321;Wolf Honore#230/7879	https://pldi19.sigplan.org/home/deepspec-2019
+2019	talk	Typed Programming with Algebraic Effects (in terms of ambient values, functions, and control)	Daan Leijen#l/DaanLeijen	https://pldi19.sigplan.org/home/deepspec-2019
+2019	talk	Implementation and Verification of Modular Effectful Systems in Coq using FreeSpec	Yann Régis-Gianas#44/4388	https://pldi19.sigplan.org/home/deepspec-2019
+2019	talk	Names, Places, and Things: Generic Traversals over Generic Syntax with Binding	James McKinna#31/3265	https://pldi19.sigplan.org/home/deepspec-2019
+2019	talk	Development of the RISC-V ISA Formal Specification	Rishiyur S. Nikhil#91/346	https://pldi19.sigplan.org/home/deepspec-2019
+2019	talk	Automated Formal Memory Consistency Verification of Hardware	Yatin Manerkar#173/9817	https://pldi19.sigplan.org/home/deepspec-2019
+2019	talk	Project Oak: Control Data in Distributed Systems, Verify All The Things	Ben Laurie#14/2363	https://pldi19.sigplan.org/home/deepspec-2019
+2019	talk	Refinement-Based Game Semantics for CompCert	Jérémie Koenig#153/2656	https://pldi19.sigplan.org/home/deepspec-2019
+2019	talk	Coinductive Reasoning about Interaction Trees	Chung-Kil Hur#75/3287	https://pldi19.sigplan.org/home/deepspec-2019
+2019	talk	Coverage Guided, Property Based Testing	Leonidas Lampropoulos#120/7696	https://pldi19.sigplan.org/home/deepspec-2019
+2020	session	Organizers		https://pldi20.sigplan.org/home/rems-deepspec-2020
+2020	talk	Organizing committee	Lennart Beringer [organizer]#b/LBeringer;Peter Sewell [organizer]#74/185	https://pldi20.sigplan.org/home/rems-deepspec-2020
+2020	session	Programme		https://pldi20.sigplan.org/home/rems-deepspec-2020
+2020	talk	Verifying Crash-Safe, Concurrent Systems with Perennial	Joseph Tassarotti#07/11515	https://pldi20.sigplan.org/home/rems-deepspec-2020
+2020	talk	Compositional Atomic Distributed Object Specifications for Distributed System Verification	Ji-Yong Shin#07/7063	https://pldi20.sigplan.org/home/rems-deepspec-2020
+2020	talk	Sail: ISA semantics, symbolic execution, and axiomatic concurrency for ARMv8-A and RISC-V	Alasdair Armstrong#85/10670;Thomas Bauereiss#95/8429;Brian Campbell#58/4171-1;Alastair Reid#r/AlastairReid;Kathryn E. Gray#43/6410;Robert M. Norton#233/0169;Prashanth Mundkur#06/10872;Mark Wassell#233/0114;Jon French#53/2486;Christopher Pulte#173/9501;Shaked Flur#118/0095;Ian Stark#08/3395;Neel Krishnaswami#92/1903;Peter Sewell#74/185	https://pldi20.sigplan.org/home/rems-deepspec-2020
+2020	talk	ARMv8 and RISC-V relaxed memory concurrency	Shaked Flur#118/0095;Christopher Pulte#173/9501;Luc Maranget#49/4972;Will Deacon#173/9441;Susmit Sarkar#99/365;Ben Simner#202/8946;Jean Pichon-Pharabod#160/7730;Jeehoon Kang#130/9065;Sung-Hwan Lee#86/4776-1;Chung-Kil Hur#75/3287;Alasdair Armstrong#85/10670;Ohad Kammar#21/10020;Jon French#53/2486;Kathryn E. Gray#43/6410;Ali Sezgin#89/3696;Peter Sewell#74/185	https://pldi20.sigplan.org/home/rems-deepspec-2020
+2020	talk	Cerberus: executable reference semantics and memory object models for ISO and de facto C	Kayvan Memarian#28/10810;Victor B. F. Gomes#139/0605;Stella Lau#244/8329;Jean Pichon-Pharabod#160/7730;Justus Matthiesen#161/9139;Peter Sewell#74/185	https://pldi20.sigplan.org/home/rems-deepspec-2020
+2020	talk	Verified Software Toolchain: a powerful and practical tool	Andrew W. Appel#a/AWAppel	https://pldi20.sigplan.org/home/rems-deepspec-2020
+2020	talk	Rigorous modelling and proof for system security engineering: verifying whole-ISA security properties of CHERI-{MIPS,RISC-V,ARM}	Thomas Bauereiss#95/8429;Kyndylan Nienhuis#160/7732;Alexandre Joannou#189/1762;Anthony Fox#36/1661;Michael Roe#21/5870;Brian Campbell#58/4171-1;Matthew Naylor#80/2682-2;Robert M. Norton#233/0169;Simon W. Moore#m/SimonWMoore;Peter G. Neumann#n/PeterGNeumann;Ian Stark#08/3395;Robert N. M. Watson#70/2118;Peter Sewell#74/185	https://pldi20.sigplan.org/home/rems-deepspec-2020
+2020	talk	Katamaran: semi-automated verification of ISA specifications	Steven Keuchel#134/9098;Georgy Lukyanov#215/3478;Dominique Devriese#74/8301	https://pldi20.sigplan.org/home/rems-deepspec-2020
+2020	talk	Gillian: a Multi-language Platform for Program Correctness and Incorrectness	Philippa Gardner#g/PhilippaGardner;José Fragoso Santos#121/5552;Petar Maksimović#39/5949-1;Sacha-Élie Ayoun#256/5074	https://pldi20.sigplan.org/home/rems-deepspec-2020
+2020	talk	WebAssembly: sequential and concurrent semantics	Conrad Watt#165/2801;Guillaume Barbier#131/3076;Martin Bodin#64/10263;Sunjay Cauligi#208/7309;Craig Disselkoen#199/4885;Stephen Dolan#125/7554;Shaked Flur#118/0095;Philippa Gardner#g/PhilippaGardner;Tal Garfinkel#55/1439;Shu-yu Guo#04/6975;Neel Krishnaswami#92/1903;Amit Levy#68/8881;Petar Maksimović#39/5949-1;Jean Pichon-Pharabod#160/7730;Anton Podkopaev#161/4371;Natalie Popescu#225/4535;Christopher Pulte#173/9501;John Renner#225/4819;Andreas Rossberg#90/3425;Deian Stefan#91/6118;Xiaojia Rao#305/9064	https://pldi20.sigplan.org/home/rems-deepspec-2020
+2020	talk	Representing recursive and impure programs in Coq: from a toy assembly language to a modular formal semantics for LLVM IR	Yannick Zakowski#205/4358	https://pldi20.sigplan.org/home/rems-deepspec-2020
+2020	talk	The Verified IoT Lightbulb: Connecting Hardware and Software in a Simple Embedded System	Adam Chlipala#52/796;Andres Erbsen#222/4224;Samuel Gruetter#177/8050;Joonwon Choi#205/7063	https://pldi20.sigplan.org/home/rems-deepspec-2020

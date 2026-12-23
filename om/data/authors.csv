@@ -1,0 +1,30 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:douglas-c-schmidt-dblpsxdouglascschmidt,Douglas C. Schmidt,,5,0,0,0,0,0,0,2001,2001,2001,11,0,high,one spelling of the name
+name:carlos-o-ryan-dblpiexdaba,Carlos O'Ryan,,2,0,0,0,0,0,0,2001,2001,2001,4,0,high,one spelling of the name
+name:ron-cytron-dblpcxrcytron,Ron Cytron,,2,0,0,0,0,0,0,2001,2001,2001,5,0,high,one spelling of the name
+name:abdul-rahim-shareef-dblpgcxgfaj,Abdul-Rahim Shareef,,1,0,0,0,0,0,0,2001,2001,2001,5,1,high,one spelling of the name
+name:brian-ensink-dblpcbxciae,Brian Ensink,,1,0,0,0,0,0,0,2001,2001,2001,2,2,high,one spelling of the name
+name:craig-rodrigues-dblpcjxdhhb,Craig Rodrigues,,1,0,0,0,0,0,0,2001,2001,2001,4,0,high,one spelling of the name
+name:daniel-m-yellin-dblpfdxdccd,Daniel M. Yellin,,1,0,0,0,0,0,0,2001,2001,2001,0,5,high,one spelling of the name
+name:darrell-brunsch-dblpijxdeeb,Darrell Brunsch,,1,0,0,0,0,0,0,2001,2001,2001,2,0,high,one spelling of the name
+name:david-a-karr-dblpfgxdddd,David A. Karr,,1,0,0,0,0,0,0,2001,2001,2001,4,0,high,one spelling of the name
+name:doug-kimelman-dblpjcxgfbe,Doug Kimelman,,1,0,0,0,0,0,0,2001,2001,2001,2,3,high,one spelling of the name
+name:irfan-pyarali-dblpfaxfje,Irfan Pyarali,,1,0,0,0,0,0,0,2001,2001,2001,3,0,high,one spelling of the name
+name:james-r-larus-dblplxjamesrlarus,James R. Larus,,1,0,0,0,0,0,0,2001,2001,2001,1,4,high,one spelling of the name
+name:karin-hogstedt-dblpbhxgbhc,Karin Högstedt,,1,0,0,0,0,0,0,2001,2001,2001,2,3,high,one spelling of the name
+name:kirthika-parmeswaran-dblpejxgaad,Kirthika Parmeswaran,,1,0,0,0,0,0,0,2001,2001,2001,5,1,high,one spelling of the name
+name:marina-spivak-dblpbixhcg,Marina Spivak,,1,0,0,0,0,0,0,2001,2001,2001,3,0,high,one spelling of the name
+name:michael-parkes-dblpfaxeeja,Michael Parkes,,1,0,0,0,0,0,0,2001,2001,2001,1,4,high,one spelling of the name
+name:nan-wang-dblpwxnanwang,Nan Wang,,1,0,0,0,0,0,0,2001,2001,2001,2,3,high,one spelling of the name
+name:ossama-othman-dblpehxe,Ossama Othman,,1,0,0,0,0,0,0,2001,2001,2001,1,0,high,one spelling of the name
+name:pradeep-gore-dblpjfxcifa,Pradeep Gore,,1,0,0,0,0,0,0,2001,2001,2001,3,0,high,one spelling of the name
+name:ravichander-vaidyanathan-dblpidxcaid,Ravichander Vaidyanathan,,1,0,0,0,0,0,0,2001,2001,2001,5,1,high,one spelling of the name
+name:sanjai-narain-dblpjexiii,Sanjai Narain,,1,0,0,0,0,0,0,2001,2001,2001,5,1,high,one spelling of the name
+name:stanley-moyer-dblpibxbbcj,Stanley Moyer,,1,0,0,0,0,0,0,2001,2001,2001,5,1,high,one spelling of the name
+name:vikram-s-adve-dblphixeedi,Vikram S. Adve,,1,0,0,0,0,0,0,2001,2001,2001,2,2,high,one spelling of the name
+name:vinh-vi-lam-dblpcfxbfbc,Vinh Vi Lam,,1,0,0,0,0,0,0,2001,2001,2001,2,2,high,one spelling of the name
+name:vishal-kachroo-dblpjbxdegf,Vishal Kachroo,,1,0,0,0,0,0,0,2001,2001,2001,4,0,high,one spelling of the name
+name:william-stephens-dblpihxceci,William Stephens,,1,0,0,0,0,0,0,2001,2001,2001,5,1,high,one spelling of the name
+name:yamuna-krishnamurthy-dblphhxdjja,Yamuna Krishnamurthy,,1,0,0,0,0,0,0,2001,2001,2001,4,0,high,one spelling of the name
+name:rastislav-bodik-dblpcaxbifi,Rastislav Bodík,,0,0,0,0,0,1,0,2001,2001,2001,0,-1,medium,"speaker or session chair only, known by name"
+name:vugranam-c-sreedhar-dblpsxvugranamcsreedhar,Vugranam C. Sreedhar,,0,0,0,0,0,1,0,2001,2001,2001,0,-1,medium,"speaker or session chair only, known by name"

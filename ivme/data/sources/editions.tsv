@@ -1,0 +1,4 @@
+# One row per edition of IVME. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2003	0	pldi	June 12, 2003	San Diego, CA, USA	https://dblp.org/db/conf/ivme/
+2	2004	0	pldi	June 7, 2004	Washington, DC, USA	https://dblp.org/db/conf/ivme/

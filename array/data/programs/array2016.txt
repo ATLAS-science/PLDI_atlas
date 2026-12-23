@@ -1,0 +1,15 @@
+# ARRAY 2016 (3rd ARRAY), held with PLDI 2016
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Martin Elsman {Martin Elsman Dblpjhxcagb} [organizer]; Clemens Grelck {Clemens Grelck Dblpfexbdad} [organizer]; Andreas Klöckner {Andreas Klöckner Dblpagxhfij} [organizer]; David A. Padua {David A. Padua Dblppxdavidapadua} [organizer]
+@session Papers | 
+Data-race detection: the missing piece for an end-to-end semantic equivalence checker for parallelizing transformations of array-intensive programs | Kunal Banerjee {Kunal Banerjee Dblpdaxbaabf}; Soumyadip Banerjee {Soumyadip Banerjee Dblpeixigfh}; Santonu Sarkar {Santonu Sarkar Dblpaaxbicg}
+Array program transformation with Loo.py by example: high-order finite elements | Andreas Klöckner {Andreas Klöckner Dblpagxhfij}; Lucas C. Wilcox {Lucas C. Wilcox Dblpbcxfggj}; Timothy C. Warburton {Timothy C. Warburton Dblpcfxjdaa}
+Design and GPGPU performance of Futhark's redomap construct | Troels Henriksen {Troels Henriksen Dblpbejxjchi}; Ken Friis Larsen {Ken Friis Larsen Dblpgaxgfah}; Cosmin E. Oancea {Cosmin E. Oancea Dblpgjxcajc}
+Object support in an array-based GPGPU extension for Ruby | Matthias Springer {Matthias Springer Dblpbghxgfec}; Hidehiko Masuhara {Hidehiko Masuhara Dblpijxdaha}
+The key to a data parallel compiler | Aaron W. Hsu {Aaron W. Hsu Dblpbfbxhfcb}
+TTC: a tensor transposition compiler for multiple architectures | Paul Springer {Paul Springer Dblpbfjxcada}; Aravind Sankaran {Aravind Sankaran Dblpbidxbfji}; Paolo Bientinesi {Paolo Bientinesi Dblpbxpaolobientinesi}
+Automatic generation of parallel C code for stencil applications written in MATLAB | Johannes Spazier {Johannes Spazier Dblphdxihgj}; Steffen Christgau {Steffen Christgau Dblpefxbabac}; Bettina Schnor {Bettina Schnor Dblpbfxecjf}
+SSA-based MATLAB-to-C compilation and optimization | Luís Reis {Luís Reis Dblpbedxegea}; João Bispo {João Bispo Dblpiaxgiac}; João M. P. Cardoso {João M. P. Cardoso Dblpgbxeccc}
+Extending C++ with co-array semantics | Antoine Tran Tan {Antoine Tran Tan Dblpbhjxbagc}; Hartmut Kaiser {Hartmut Kaiser Dblpgdxgdhj}

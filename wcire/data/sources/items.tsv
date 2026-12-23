@@ -1,0 +1,11 @@
+# One row per programme item of WCIRE. Read by tools/import_items.py.
+year	kind	title	people	source
+2017	session	Organizers		https://pldi17.sigplan.org/track/WCIRE-2017-2-papers
+2017	talk	Organizing committee	Rudolf Eigenmann [organizer]#e/RudolfEigenmann;Milind Kulkarni [organizer]#47/1003;Samuel P. Midkiff [organizer]#95/2438;Louis-Noël Pouchet [organizer]#41/5129	https://pldi17.sigplan.org/track/WCIRE-2017-2-papers
+2017	session	Programme		https://pldi17.sigplan.org/track/WCIRE-2017-2-papers
+2017	talk	The ROSE Compiler Framework	Louis-Noël Pouchet#41/5129	https://pldi17.sigplan.org/track/WCIRE-2017-2-papers
+2017	talk	The Spoofax Language Workbench	Eelco Visser#00/5705	https://pldi17.sigplan.org/track/WCIRE-2017-2-papers
+2017	talk	Peeking into a polyhedral compiler through the Periscop toolkit	Oleksandr Zinenko#157/2803	https://pldi17.sigplan.org/track/WCIRE-2017-2-papers
+2017	talk	JetBrains Meta Programming System (MPS)	Oscar Rodriguez#	https://pldi17.sigplan.org/track/WCIRE-2017-2-papers
+2017	talk	Polyhedral Compilation and Accelerator Programming with PENCIL and PPCG	Chandan Reddy#81/6252-1	https://pldi17.sigplan.org/track/WCIRE-2017-2-papers
+2017	panel	Open Discussion: Building Infrastructure for Research and Education	Milind Kulkarni#47/1003;Samuel P. Midkiff#95/2438;Louis-Noël Pouchet#41/5129	https://pldi17.sigplan.org/track/WCIRE-2017-2-papers

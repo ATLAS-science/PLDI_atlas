@@ -1,0 +1,25 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:andrew-c-myers-dblpmxandrewcmyers, dblp: "m/AndrewCMyers"}
+  - {id: name:andrew-w-appel-dblpaxawappel, dblp: "a/AWAppel"}
+  - {id: name:anupam-datta-dblpdxanupamdatta, dblp: "d/AnupamDatta"}
+  - {id: name:bryan-parno-dblpejxgdce, dblp: "49/6324"}
+  - {id: name:cynthia-sturton-dblpfexhfgd, dblp: "54/7563"}
+  - {id: name:gogul-balakrishnan-dblpigxfbag, dblp: "86/5106"}
+  - {id: name:joshua-d-guttman-dblpjbxhace, dblp: "91/7024"}
+  - {id: name:michael-emmi-dblphgxfibj, dblp: "76/5819"}
+  - {id: name:nikhil-swamy-dblpbbxffgi, dblp: "11/5568"}
+  - {id: name:p-madhusudan-dblpmxpmadhusudan, dblp: "m/PMadhusudan"}
+  - {id: name:rui-zhang-dblpgaxcfdgygi, dblp: "60/2536-68"}
+  - {id: name:somesh-jha-dblpjxsomeshjha, dblp: "j/SomeshJha"}
+  - {id: name:stephen-chong-dblpbdxchje, dblp: "13/2794"}

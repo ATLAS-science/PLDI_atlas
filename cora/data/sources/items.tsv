@@ -1,0 +1,19 @@
+# One row per programme item of CORA. Read by tools/import_items.py.
+year	kind	title	people	source
+2022	session	Organizers		https://pldi22.sigplan.org/home/cora-2022
+2022	talk	Organizing committee	Constantin Enea [organizer]#72/2839;Azadeh Farzan [organizer]#89/148;Eric Koskinen [organizer]#38/5902	https://pldi22.sigplan.org/home/cora-2022
+2022	session	Programme		https://pldi22.sigplan.org/home/cora-2022
+2022	talk	Practical Smart Contract Sharding with Commutativity Analysis	Ilya Sergey#77/9770	https://pldi22.sigplan.org/home/cora-2022
+2022	talk	Commutativity reasoning for automated distributed coordination	Mohsen Lesani#82/2603	https://pldi22.sigplan.org/home/cora-2022
+2022	talk	A Tree Clock Data Structure for Causal Orderings in Concurrent Executions	Andreas Pavlogiannis#47/8037	https://pldi22.sigplan.org/home/cora-2022
+2022	talk	Commutativity condition synthesis and language support for commute blocks	Eric Koskinen#38/5902	https://pldi22.sigplan.org/home/cora-2022
+2022	talk	Servois2: An Extended Commutativity Condition Synthesizer	Adam Chen#266/6621	https://pldi22.sigplan.org/home/cora-2022
+2022	talk	Commutativity Reasoning in the Civl Verifier	Shaz Qadeer#q/ShazQadeer	https://pldi22.sigplan.org/home/cora-2022
+2022	talk	Commutativity in quantum computing	Jens Palsberg#p/JPalsberg	https://pldi22.sigplan.org/home/cora-2022
+2022	talk	Safety Proof Simplification Through Commutativity	Azadeh Farzan#89/148	https://pldi22.sigplan.org/home/cora-2022
+2022	talk	Commutativity and Approximate Computing	Martin C. Rinard#r/MartinCRinard	https://pldi22.sigplan.org/home/cora-2022
+2022	talk	Extending Commutativity via Safe Abstraction	Dominik Klumpp#199/3889	https://pldi22.sigplan.org/home/cora-2022
+2022	talk	Weakening Mazurkiewicz Traces	Umang Mathur#137/7835	https://pldi22.sigplan.org/home/cora-2022
+2022	talk	Mergeable Replicated Datatypes	Suresh Jagannathan#j/SJagannathan	https://pldi22.sigplan.org/home/cora-2022
+2022	talk	Testing Distributed Protocols using Communication Closure	Constantin Enea#72/2839	https://pldi22.sigplan.org/home/cora-2022
+2022	talk	Pretend synchrony: synchronous verification of asynchronous distributed programs	Klaus von Gleissenthall#86/10265	https://pldi22.sigplan.org/home/cora-2022

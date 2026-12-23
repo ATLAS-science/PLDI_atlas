@@ -1,0 +1,16 @@
+# ARRAY 2015 (2nd ARRAY), held with PLDI 2015
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Laurie J. Hendren {Laurie J. Hendren Dblphxlauriejhendren} [organizer]; Hidehiko Masuhara {Hidehiko Masuhara Dblpijxdaha} [organizer]; Mary Sheeran {Mary Sheeran Dblpegxgbje} [organizer]; Jan Vitek {Jan Vitek Dblpvxjanvitek} [organizer]
+@session Papers | 
+Loo.py: from fortran to performance via transformation and substitution rules | Andreas Klöckner {Andreas Klöckner Dblpagxhfij}
+Techniques for efficient MATLAB-to-C compilation | João Bispo {João Bispo Dblpiaxgiac}; Luís Reis {Luís Reis Dblpbedxegea}; João M. P. Cardoso {João M. P. Cardoso Dblpgbxeccc}
+Compiling APL to accelerate through a typed array intermediate language | Michael Budde {Michael Budde Dblpbgexbebh}; Martin Dybdal {Martin Dybdal Dblpbfbxhfbh}; Martin Elsman {Martin Elsman Dblpjhxcagb}
+Velociraptor: a compiler toolkit for array-based languages targeting CPUs and GPUs | Rahul Garg {Rahul Garg Dblpffxbceiyd}; Sameer Jagdale {Sameer Jagdale Dblpbgexbeca}; Laurie J. Hendren {Laurie J. Hendren Dblphxlauriejhendren}
+Performance search engine driven by prior knowledge of optimization | Youngsung Kim {Youngsung Kim Dblpjaxejhg}; Pavol Cerný {Pavol Cerný Dblpdexgffg}; John M. Dennis {John M. Dennis Dblpcjxbaja}
+High-level accelerated array programming in the web browser | Mathias Bourgoin {Mathias Bourgoin Dblpbbfxhjda}; Emmanuel Chailloux {Emmanuel Chailloux Dblpeexbjea}
+Accelerating information experts through compiler design | Aaron W. Hsu {Aaron W. Hsu Dblpbfbxhfcb}
+Fusing convolution kernels through tiling | Mahesh Ravishankar {Mahesh Ravishankar Dblpbfxjaid}; Paulius Micikevicius {Paulius Micikevicius Dblpdhxdfh}; Vinod Grover {Vinod Grover Dblpihxchfd}
+Array programming in pascal | W. Paul Cockshott {W. Paul Cockshott Dblpdjxfbhf}; Ciaran Mcreesh {Ciaran Mcreesh Dblpbgexbece}; Susanne Oehler {Susanne Oehler Dblpbdexjdjh}; Youssef Gdura {Youssef Gdura Dblpbecxcahh}
+Abstract expressionism for parallel performance | Robert Bernecky {Robert Bernecky Dblpcfxcigd}; Sven-Bodo Scholz {Sven-Bodo Scholz Dblpbjxdieb}

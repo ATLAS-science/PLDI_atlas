@@ -1,0 +1,14 @@
+# ARRAY 2018 (5th ARRAY), held with PLDI 2018
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Sven-Bodo Scholz {Sven-Bodo Scholz Dblpbjxdieb} [organizer]; Olin Shivers {Olin Shivers Dblpsxolinshivers} [organizer]
+@session Papers | 
+A Rosetta Stone for array languages | Artjoms Sinkarovs {Artjoms Sinkarovs Dblpbdgxfffe}; Robert Bernecky {Robert Bernecky Dblpcfxcigd}; Hans-Nikolai Vießmann {Hans-Nikolai Vießmann Dblpbigxaaae}; Sven-Bodo Scholz {Sven-Bodo Scholz Dblpbjxdieb}
+Petalisp: run time code generation for operations on strided arrays | Marco Heisig {Marco Heisig Dblpcccxhddf}; Harald Köstler {Harald Köstler Dblpebxffaf}
+Profile-based vectorization for MATLAB | Patryk Kiepas {Patryk Kiepas Dblpbgjxadja}; Jaroslaw Kozlak {Jaroslaw Kozlak Dblpjdxfjhe}; Claude Tadonki {Claude Tadonki Dblphfxbbij}; Corinne Ancourt {Corinne Ancourt Dblpeaxegce}
+Parallel programming with arrays in Kappa | Beatrice Åkerblom {Beatrice Åkerblom Dblpfcxgdag}; Elias Castegren {Elias Castegren Dblpbggxaafg}; Tobias Wrigstad {Tobias Wrigstad Dblphixedfb}
+Rank polymorphism viewed as a constraint problem | Justin Slepak {Justin Slepak Dblpbedxchae}; Panagiotis Manolios {Panagiotis Manolios Dblpeaxeiii}; Olin Shivers {Olin Shivers Dblpsxolinshivers}
+Proving a core code for FDM correct by 2 + dw tests | Magne Haveraaen {Magne Haveraaen Dblpffxegdg}
+Inner array inlining for structure of arrays layout | Matthias Springer {Matthias Springer Dblpbghxgfec}; Yaozhu Sun {Yaozhu Sun Dblpcccxhdea}; Hidehiko Masuhara {Hidehiko Masuhara Dblpijxdaha}
+An array API for finite difference methods | Eva Burrows {Eva Burrows Dblpcixhfha}; Helmer André Friis {Helmer André Friis Dblpbgxgjea}; Magne Haveraaen {Magne Haveraaen Dblpffxegdg}

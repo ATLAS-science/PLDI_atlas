@@ -1,0 +1,49 @@
+# One row per programme item of Infer. Read by tools/import_items.py.
+year	kind	title	people	source
+2020	session	Organizers		https://pldi20.sigplan.org/home/infer2020
+2020	talk	Organizing committee	Jules Villard [organizer]#79/6376;Dulma Churchill [organizer]#438/7177;Nikos Gorogiannis [organizer]#86/4535;Ezgi Çiçek [organizer]#160/7728	https://pldi20.sigplan.org/home/infer2020
+2020	session	Programme		https://pldi20.sigplan.org/home/infer2020
+2020	invited	Inferring things on Ada code	Boris Yakobowski#81/3538	https://pldi20.sigplan.org/home/infer2020
+2020	talk	Static Performance Analysis	Ezgi Çiçek#160/7728	https://pldi20.sigplan.org/home/infer2020
+2020	talk	Plugins for Detecting Deadlocks and Atomicity Violation and Performance Analysis	Tomas Fiedor#157/8147;Dominik Harmim#323/7744;Vladimir Marcin#323/8479;Ondřej Pavela#;Adam Rogalewicz#87/2946;Tomáš Vojnar#51/533	https://pldi20.sigplan.org/home/infer2020
+2020	invited	Concise Explanations in Static Analysis Driven Code Reviews	Pavle Subotic#124/8970	https://pldi20.sigplan.org/home/infer2020
+2020	talk	Infer#: An Automatic Bug Detector on .NET Programs	Shao Kun Deng#265/6383;Matthew Jin#84/6103;Xiaoyu Liu#78/6195;Xin Shi#70/4115;Neel Sundaresan#s/NeelSundaresan	https://pldi20.sigplan.org/home/infer2020
+2020	invited	Experimenting with Infer at Scale	Stephen Magill#30/5360	https://pldi20.sigplan.org/home/infer2020
+2020	panel	Infer team Q&A	Dulma Churchill#438/7177;Ezgi Çiçek#160/7728;Nikos Gorogiannis#86/4535;Jules Villard#79/6376	https://pldi20.sigplan.org/home/infer2020
+2021	session	Organizers		https://pldi21.sigplan.org/home/infer2021
+2021	talk	Organizing committee	Jules Villard [organizer]#79/6376;Dino Distefano [organizer]#91/6951;Ezgi Çiçek [organizer]#160/7728	https://pldi21.sigplan.org/home/infer2021
+2021	session	Programme		https://pldi21.sigplan.org/home/infer2021
+2021	talk	Journey to null safety for Java at Facebook. An experience report.	Artem Pianykh#;Mitya Lyubarskiy#358/6391	https://pldi21.sigplan.org/home/infer2021
+2021	talk	Classifying and Prioritizing Facebook Infer's Warnings	Sofia Reis#22/9524;João Francisco Roberto Martins#;João F. Ferreira#f/JoaoFFerreira;Rui Abreu#	https://pldi21.sigplan.org/home/infer2021
+2021	talk	Compositional checking of safety temporal properties	Radu Grigore#12/1369	https://pldi21.sigplan.org/home/infer2021
+2021	talk	Differential Cost Analysis with Infer and Possible Extensions for Concrete Cost Analysis	Đorđe Žikelić#150/8968;Pauline Bolignano#177/6154;Bor-Yuh Evan Chang#68/6029	https://pldi21.sigplan.org/home/infer2021
+2021	talk	Interactive Static Performance Analysis with Infer in the IDE	Jürgen Cito#150/6416	https://pldi21.sigplan.org/home/infer2021
+2022	session	Organizers		https://pldi22.sigplan.org/home/infer-2022
+2022	talk	Organizing committee	Dulma Churchill [organizer]#438/7177;Nikos Gorogiannis [organizer]#86/4535;Jules Villard [organizer]#79/6376	https://pldi22.sigplan.org/home/infer-2022
+2022	session	Programme		https://pldi22.sigplan.org/home/infer-2022
+2022	talk	Three years of analyzing Ada code with Infer: a retrospective	Boris Yakobowski#81/3538	https://pldi22.sigplan.org/home/infer-2022
+2022	talk	Higher-order function specialization in Infer	Corentin De Souza#	https://pldi22.sigplan.org/home/infer-2022
+2022	talk	InfERL: Scalable and extensible static analysis for Erlang	Ákos Hajdu#150/7817	https://pldi22.sigplan.org/home/infer-2022
+2022	talk	Finding Real Bugs in Big Programs with Incorrectness Logic	Quang Loc Le#32/8098;Azalea Raad#84/9528;Jules Villard#79/6376;Josh Berdine#61/1623;Derek Dreyer#d/DerekDreyer;Peter W. O'Hearn#o/PeterWOHearn	https://pldi22.sigplan.org/home/infer-2022
+2022	talk	HIPPODROME: Data Race Repair using Static Analysis Summaries	Andreea Costea#139/2530;Abhishek Tiwari#91/1861-1;Sigmund Chianasta#299/1769;Kishore R#299/1624;Abhik Roychoudhury#04/5884;Ilya Sergey#77/9770	https://pldi22.sigplan.org/home/infer-2022
+2022	talk	Infer#'s journey to bring Infer to the .NET world	Xin Shi#70/4115;Xiaoyu Liu#78/6195;Matthew Jin#84/6103;Neel Sundaresan#s/NeelSundaresan	https://pldi22.sigplan.org/home/infer-2022
+2022	talk	Infer in the cloud: An Overview of Infer Usage via Sonatype Lift	Rishav Mishra#441/1444;Stephen Magill#30/5360	https://pldi22.sigplan.org/home/infer-2022
+2023	session	Organizers		https://pldi23.sigplan.org/home/infer-2023
+2023	talk	Organizing committee	Ákos Hajdu [organizer]#150/7817	https://pldi23.sigplan.org/home/infer-2023
+2023	session	Programme		https://pldi23.sigplan.org/home/infer-2023
+2023	talk	A new Infer entry door: the Textual IR	David Pichardie#37/6728	https://pldi23.sigplan.org/home/infer-2023
+2023	talk	Switching Ada analyses from BufferOverrun to Pulse	Boris Yakobowski#81/3538	https://pldi23.sigplan.org/home/infer-2023
+2023	talk	Predictable inlining in OCaml	Pierre Oechsel#	https://pldi23.sigplan.org/home/infer-2023
+2023	talk	Lineage, a Data-Flow Analysis for Erlang	Thibault Suzanne#184/9932;Radu Grigore#12/1369	https://pldi23.sigplan.org/home/infer-2023
+2023	talk	C# Taint Analysis and Augmenting Static Analysis with Large Language Models	Matthew Jin#84/6103	https://pldi23.sigplan.org/home/infer-2023
+2023	talk	Learning to Boost Disjunctive Static Bug-Finders	Yoonseok Ko#155/1023	https://pldi23.sigplan.org/home/infer-2023
+2023	talk	Incremental Analysis in Infer	Benno Stein#69/4806-2	https://pldi23.sigplan.org/home/infer-2023
+2024	session	Organizers		https://pldi24.sigplan.org/home/infer-2024
+2024	talk	Organizing committee	Ákos Hajdu [organizer]#150/7817;David Pichardie [organizer]#37/6728	https://pldi24.sigplan.org/home/infer-2024
+2024	session	Programme		https://pldi24.sigplan.org/home/infer-2024
+2024	talk	State of the Infer Platform	Jules Villard#79/6376	https://pldi24.sigplan.org/home/infer-2024
+2024	talk	Finding Retain Cycles for Objective-C with Pulse	Dulma Churchill#438/7177	https://pldi24.sigplan.org/home/infer-2024
+2024	talk	Bridging the Gap For Security Analysis In Infer	Julien Vanegue#77/8341	https://pldi24.sigplan.org/home/infer-2024
+2024	talk	Infer Internals for Integrations and Infrastructure	Nikos Gorogiannis#86/4535	https://pldi24.sigplan.org/home/infer-2024
+2024	talk	Supercharging Infer: Enhancing Static Analysis with Dynamic Data at WhatsApp	Matteo Marescotti#168/1149	https://pldi24.sigplan.org/home/infer-2024
+2024	talk	Type-safe Nanopasses: How to write a safe and modern compiler front-end	Daniel Mercier#186/7397	https://pldi24.sigplan.org/home/infer-2024

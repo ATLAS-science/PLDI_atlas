@@ -1,0 +1,10 @@
+# CSC 2023, held with PLDI 2023
+# source: https://pldi23.sigplan.org/home/csc-2023 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Maya Gokhale [organizer]; Ganesh Gopalakrishnan {Ganesh Gopalakrishnan Dblpgxggopalakrishnan} [organizer]; Jackson Mayo {Jackson Mayo Dblpdgfxedgi} [organizer]; Santosh Nagarakatte {Santosh Nagarakatte Dblpfhxbhdf} [organizer]; Cindy Rubio-González {Cindy Rubio-González Dblpgjxejf} [organizer]; Stephen F. Siegel {Stephen F. Siegel Dblpfaxfea} [organizer]
+@session Programme | 
+@keynote Letting HPC Programmers Focus On Correctness First, Then On Performance | Ignacio Laguna {Ignacio Laguna Dblphixfdac}
+@talk Lightning Talks CSC | Andrew R. Siegel {Andrew R. Siegel Dblpeexfhjb}; Sreepathi Pai {Sreepathi Pai Dblpbbixijhf}; Harshitha Menon {Harshitha Menon Dblpbcbxbech}; Piotr Luszczek {Piotr Luszczek Dblpjaxebhf}; Alyson Fox {Alyson Fox Dblpcaixjajg}; Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}; Andrew W. Appel {Andrew W. Appel Dblpaxawappel}
+@keynote Formal Verification in Scientific Computing | Jean-Baptiste Jeannin {Jean-Baptiste Jeannin Dblpbbxbaefe}

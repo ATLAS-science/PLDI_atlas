@@ -1,0 +1,68 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,session,Organizers,,,,maps2017.txt
+1,2017,talk,Organizing committee,Tatiana Shpeisman (organizer); Justin Gottschlich (organizer),Organizers,,maps2017.txt
+1,2017,session,Papers,,,,maps2017.txt
+1,2017,paper,A computational model for TensorFlow: an introduction,Martín Abadi; Michael Isard; Derek Gordon Murray,Papers,,maps2017.txt
+1,2017,paper,Dyna: toward a self-optimizing declarative language for machine learning applications,Tim Vieira; Matthew Francis-Landau; Nathaniel Wesley Filardo; Farzad Khorasani; Jason Eisner,Papers,,maps2017.txt
+1,2017,paper,Debugging probabilistic programs,Chandrakana Nandi; Dan Grossman; Adrian Sampson; Todd Mytkowicz; Kathryn S. McKinley,Papers,,maps2017.txt
+1,2017,paper,Combining the logical and the probabilistic in program analysis,Xin Zhang; Xujie Si; Mayur Naik,Papers,,maps2017.txt
+1,2017,paper,Learning a classifier for false positive error reports emitted by static code analysis tools,Ugur Koc; Parsa Saadatpanah; Jeffrey S. Foster; Adam A. Porter,Papers,,maps2017.txt
+1,2017,paper,Verified perceptron convergence theorem,Charlie Murphy; Patrick Gray; Gordon Stewart,Papers,,maps2017.txt
+2,2018,session,Organizers,,,,maps2018.txt
+2,2018,talk,Organizing committee,Justin Gottschlich (organizer); Alvin Cheung (organizer),Organizers,,maps2018.txt
+2,2018,session,Papers,,,,maps2018.txt
+2,2018,paper,Ariadne: analysis for machine learning programs,Julian Dolby; Avraham Shinnar; Allison Allain; Jenna M. Reinen,Papers,,maps2018.txt
+2,2018,paper,Clone-hunter: accelerated bound checks elimination via binary code clone detection,Hongfa Xue; Guru Venkataramani; Tian Lan,Papers,,maps2018.txt
+2,2018,paper,Obfuscation resilient search through executable classification,Fang-Hsiang Su; Jonathan Bell; Gail E. Kaiser; Baishakhi Ray,Papers,,maps2018.txt
+2,2018,paper,Retrieval on source code: a neural code search,Saksham Sachdev; Hongyu Li; Sifei Luan; Seohyun Kim; Koushik Sen; Satish Chandra,Papers,,maps2018.txt
+2,2018,paper,Diesel: DSL for linear algebra and neural net computations on GPUs,Venmugil Elango; Norm Rubin; Mahesh Ravishankar; Hariharan Sandanagobalane; Vinod Grover,Papers,,maps2018.txt
+2,2018,paper,A design proposal for Gen: probabilistic programming with fast custom inference via code generation,Marco F. Cusumano-Towner; Vikash K. Mansinghka,Papers,,maps2018.txt
+2,2018,paper,Relay: a new IR for machine learning frameworks,Jared Roesch; Steven Lyubomirsky; Logan Weber; Josh Pollock; Marisa Kirisame; Tianqi Chen; Zachary Tatlock,Papers,,maps2018.txt
+2,2018,paper,The three pillars of machine programming,Justin Gottschlich; Armando Solar-Lezama; Nesime Tatbul; Michael Carbin; Martin C. Rinard; Regina Barzilay; Saman P. Amarasinghe; Joshua B. Tenenbaum; Tim Mattson,Papers,,maps2018.txt
+3,2019,session,Organizers,,,,maps2019.txt
+3,2019,talk,Organizing committee,Tim Mattson (organizer); Abdullah Muzahid (organizer); Armando Solar-Lezama (organizer),Organizers,,maps2019.txt
+3,2019,session,Papers,,,,maps2019.txt
+3,2019,paper,Machine learning in Python with no strings attached,Guillaume Baudart; Martin Hirzel; Kiran Kate; Louis Mandel; Avraham Shinnar,Papers,,maps2019.txt
+3,2019,paper,Triton: an intermediate language and compiler for tiled neural network computations,Philippe Tillet; Hsiang-Tsung Kung; David D. Cox,Papers,,maps2019.txt
+3,2019,paper,HackPPL: a universal probabilistic programming language,Jessica Ai; Nimar S. Arora; Ning Dong; Beliz Gokkaya; Thomas Jiang; Anitha Kubendran; Arun Kumar; Michael Tingley; Narjes Torabi,Papers,,maps2019.txt
+3,2019,paper,Neural query expansion for code search,Jason Liu; Seohyun Kim; Vijayaraghavan Murali; Swarat Chaudhuri; Satish Chandra,Papers,,maps2019.txt
+3,2019,paper,A case study on machine learning for synthesizing benchmarks,Andrés Goens; Alexander Brauckmann; Sebastian Ertel; Chris Cummins; Hugh Leather; Jerónimo Castrillón,Papers,,maps2019.txt
+4,2020,session,Organizers,,,,maps2020.txt
+4,2020,talk,Organizing committee,Justin Gottschlich (organizer); Mayur Naik (organizer); Koushik Sen (organizer); Nesime Tatbul (organizer),Organizers,,maps2020.txt
+4,2020,session,Programme,,,,maps2020.txt
+4,2020,keynote,Program Optimization for Machine Learning,Alex Aiken,Programme,,maps2020.txt
+4,2020,session,Papers,,,,maps2020.txt
+4,2020,paper,Generating correctness proofs with neural networks,Alex Sanchez-Stern; Yousef Alhessi; Lawrence K. Saul; Sorin Lerner,Papers,,maps2020.txt
+4,2020,paper,"Semi-static type, shape, and symbolic shape inference for dynamic computation graphs",Momoko Hattori; Shimpei Sawada; Shinichiro Hamaji; Masahiro Sakai; Shunsuke Shimizu,Papers,,maps2020.txt
+4,2020,paper,On the challenges in programming mixed-precision deep neural networks,Ruizhe Zhao; Wayne Luk; Chao Xiong; Xinyu Niu; Kuen Hung Tsoi,Papers,,maps2020.txt
+4,2020,paper,Learning quantitative representation synthesis,Mayur Patil; Farzin Houshmand; Mohsen Lesani,Papers,,maps2020.txt
+4,2020,paper,Learned garbage collection,Lujing Cen; Ryan Marcus; Hongzi Mao; Justin Gottschlich; Mohammad Alizadeh; Tim Kraska,Papers,,maps2020.txt
+5,2021,session,Organizers,,,,maps2021.txt
+5,2021,talk,Organizing committee,Aws Albarghouthi (organizer); Işıl Dillig (organizer); Justin Gottschlich (organizer); Roopsha Samanta (organizer); Jesmin Jahan Tithi (organizer),Organizers,,maps2021.txt
+5,2021,session,Programme,,,,maps2021.txt
+5,2021,keynote,Automated Test Generation: A Journey from Symbolic Execution to Smart Fuzzing and Beyond,Koushik Sen,Programme,,maps2021.txt
+5,2021,talk,Engineering Uncertain Computations,Michael Carbin,Programme,,maps2021.txt
+5,2021,talk,Machine Learning for Autotuning Production Machine Learning Compilers,Phitchaya Mangpo Phothilimthana,Programme,,maps2021.txt
+5,2021,talk,Interactively Exploring Code Using Query-by-Example,Mukund Raghothaman,Programme,,maps2021.txt
+5,2021,session,Papers,,,,maps2021.txt
+5,2021,paper,Generating bug-fixes using pretrained transformers,Dawn Drain; Chen Wu; Alexey Svyatkovskiy; Neel Sundaresan,Papers,,maps2021.txt
+5,2021,paper,Learning to make compiler optimizations more effective,Rahim Mammadli; Marija Selakovic; Felix Wolf; Michael Pradel,Papers,,maps2021.txt
+5,2021,paper,Pure tensor program rewriting via access patterns (representation pearl),Gus Henry Smith; Andrew Liu; Steven Lyubomirsky; Scott Davidson; Joseph McMahan; Michael B. Taylor; Luis Ceze; Zachary Tatlock,Papers,,maps2021.txt
+5,2021,paper,ControlFlag: a self-supervised idiosyncratic pattern detection system for software control structures,Niranjan Hasabnis; Justin Gottschlich,Papers,,maps2021.txt
+5,2021,paper,Predictive data locality optimization for higher-order tensor computations,Tharindu Rusira Patabandi; Anand Venkat; Abhishek Kulkarni; Pushkar Ratnalikar; Mary W. Hall; Justin Gottschlich,Papers,,maps2021.txt
+6,2022,session,Organizers,,,,maps2022.txt
+6,2022,talk,Organizing committee,Swarat Chaudhuri (organizer); Justin Gottschlich (organizer); Charles Sutton (organizer); Jesmin Jahan Tithi (organizer),Organizers,,maps2022.txt
+6,2022,session,Programme,,,,maps2022.txt
+6,2022,keynote,Competitive Programming with AlphaCode,Yujia Li,Programme,,maps2022.txt
+6,2022,keynote,Improving Software Reliability using Machine Learning,Baishakhi Ray,Programme,,maps2022.txt
+6,2022,keynote,Can Transformers Code?,Łukasz Kaiser,Programme,,maps2022.txt
+6,2022,keynote,Unsupervised Program Synthesis: Hierarchy and Perception,Kevin Ellis,Programme,,maps2022.txt
+6,2022,session,Papers,,,,maps2022.txt
+6,2022,paper,A systematic evaluation of large language models of code,Frank F. Xu; Uri Alon; Graham Neubig; Vincent Josua Hellendoorn,Papers,,maps2022.txt
+6,2022,paper,A graph neural network-based performance model for deep learning applications,Shikhar Singh; James Hegarty; Hugh Leather; Benoit Steiner,Papers,,maps2022.txt
+6,2022,paper,Productivity assessment of neural code completion,Albert Ziegler; Eirini Kalliamvakou; X. Alice Li; Andrew Rice; Devon Rifkin; Shawn Simister; Ganesh Sittampalam; Edward Aftandilian,Papers,,maps2022.txt
+6,2022,paper,"From perception to programs: regularize, overparameterize, and amortize",Hao Tang; Kevin Ellis,Papers,,maps2022.txt
+6,2022,paper,Predictive synthesis of API-centric code,Daye Nam; Baishakhi Ray; Seohyun Kim; Xianshan Qu; Satish Chandra,Papers,,maps2022.txt
+6,2022,paper,ExeBench: an ML-scale dataset of executable C functions,Jordi Armengol-Estapé; Jackson Woodruff; Alexander Brauckmann; José Wesley de Souza Magalhães; Michael F. P. O'Boyle,Papers,,maps2022.txt
+6,2022,paper,Automatically debugging AutoML pipelines using maro: ML automated remediation oracle,Julian Dolby; Jason Tsay; Martin Hirzel,Papers,,maps2022.txt
+6,2022,paper,Syntax-guided program reduction for understanding neural code intelligence models,Md. Rafiqul Islam Rabin; Aftab Hussain; Mohammad Amin Alipour,Papers,,maps2022.txt

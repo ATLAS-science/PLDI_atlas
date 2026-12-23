@@ -1,0 +1,19 @@
+# WQS 2025, held with PLDI 2025
+# source: https://pldi25.sigplan.org/home/wqs-2025 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Carsten Blank {Carsten Blank Dblpdacxhhga} [organizer]; Alessandra Di Pierro {Alessandra Di Pierro Dblppxalessandradipierro} [organizer]; Mingsheng Ying {Mingsheng Ying Dblpbdxgfcf} [organizer]; Nicola Assolini {Nicola Assolini Dblpdagxfjff} [organizer]
+@session Programme | 
+@keynote The quantum monad: structuring quantum advantage | Samson Abramsky {Samson Abramsky Dblpaxsamsonabramsky}
+@keynote Breaking Good: Quantum Abstractions in the Wild - From High-Level Applications to Hardware-Adaptive Compilation | Yunong Shi {Yunong Shi Dblpcdgxfjac}
+@keynote Scalable Quantum Compilation With Jasp | Raphael Seidel {Raphael Seidel Dblpdaexefee}
+@talk Tucker iterative quantum state preparation and Q-Alchemy SaaS | Carsten Blank {Carsten Blank Dblpdacxhhga}
+@talk From Fermions to Qubits: A ZX-Calculus Perspective | Haytham McDowall-Rose; Razin A. Shaikh {Razin A. Shaikh Dblpcdexdgii}; Lia Yeh {Lia Yeh Dblpcjcxiagg}
+@talk A Semantics for Quantum Loops | Nicola Assolini {Nicola Assolini Dblpdagxfjff}; Alessandra Di Pierro {Alessandra Di Pierro Dblppxalessandradipierro}
+@talk Deriving a Kronecker-Free Functional Quantum Simulator | Martin Elsman {Martin Elsman Dblpjhxcagb}
+@talk Quantum Circuit Compilation with #SAT | Jingyi Mei {Jingyi Mei Dblpcidxfche}; Alfons Laarman {Alfons Laarman Dblpafxhjbd}
+@talk Optimization and Synthesis of Quantum Circuits with Global Gates | Alejandro Villoria {Alejandro Villoria Dblpdfjxbehb}; Henning Basold {Henning Basold Dblpbedxhehe}; Alfons Laarman {Alfons Laarman Dblpafxhjbd}
+@talk Quantum Multiplexer Simplification for State Preparation | José A. de Carvalho {José A. de Carvalho Dblpdiixdccd}; Carlos A. Batista {Carlos A. Batista Dblpdgcxiabc}; Tiago M. L. de Veras {Tiago M. L. de Veras Dblpcbhxbgbj}; Israel F. Araujo {Israel F. Araujo Dblpchbxicab}; Adenilton J. da Silva {Adenilton J. da Silva Dblpadxighc}
+@talk Automating Quantum Hoare Logic with Automata (Work-In-Progress) | Fang-Yi Lo {Fang-Yi Lo Dblpceexejeg}; Yo-Ga Chen {Yo-Ga Chen Dblpdjbxcbca}; Yu-Fang Chen {Yu-Fang Chen Dblphgxbiif}
+@talk Noise-Aware Calibration-Based Adaptive Gate Folding for Linear Zero-Noise Extrapolation | Leanghok Hour {Leanghok Hour Dblpdgjxaiga}; Myeongseong Go {Myeongseong Go Dblpdgixghfj}; Youngsun Han {Youngsun Han Dblpghxedag}

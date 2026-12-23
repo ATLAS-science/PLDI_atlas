@@ -1,0 +1,76 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,session,Organizers,,,,deepspec2017.txt
+1,2017,talk,Organizing committee,Lennart Beringer (organizer); Adam Chlipala (organizer),Organizers,,deepspec2017.txt
+1,2017,session,Programme,,,,deepspec2017.txt
+1,2017,talk,Building Faith in Experts: Applying Formal Verification to Cryptography,Dominic Rizzo,Programme,,deepspec2017.txt
+1,2017,talk,Correct-by-Construction Generation of Fast Code for Elliptic Curves,Adam Chlipala,Programme,,deepspec2017.txt
+1,2017,talk,Introduction to verification using the VST,Lennart Beringer,Programme,,deepspec2017.txt
+1,2017,talk,Using formal tools to develop high-assurance software for autonomous ground vehicles,Aleksey Nogin,Programme,,deepspec2017.txt
+1,2017,talk,Verifying concurrent C programs with the Verified Software Toolchain,Andrew W. Appel,Programme,,deepspec2017.txt
+1,2017,talk,Challenges in Analysing Virtualisation Stacks,Michael Tautschnig,Programme,,deepspec2017.txt
+1,2017,talk,CertiKOS: A Breakthrough toward Hacker-Resistant Operating Systems,Zhong Shao,Programme,,deepspec2017.txt
+2,2018,session,Organizers,,,,deepspec2018.txt
+2,2018,talk,Organizing committee,Stephanie Weirich (organizer); Steve Zdancewic (organizer),Organizers,,deepspec2018.txt
+2,2018,session,Programme,,,,deepspec2018.txt
+2,2018,talk,The Science of Deep Specification,Andrew W. Appel,Programme,,deepspec2018.txt
+2,2018,talk,CakeML: from functions to machine code with proof all the way,Magnus O. Myreen,Programme,,deepspec2018.txt
+2,2018,talk,Vellvm - Modular Semantics via Interaction Trees,Steve Zdancewic,Programme,,deepspec2018.txt
+2,2018,talk,Crellvm,Chung-Kil Hur,Programme,,deepspec2018.txt
+2,2018,talk,"Verifiable C, a logic and system for proving C programs correct",Qinxiang Cao,Programme,,deepspec2018.txt
+2,2018,talk,Progress Report on the DeepSpec Web Server,Benjamin C. Pierce,Programme,,deepspec2018.txt
+2,2018,talk,QuickChick: Random Testing in Coq,Leonidas Lampropoulos,Programme,,deepspec2018.txt
+2,2018,talk,Real-Time CertiKOS: A Step Toward Resource Adaptive Certified OS Kernels,Zhong Shao,Programme,,deepspec2018.txt
+2,2018,talk,"Verification Around the Hardware-Software Interface: Instruction Set, Processors, and Side Channels",Adam Chlipala,Programme,,deepspec2018.txt
+2,2018,talk,Using Kami in the field - experiences integrating Kami into SiFive's Chisel/Scala-based design flow,Muralidaran Vijayaraghavan,Programme,,deepspec2018.txt
+2,2018,talk,Modularity for Decidability: Implementing and Semi-Automatically Verifying Distributed Systems,Mooly Sagiv,Programme,,deepspec2018.txt
+2,2018,talk,"Automation for High-Assurance Cryptography, for Primitives and Protocols",Andres Erbsen,Programme,,deepspec2018.txt
+2,2018,talk,Towards a formal semantics for GHC Core,Stephanie Weirich,Programme,,deepspec2018.txt
+2,2018,talk,Debugging Debug Information and Beyond,Francesco Zappa Nardelli,Programme,,deepspec2018.txt
+2,2018,talk,Multicore and Multithreaded Linking for Concurrent CertiKOS,Jieung Kim,Programme,,deepspec2018.txt
+2,2018,talk,Verifying seL4 towards Concurrency,Thomas Sewell,Programme,,deepspec2018.txt
+2,2018,talk,Specifying and Verifying Concurrent Programs with Ghost State,William Mansky,Programme,,deepspec2018.txt
+2,2018,talk,Simplicity for Smart Contracts,Russell O'Connor,Programme,,deepspec2018.txt
+2,2018,talk,Machine-Verified Machine Learning,Gordon Stewart,Programme,,deepspec2018.txt
+2,2018,talk,Verification of Union-Find in C,Shengyi Wang,Programme,,deepspec2018.txt
+2,2018,talk,Narcissus: Deriving Correct-By-Construction Decoders and Encoders from Binary Formats,Clément Pit-Claudel,Programme,,deepspec2018.txt
+2,2018,talk,LLVM's IR and Call-By-Push-Value Lambda Calculus,Yannick Zakowski,Programme,,deepspec2018.txt
+2,2018,talk,A Formal Equational Theory for Call-By-Push-Value,Christine Rizkallah,Programme,,deepspec2018.txt
+2,2018,talk,Serializability for Distributed Protocols,Joonwon Choi,Programme,,deepspec2018.txt
+2,2018,talk,A Quick Hack to ask any SMT Solver if my Coq Goal is True,Samuel Gruetter,Programme,,deepspec2018.txt
+3,2019,session,Organizers,,,,deepspec2019.txt
+3,2019,talk,Organizing committee,Zhong Shao (organizer); Lennart Beringer (organizer),Organizers,,deepspec2019.txt
+3,2019,session,Programme,,,,deepspec2019.txt
+3,2019,talk,Overview of the DeepSpec Expedition and its Capstone Application,Benjamin C. Pierce,Programme,,deepspec2019.txt
+3,2019,talk,Project Updates from Participating Sites,Andrew W. Appel; Adam Chlipala; Zhong Shao,Programme,,deepspec2019.txt
+3,2019,talk,Closure Conversion is Safe for Space,Zoe Paraskevopoulou; Andrew W. Appel,Programme,,deepspec2019.txt
+3,2019,talk,"Fast, Verified Partial Evaluation",Adam Chlipala,Programme,,deepspec2019.txt
+3,2019,talk,Stack-Aware CompCert,Yuting Wang,Programme,,deepspec2019.txt
+3,2019,talk,"Abstraction, Subsumption, and Linking in VST",Lennart Beringer; Andrew W. Appel,Programme,,deepspec2019.txt
+3,2019,talk,Compositional Verification of Preemptive OS Kernels with Temporal and Spatial Isolation,Mengqi Liu,Programme,,deepspec2019.txt
+3,2019,talk,Modular Correctness Proofs at the Hardware-Software Interface,Joonwon Choi,Programme,,deepspec2019.txt
+3,2019,talk,Interaction Trees: Representing Recursive and Impure Programs in Coq,Steve Zdancewic,Programme,,deepspec2019.txt
+3,2019,talk,Connecting Separation Logic with First-Order Reasoning on Memory,William Mansky; Wolf Honore,Programme,,deepspec2019.txt
+3,2019,talk,"Typed Programming with Algebraic Effects (in terms of ambient values, functions, and control)",Daan Leijen,Programme,,deepspec2019.txt
+3,2019,talk,Implementation and Verification of Modular Effectful Systems in Coq using FreeSpec,Yann Régis-Gianas,Programme,,deepspec2019.txt
+3,2019,talk,"Names, Places, and Things: Generic Traversals over Generic Syntax with Binding",James McKinna,Programme,,deepspec2019.txt
+3,2019,talk,Development of the RISC-V ISA Formal Specification,Rishiyur S. Nikhil,Programme,,deepspec2019.txt
+3,2019,talk,Automated Formal Memory Consistency Verification of Hardware,Yatin Manerkar,Programme,,deepspec2019.txt
+3,2019,talk,"Project Oak: Control Data in Distributed Systems, Verify All The Things",Ben Laurie,Programme,,deepspec2019.txt
+3,2019,talk,Refinement-Based Game Semantics for CompCert,Jérémie Koenig,Programme,,deepspec2019.txt
+3,2019,talk,Coinductive Reasoning about Interaction Trees,Chung-Kil Hur,Programme,,deepspec2019.txt
+3,2019,talk,"Coverage Guided, Property Based Testing",Leonidas Lampropoulos,Programme,,deepspec2019.txt
+4,2020,session,Organizers,,,,deepspec2020.txt
+4,2020,talk,Organizing committee,Lennart Beringer (organizer); Peter Sewell (organizer),Organizers,,deepspec2020.txt
+4,2020,session,Programme,,,,deepspec2020.txt
+4,2020,talk,"Verifying Crash-Safe, Concurrent Systems with Perennial",Joseph Tassarotti,Programme,,deepspec2020.txt
+4,2020,talk,Compositional Atomic Distributed Object Specifications for Distributed System Verification,Ji-Yong Shin,Programme,,deepspec2020.txt
+4,2020,talk,"Sail: ISA semantics, symbolic execution, and axiomatic concurrency for ARMv8-A and RISC-V",Alasdair Armstrong; Thomas Bauereiss; Brian Campbell; Alastair Reid; Kathryn E. Gray; Robert M. Norton; Prashanth Mundkur; Mark Wassell; Jon French; Christopher Pulte; Shaked Flur; Ian Stark; Neel Krishnaswami; Peter Sewell,Programme,,deepspec2020.txt
+4,2020,talk,ARMv8 and RISC-V relaxed memory concurrency,Shaked Flur; Christopher Pulte; Luc Maranget; Will Deacon; Susmit Sarkar; Ben Simner; Jean Pichon-Pharabod; Jeehoon Kang; Sung-Hwan Lee; Chung-Kil Hur; Alasdair Armstrong; Ohad Kammar; Jon French; Kathryn E. Gray; Ali Sezgin; Peter Sewell,Programme,,deepspec2020.txt
+4,2020,talk,Cerberus: executable reference semantics and memory object models for ISO and de facto C,Kayvan Memarian; Victor B. F. Gomes; Stella Lau; Jean Pichon-Pharabod; Justus Matthiesen; Peter Sewell,Programme,,deepspec2020.txt
+4,2020,talk,Verified Software Toolchain: a powerful and practical tool,Andrew W. Appel,Programme,,deepspec2020.txt
+4,2020,talk,"Rigorous modelling and proof for system security engineering: verifying whole-ISA security properties of CHERI-{MIPS,RISC-V,ARM}",Thomas Bauereiss; Kyndylan Nienhuis; Alexandre Joannou; Anthony Fox; Michael Roe; Brian Campbell; Matthew Naylor; Robert M. Norton; Simon W. Moore; Peter G. Neumann; Ian Stark; Robert N. M. Watson; Peter Sewell,Programme,,deepspec2020.txt
+4,2020,talk,Katamaran: semi-automated verification of ISA specifications,Steven Keuchel; Georgy Lukyanov; Dominique Devriese,Programme,,deepspec2020.txt
+4,2020,talk,Gillian: a Multi-language Platform for Program Correctness and Incorrectness,Philippa Gardner; José Fragoso Santos; Petar Maksimović; Sacha-Élie Ayoun,Programme,,deepspec2020.txt
+4,2020,talk,WebAssembly: sequential and concurrent semantics,Conrad Watt; Guillaume Barbier; Martin Bodin; Sunjay Cauligi; Craig Disselkoen; Stephen Dolan; Shaked Flur; Philippa Gardner; Tal Garfinkel; Shu-yu Guo; Neel Krishnaswami; Amit Levy; Petar Maksimović; Jean Pichon-Pharabod; Anton Podkopaev; Natalie Popescu; Christopher Pulte; John Renner; Andreas Rossberg; Deian Stefan; Xiaojia Rao,Programme,,deepspec2020.txt
+4,2020,talk,Representing recursive and impure programs in Coq: from a toy assembly language to a modular formal semantics for LLVM IR,Yannick Zakowski,Programme,,deepspec2020.txt
+4,2020,talk,The Verified IoT Lightbulb: Connecting Hardware and Software in a Simple Embedded System,Adam Chlipala; Andres Erbsen; Samuel Gruetter; Joonwon Choi,Programme,,deepspec2020.txt

@@ -1,0 +1,21 @@
+# CTSTA 2023, held with PLDI 2023
+# source: https://pldi23.sigplan.org/home/ctsta-2023 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Saman Amarasinghe {Saman Amarasinghe Dblpebaxbefa} [organizer]; Fredrik Kjolstad {Fredrik Kjolstad Dblpgaxjgfg} [organizer]; Michelle Strout {Michelle Strout Dblpagxcj} [organizer]
+@session Programme | 
+@talk Software and Hardware for Sparse ML | Fredrik Kjolstad {Fredrik Kjolstad Dblpgaxjgfg}
+@talk Integrating Data Layout into Compilers and Code Generators | Mary Hall {Mary Hall Dblphxmarywhall}
+@talk Tackling the challenges of high-performance graph analytics at compiler level | Gokcen Kestor {Gokcen Kestor Dblpjbxjgjb}
+@talk Challenges and Opportunities for Sparse Compilers in LLM | Zihao Ye {Zihao Ye Dblpbcgxafahyb}
+@talk The Sparse Abstract Machine | Olivia Hsu {Olivia Hsu Dblpcjixdffh}
+@talk TeAAL: A Declarative Framework for Modeling Sparse Tensor Accelerators | Nandeeka Nayak {Nandeeka Nayak Dblpcjixifhg}
+@talk Accelerating Sparse Matrix Computations with Code Specialization | Maryam Mehri Dehnavi {Maryam Mehri Dehnavi Dblpbdcxiijb}
+@talk A General Distributed Framework for Contraction of a Sparse Tensor with a Tensor Network | Raghavendra Kanakagiri {Raghavendra Kanakagiri Dblpceixgech}
+@talk Automatic Differentiation for Sparse Tensors | Amir Shaikhha {Amir Shaikhha Dblpbedxgbig}
+@talk Compiler Support for Structured Data | Saman Amarasinghe {Saman Amarasinghe Dblpebaxbefa}
+@talk Learning workload-aware cost model for sparse tensor program | Jaeyeon Won {Jaeyeon Won Dblpbjjxcidd}
+@talk Autoscheduling for Sparse Tensor Contraction | Kirshanthan Sundararajah {Kirshanthan Sundararajah Dblpbjixceja}
+@talk Fantastic Sparse Masks and Where to Find Them | Shiwei Liu
+@talk Moving the MLIR Sparse Compilation Pipeline into Production | Aart Bik {Aart Bik Dblphgxffci}; Peiming Liu {Peiming Liu Dblpcdixfeaf}

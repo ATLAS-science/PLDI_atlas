@@ -1,0 +1,13 @@
+# X10 2013 (3rd X10), held with PLDI 2013
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Michael Hind {Michael Hind Dblpeaxggfc} [organizer]; David Grove {David Grove Dblpgfxcieg} [organizer]
+@session Papers | 
+A tutorial on X10 and its implementation | David Grove {David Grove Dblpgfxcieg}
+First steps to compiling Matlab to X10 | Vineet Kumar {Vineet Kumar Dblpiixfbag}; Laurie J. Hendren {Laurie J. Hendren Dblphxlauriejhendren}
+Invasive computing in HPC with X10 | Hans-Joachim Bungartz {Hans-Joachim Bungartz Dblpbxhansjoachimbungartz}; Christoph Riesinger {Christoph Riesinger Dblpbeaxajed}; Martin Schreiber {Martin Schreiber Dblpahxjgdh}; Gregor Snelting {Gregor Snelting Dblpsxgregorsnelting}; Andreas Zwinkau {Andreas Zwinkau Dblpbcxjafa}
+Achieving load-balancing in power system parallel contingency analysis using X10 programming language | Siddhartha Kumar Khaitan {Siddhartha Kumar Khaitan Dblpfdxhfde}; James D. McCalley {James D. McCalley Dblpghxdegc}
+X10 at scale | Olivier Tardieu {Olivier Tardieu Dblpjdxfhdc}
+Hybrid parallel task placement in X10 | Jeeva Paudel {Jeeva Paudel Dblpdjxhfdi}; Olivier Tardieu {Olivier Tardieu Dblpjdxfhdc}; José Nelson Amaral {José Nelson Amaral Dblpaxjosenelsonamaral}
+Java interoperability in managed X10 | Mikio Takeuchi {Mikio Takeuchi Dblphexgjgi}; David Cunningham {David Cunningham Dblpajxehji}; David Grove {David Grove Dblpgfxcieg}; Vijay A. Saraswat {Vijay A. Saraswat Dblpsxvijayasaraswat}

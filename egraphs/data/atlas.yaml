@@ -1,0 +1,23 @@
+# Settings of the EGRAPHS atlas. It has no repository of its own: it lives in the folder egraphs/ of the PLDI atlas,
+# and its page is docs/egraphs/ (build: ATLAS_SUB=egraphs).
+id: egraphs
+short: "EGRAPHS"
+name: "EGRAPHS Workshop"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/PLDI_atlas
+site: https://atlas-science.github.io/PLDI_atlas/egraphs/
+intro: >-
+  Every circle is a person who took part in EGRAPHS, the EGRAPHS Workshop:
+  a workshop on e-graphs: a compact way to keep all the equal forms of a formula at once, for example a*2 and a+a, and then to choose the best one.
+  It has met with PLDI every year since 2022.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://pldi22.sigplan.org/home/egraphs-2022, https://pldi23.sigplan.org/home/egraphs-2023, https://pldi24.sigplan.org/home/egraphs-2024, https://pldi25.sigplan.org/home/egraphs-2025, https://pldi26.sigplan.org/home/egraphs-2026).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

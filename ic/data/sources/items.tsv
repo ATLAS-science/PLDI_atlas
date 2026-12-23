@@ -1,0 +1,13 @@
+# One row per programme item of IC. Read by tools/import_items.py.
+year	kind	title	people	source
+2017	session	Organizers		https://pldi17.sigplan.org/track/ic-2017-papers
+2017	talk	Organizing committee	Sebastian Erdweg [organizer]#69/9170;Matthew A. Hammer [organizer]#73/10322	https://pldi17.sigplan.org/track/ic-2017-papers
+2017	session	Programme		https://pldi17.sigplan.org/track/ic-2017-papers
+2017	keynote	Incrementalizing the Rust Compiler	Nicholas D. Matsakis#74/5712	https://pldi17.sigplan.org/track/ic-2017-papers
+2017	talk	IncAL: A DSL for Incremental Program Analysis with Lattices	Tamás Szabó#55/6968;Markus Völter#73/741;Sebastian Erdweg#69/9170	https://pldi17.sigplan.org/track/ic-2017-papers
+2017	talk	Automated Incrementalization through Synthesis	Rohin Shah#145/1009;Rastislav Bodík#20/1858	https://pldi17.sigplan.org/track/ic-2017-papers
+2017	talk	IceDust Calculation Strategy Composition Performance in Web Applications	Daco Harkes#144/4235;Eelco Visser#00/5705	https://pldi17.sigplan.org/track/ic-2017-papers
+2017	talk	Automatic Incrementalization of Functional Reports	Ken Friis Larsen#60/6507;Fritz Henglein#h/FritzHenglein	https://pldi17.sigplan.org/track/ic-2017-papers
+2017	talk	Incremental Relational Lenses	Rudi Horn#223/4299;James Cheney#96/3253	https://pldi17.sigplan.org/track/ic-2017-papers
+2017	talk	Privacy-aware Distributed Incremental Computation	Mirko Köhler#33/10233-1;Philipp Haller#94/5786;Sebastian Erdweg#69/9170;Mira Mezini#m/MiraMezini;Guido Salvaneschi#14/7915	https://pldi17.sigplan.org/track/ic-2017-papers
+2017	talk	Tuning Data and Control Structures for Incremental Computation	Kyle Headley#160/8521	https://pldi17.sigplan.org/track/ic-2017-papers

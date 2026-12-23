@@ -1,0 +1,17 @@
+# ARRAY 2023 (9th ARRAY), held with PLDI 2023
+# source: https://pldi23.sigplan.org/home/ARRAY-2023; https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Troels Henriksen {Troels Henriksen Dblpbejxjchi} [organizer]; Mary Sheeran {Mary Sheeran Dblpegxgbje} [organizer]; Martin Elsman {Martin Elsman Dblpjhxcagb} [organizer]
+@session Programme | 
+@keynote Performance vs. Correctness When Writing Low-Level HPC/Tensor/Array Code | Gilbert Louis Bernstein {Gilbert Louis Bernstein Dblpbdcxdjah}
+@talk Array Programming via Multi-Dimensional Homomorphisms | Ari Rasch {Ari Rasch Dblpcaexhbaf}; Richard Schulze {Richard Schulze Dblpcdgxdacj}; Sergei Gorlatch {Sergei Gorlatch Dblpiexfccd}
+@talk OptiTrust: an Interactive Optimization Framework | Thomas Koehler {Thomas Koehler Dblpajxbcibyf}; Arthur Charguéraud {Arthur Charguéraud Dblpffxfaac}; Begatim Bytyqi {Begatim Bytyqi Dblpdhixdife}; Damien Rouhling {Damien Rouhling Dblpbffxjjaa}; Yann Barsamian {Yann Barsamian Dblpcacxggeb}
+@talk Opportunities for Linear Algebraic Graph Databases | Yuttapichai Kerdcharoen {Yuttapichai Kerdcharoen Dblpdggxcehg}; Upasana Sridhar {Upasana Sridhar Dblpcdbxdheb}; Tze Meng Low {Tze Meng Low Dblpddxgdhi}
+@session Papers | 
+A MultiGPU Performance-Portable Solution for Array Programming Based on Kokkos | Pedro Valero-Lara {Pedro Valero-Lara Dblpahxjhge}; Jeffrey S. Vetter {Jeffrey S. Vetter Dblpbdxfcia}
+HERO-ML: A Very High-Level Array Language for Executable Modelling of Data Parallel Algorithms | Björn Lisper {Björn Lisper Dblpbbxgf}; Linus Källberg {Linus Källberg Dblpjdxhhfi}
+U-Net CNN in APL: Exploring Zero-Framework, Zero-Library Machine Learning | Aaron W. Hsu {Aaron W. Hsu Dblpbfbxhfcb}; Rodrigo Girão Serrão {Rodrigo Girão Serrão Dblpdecxfgbc}
+Polymorphic Types with Polynomial Sizes | Jean-Louis Colaço {Jean-Louis Colaço Dblpefxgjhe}; Baptiste Pauget {Baptiste Pauget Dblpcdcxaaii}; Marc Pouzet {Marc Pouzet Dblpjgxdbbe}
+Towards Structured Algebraic Programming | Daniele G. Spampinato {Daniele G. Spampinato Dblpjbxhede}; Denis Jelovina {Denis Jelovina Dblpdejxbccc}; Jiawei Zhuang {Jiawei Zhuang Dblpceixfidh}; Albert-Jan Nicholas Yzelman {Albert-Jan Nicholas Yzelman Dblpbdhxigae}
+Faster APL with Lazy Extensions | Andrew Sengul {Andrew Sengul Dblpdeixdjae}

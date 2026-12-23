@@ -1,0 +1,86 @@
+# One row per programme item of EGRAPHS. Read by tools/import_items.py.
+year	kind	title	people	source
+2022	session	Organizers		https://pldi22.sigplan.org/home/egraphs-2022
+2022	talk	Organizing committee	Zachary Tatlock [organizer]#24/2888;Max Willsey [organizer]#194/2846	https://pldi22.sigplan.org/home/egraphs-2022
+2022	session	Programme		https://pldi22.sigplan.org/home/egraphs-2022
+2022	talk	Sketch-Guided Equality Saturation	Thomas Koehler#09/1281-5	https://pldi22.sigplan.org/home/egraphs-2022
+2022	talk	Synthesizing Mathematical Identities with E-graphs	Ian Briggs#156/1953;Pavel Panchekha#132/1798	https://pldi22.sigplan.org/home/egraphs-2022
+2022	talk	Logging an Egg: Datalog on E-Graphs	Philip Zucker#289/6347	https://pldi22.sigplan.org/home/egraphs-2022
+2022	talk	Chasing an egg	Yihong Zhang#	https://pldi22.sigplan.org/home/egraphs-2022
+2022	talk	ECTAs: E-Graphs Better (at Encoding)	James Koppel#203/8089;Zheng Guo#51/1964-3;Edsko de Vries#16/4988;Armando Solar-Lezama#95/6919;Nadia Polikarpova#13/7489	https://pldi22.sigplan.org/home/egraphs-2022
+2022	talk	E-Graphs, VSAs, and Tree Automata: a Rosetta Stone	Yisu Remy Wang#185/9964;James Koppel#203/8089;Altan Haan#267/9582;Josh Pollock#220/7671	https://pldi22.sigplan.org/home/egraphs-2022
+2022	talk	Equality Saturation as a Tactic for Proof Assistants	Andrés Goens#144/4631;Siddharth Bhat#208/1904	https://pldi22.sigplan.org/home/egraphs-2022
+2022	talk	Towards Optimising Certified Programs by Proof Rewriting	Kiran Gopinathan#218/7694;Ilya Sergey#77/9770	https://pldi22.sigplan.org/home/egraphs-2022
+2022	talk	Quiche: A Python Implementation of E-Graphs	Rebecca Swords#118/3462	https://pldi22.sigplan.org/home/egraphs-2022
+2022	talk	Optimizing Large Integer Multiplier on FPGAs Using Equality Saturation	Ecenur Ustun#214/9817;Jiaqi Yin#215/4055;Zhiru Zhang#81/4227	https://pldi22.sigplan.org/home/egraphs-2022
+2022	talk	Wasm-mutate: Fuzzing WebAssembly Compilers with E-Graphs	Javier Cabrera Arteaga#250/2254;Nicholas Fitzgerald#85/9686;Martin Monperrus#62/5292;Benoit Baudry#57/3320	https://pldi22.sigplan.org/home/egraphs-2022
+2022	talk	QuEgg: Automatic Optimization of Quantum Circuits Using Equality Graphs	Spencer King#417/5807	https://pldi22.sigplan.org/home/egraphs-2022
+2022	talk	On the Optimization of Equivalent Concurrent Computations	Henrich Lauko#178/2897;Lukáš Korenčik#284/7151;Peter Goodman#179/0683	https://pldi22.sigplan.org/home/egraphs-2022
+2022	talk	Abstract Interpretation on E-Graphs	Samuel Coward#273/6026;George A. Constantinides#38/1966;Theo Drane#23/10954	https://pldi22.sigplan.org/home/egraphs-2022
+2022	talk	Colored E-Graph: Supporting Multiple Equivalence Relations with Resource Sharing	Eytan Singher#274/2088;Shachar Itzhaky#62/8636	https://pldi22.sigplan.org/home/egraphs-2022
+2022	talk	Toward a Unified Framework for Program Optimization, Bug-Finding, and Repair	Jordan Schmerge#291/2635;Jake Vossen#291/3571;Jedidiah McClurg#124/2960	https://pldi22.sigplan.org/home/egraphs-2022
+2023	session	Organizers		https://pldi23.sigplan.org/home/egraphs-2023
+2023	talk	Organizing committee	Zachary Tatlock [organizer]#24/2888;Max Willsey [organizer]#194/2846	https://pldi23.sigplan.org/home/egraphs-2023
+2023	session	Programme		https://pldi23.sigplan.org/home/egraphs-2023
+2023	keynote	ægraphs: Acyclic E-graphs for Efficient Optimization in a Production Compiler	Chris Fallin#56/9226	https://pldi23.sigplan.org/home/egraphs-2023
+2023	keynote	Building an SQL Optimizer with Egg	Runji Wang#256/9592	https://pldi23.sigplan.org/home/egraphs-2023
+2023	talk	Automating Constraint-Aware Datapath Optimization using E-Graphs	Samuel Coward#273/6026;George A. Constantinides#38/1966;Theo Drane#23/10954	https://pldi23.sigplan.org/home/egraphs-2023
+2023	talk	egglog In Practice: Automatically Improving Floating-point Error	Oliver Flatt#262/3988;Yihong Zhang#274/6505-4	https://pldi23.sigplan.org/home/egraphs-2023
+2023	talk	Optimizing Stateful Dataflow with Local Rewrites	Shadaj Laddad#280/8310;Conor Power#32/7788;Tyler Hou#349/7699;Alvin Cheung#16/4915;Joseph M. Hellerstein#h/JosephMHellerstein	https://pldi23.sigplan.org/home/egraphs-2023
+2023	talk	Egg-smol Python: A Pythonic Library for E-graphs	Saul Shanabrook#234/4698	https://pldi23.sigplan.org/home/egraphs-2023
+2023	talk	KestRel: Relational Verification using E-Graphs for Program Alignment	Robert Dickerson#258/0543;Benjamin Delaware#08/3478	https://pldi23.sigplan.org/home/egraphs-2023
+2023	talk	Partially Complete Quantifier Elimination	Isabel Garcia-Contreras#185/1044;Hari Govind V. K.#204/2535;Sharon Shoham#92/128;Arie Gurfinkel#44/3532	https://pldi23.sigplan.org/home/egraphs-2023
+2023	talk	Ensuring the termination of equality saturation for terminating term rewriting systems	Yihong Zhang#274/6505-4;Oliver Flatt#262/3988	https://pldi23.sigplan.org/home/egraphs-2023
+2023	talk	Optimizing Beta-Reduction in E-Graphs	Emmanuel Anaya Gonzalez#378/1622;Cole Kurashige#390/3508;Aditya Giridharan#390/3356;Nadia Polikarpova#13/7489	https://pldi23.sigplan.org/home/egraphs-2023
+2023	talk	Improving Term Extraction with Acyclic Constraints	Mike He#160/5397;Haichen Dong#34/4834;Sharad Malik#79/6934;Aarti Gupta#18/2229	https://pldi23.sigplan.org/home/egraphs-2023
+2023	talk	E-graph Extraction Using ZDDs	Eli Rosenthal#200/8606	https://pldi23.sigplan.org/home/egraphs-2023
+2024	session	Organizers		https://pldi24.sigplan.org/home/egraphs-2024
+2024	talk	Organizing committee	Max Willsey [organizer]#194/2846	https://pldi24.sigplan.org/home/egraphs-2024
+2024	session	Programme		https://pldi24.sigplan.org/home/egraphs-2024
+2024	talk	E-graphs and Automated Reasoning: Looking back to look forward	Philip Zucker#289/6347	https://pldi24.sigplan.org/home/egraphs-2024
+2024	talk	Equivalence Hypergraphs: E-Graphs for Monoidal Theories	Aleksei Tiurin#380/6213;Chris Barrett#77/3014;Dan Ghica#247/8929	https://pldi24.sigplan.org/home/egraphs-2024
+2024	talk	Slotted E-Graphs	Rudi Schneider#412/5680;Thomas Koehler#09/1281-5;Michel Steuwer#35/10101	https://pldi24.sigplan.org/home/egraphs-2024
+2024	talk	Towards Relational Contextual Equality Saturation	Tyler Hou#349/7699;Shadaj Laddad#280/8310;Joseph M. Hellerstein#h/JosephMHellerstein	https://pldi24.sigplan.org/home/egraphs-2024
+2024	talk	Performant Dynamically Typed E-Graphs in Pure Julia	Alessandro Cheli#285/4825;Niklas Heim#248/7492	https://pldi24.sigplan.org/home/egraphs-2024
+2024	talk	EGSTRA: E-Graph-Based Strategy for Test Suite Reduction and Abstraction	Sabrina Reis#312/4791;Matthew Sottile#442/8519	https://pldi24.sigplan.org/home/egraphs-2024
+2024	talk	Powered by Less: Low Power Circuit Synthesis	Samuel Coward#273/6026;Theo Drane#23/10954;Emiliano Morini#121/5407;George A. Constantinides#38/1966	https://pldi24.sigplan.org/home/egraphs-2024
+2024	talk	Algorithm-Aware Hardware Optimization using E-Graph Rewriting: how should we marry software and hardware?	Jianyi Cheng#190/7785;Samuel Coward#273/6026;Rafael Barbalho#354/9149;Theo Drane#23/10954	https://pldi24.sigplan.org/home/egraphs-2024
+2024	talk	Loop Saturation for Scalable High-Level Synthesis	Camille Bossut#380/9728;Qirun Zhang#18/8523;Cong Hao#129/2059	https://pldi24.sigplan.org/home/egraphs-2024
+2024	talk	SpEQ: Translation of Sparse Codes using Equivalences	Avery Laird#218/5548;Bangtian Liu#165/4546;Nikolaj Bjørner#51/912;Maryam Mehri Dehnavi#132/8891	https://pldi24.sigplan.org/home/egraphs-2024
+2024	talk	Automated Proof Generation for Associative and Distributive Rewriting with E-Graphs	Adrian Lehmann#320/5593;Ben Caldwell#176/2502;John Reppy#r/JohnHReppy;Robert Rand#55/10359	https://pldi24.sigplan.org/home/egraphs-2024
+2024	talk	superVer: Verifying Probabilistic Independence of Systems of Expressions using Equality Saturation	Alexander Treff#218/7537;Pajam Pauls#411/5542;Maximilian Orlt#265/9138;Marc Gourjon#265/8827	https://pldi24.sigplan.org/home/egraphs-2024
+2024	talk	Bridging Syntax and Semantics of Lean Expressions in E-Graphs	Marcus Rossel#377/7507;Andrés Goens#144/4631	https://pldi24.sigplan.org/home/egraphs-2024
+2024	talk	Disequalities in E-Graphs: An Experiment	George Zakhour#354/1461;Pascal Weisenburger#188/1945;Guido Salvaneschi#14/7915	https://pldi24.sigplan.org/home/egraphs-2024
+2025	session	Organizers		https://pldi25.sigplan.org/home/egraphs-2025
+2025	talk	Organizing committee	Max Willsey [organizer]#194/2846	https://pldi25.sigplan.org/home/egraphs-2025
+2025	session	Programme		https://pldi25.sigplan.org/home/egraphs-2025
+2025	talk	Cut Tracing with E-Graphs for Boolean FHE Circuit Synthesis	Julien de Castelnau#410/3364;Mingfei Yu#280/0391;Giovanni De Micheli#d/GDeMicheli	https://pldi25.sigplan.org/home/egraphs-2025
+2025	talk	Optimizing Optimizations: Case Study on Detecting Specific Types of Mathematical Optimization Constraints with E-Graphs in JijModeling	Hiromi Ishii#167/6437;Taro Shimizu#118/0756;Toshiki Teramura#409/9461	https://pldi25.sigplan.org/home/egraphs-2025
+2025	talk	Using Equality Saturation and Stochastic Mutations for Molecular Dynamics Code Optimization	Oren Hecht#344/5663;Yotam M. Y. Feldman#193/0778;Barak Hirshberg#399/8280;Hila Peleg#130/9934	https://pldi25.sigplan.org/home/egraphs-2025
+2025	talk	eqsat: An Equality Saturation Dialect for Non-destructive Rewriting	Jules Merckx#400/7099;Alexandre Lopoukhine#360/6677;Samuel Coward#273/6026;Jianyi Cheng#190/7785;Bjorn De Sutter#80/5111;Tobias Grosser#91/9231	https://pldi25.sigplan.org/home/egraphs-2025
+2025	talk	Hatching Theory Instantiations with Yardbird	Cole Vick#262/3851;Samuel Thomas#268/7501	https://pldi25.sigplan.org/home/egraphs-2025
+2025	talk	Automated High-Level Synthesis Design Modularization via E-Graph Anti-Unification	Andy Wanna#364/0358;Cong Hao#129/2059;Theo Drane#23/10954	https://pldi25.sigplan.org/home/egraphs-2025
+2025	talk	Destructive E-Graph Rewrites	Paul Zhang#56/5348;Yisu Remy Wang#185/9964	https://pldi25.sigplan.org/home/egraphs-2025
+2025	talk	Incremental Equality Saturation	Rupanshu Soi#285/5656;Benjamin Driscoll#285/5671;Ke Wang#;Alex Aiken#a/AAiken	https://pldi25.sigplan.org/home/egraphs-2025
+2025	talk	Oatlog: A performant ahead-of-time compiled e-graph engine	Loke Gustafsson#;Erik Magnusson#;Alejandro Luque Cerpa#311/3783	https://pldi25.sigplan.org/home/egraphs-2025
+2025	talk	Equality Saturation Guided by Large Language Models	Wentao Peng#375/2293;Ruyi Ji#213/8284;Yingfei Xiong#82/2673	https://pldi25.sigplan.org/home/egraphs-2025
+2025	talk	Machine Learning Guided Equality Saturation	Nicole Heinimann#;Thomas Koehler#09/1281-5;Michel Steuwer#35/10101	https://pldi25.sigplan.org/home/egraphs-2025
+2025	talk	Omelets Need Onions: E-graphs Modulo Theories via Bottom Up E-Matching	Philip Zucker#289/6347	https://pldi25.sigplan.org/home/egraphs-2025
+2026	session	Organizers		https://pldi26.sigplan.org/home/egraphs-2026
+2026	talk	Organizing committee	Max Willsey [organizer]#194/2846	https://pldi26.sigplan.org/home/egraphs-2026
+2026	session	Programme		https://pldi26.sigplan.org/home/egraphs-2026
+2026	talk	From Rewriting to Fixpoints: Solving Recursive Equations with E-Graphs	Samuel Coward#273/6026;Cheng Zhang#;Philip Zucker#289/6347;Alexandra Silva#92/1378-1	https://pldi26.sigplan.org/home/egraphs-2026
+2026	talk	Lifting E-Graphs: A Function Isn't a Constant	Philip Zucker#289/6347	https://pldi26.sigplan.org/home/egraphs-2026
+2026	talk	Predicate E-Graphs with Symbolic Conditional Rewriting	Anders Ågren Thuné#372/9705;Johannes Borgström#38/2005;Lars-Henrik Eriksson#54/4160;John Högberg#384/2348;Tjark Weber#56/3934;Tobias Wrigstad#78/4351	https://pldi26.sigplan.org/home/egraphs-2026
+2026	talk	A Semi-Persistent E-Graph with Native AC Canonization and Leapfrog AC Matching	Remi Delmas#84/6739	https://pldi26.sigplan.org/home/egraphs-2026
+2026	talk	Associativity and Commutativity in Equality Saturation	Tarik Rosin#449/6787;Marcel Ullrich#139/1248;Sebastian Hack#96/92	https://pldi26.sigplan.org/home/egraphs-2026
+2026	talk	Augmenting Rewrite Rule Sets via Knuth-Bendix Completion	Michael Schifferer#449/7206;Marcel Ullrich#139/1248;Sebastian Hack#96/92	https://pldi26.sigplan.org/home/egraphs-2026
+2026	talk	E-graphs modulo theories	Sofia Brookie#	https://pldi26.sigplan.org/home/egraphs-2026
+2026	talk	Rewrite System Showdown: Stochastic Search vs. EqSat	Qiantan Hong#380/9811;Rupanshu Soi#285/5656;Yihong Zhang#274/6505;Alex Aiken#a/AAiken	https://pldi26.sigplan.org/home/egraphs-2026
+2026	talk	A Joint Approach to Instruction Scheduling and Algebraic Rewriting with E-Graphs	Qiantan Hong#380/9811;Rupanshu Soi#285/5656;Alex Aiken#a/AAiken	https://pldi26.sigplan.org/home/egraphs-2026
+2026	talk	Answer Set Programming for Egg Extraction and More	Ziyi Yang#217/8277;Ilya Sergey#77/9770	https://pldi26.sigplan.org/home/egraphs-2026
+2026	talk	CERES: Making Equality Saturation Memory-Scalable	Akash Pardeshi#419/7474;Devansh Jain#307/9332-1;Saatvik Lochan#;Mihir Tandon#412/8227;Marco Frigo#419/7183;Chamika Sudusinghe#297/4147;Damitha Lenadora#267/9237;Charith Mendis#163/3175	https://pldi26.sigplan.org/home/egraphs-2026
+2026	talk	Relational E-matching in an SMT solver	Amar Shah#;Marijn Heule#h/MarijnHeule;Bryan Parno#49/6324;Max Willsey#194/2846	https://pldi26.sigplan.org/home/egraphs-2026
+2026	talk	E-Stitch: Top-Down Library Learning for E-Graphs	Kavi Gupta#245/4802;Maddy Bowers#388/0219;Armando Solar-Lezama#95/6919	https://pldi26.sigplan.org/home/egraphs-2026
+2026	talk	Optimizing Optimizations, Declaratively: Optimizing the Higher-Order Functions in Mathematical Optimization with egglog	Hiromi Ishii#167/6437	https://pldi26.sigplan.org/home/egraphs-2026
+2026	talk	Poseidon: Profile-Guided Numerical Rewriting at Full-Application Scale	Siyuan Brant Qian#362/5788;Vimarsh Sathia#304/8232;Ivan Ivanov#;Jan Hueckelheim#;Paul Hovland#79/3143;William S. Moses#183/6515	https://pldi26.sigplan.org/home/egraphs-2026

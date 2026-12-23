@@ -1,0 +1,13 @@
+# X10 2015 (5th X10), held with PLDI 2015
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Olivier Tardieu {Olivier Tardieu Dblpjdxfhdc} [organizer]; José Nelson Amaral {José Nelson Amaral Dblpaxjosenelsonamaral} [organizer]
+@session Papers | 
+Revisiting loop transformations with x10 clocks | Tomofumi Yuki {Tomofumi Yuki Dblpbexiacf}
+Local parallel iteration in x10 | Josh Milthorpe {Josh Milthorpe Dblpjgxbccb}
+Cutting out the middleman: OS-level support for x10 activities | Manuel Mohr {Manuel Mohr Dblpicxjgff}; Sebastian Buchwald {Sebastian Buchwald Dblpbdxigjg}; Andreas Zwinkau {Andreas Zwinkau Dblpbcxjafa}; Christoph Erhardt {Christoph Erhardt Dblpedxbbfcb}; Benjamin Oechslein {Benjamin Oechslein Dblpjfxhefd}; Jens Schedel {Jens Schedel Dblpjcxjhbe}; Daniel Lohmann {Daniel Lohmann Dblpfhxigd}
+Optimization of x10 programs with ROSE compiler infrastructure | Michihiro Horie {Michihiro Horie Dblpagxbghi}; Mikio Takeuchi {Mikio Takeuchi Dblphexgjgi}; Kiyokuni Kawachiya {Kiyokuni Kawachiya Dblpedxdfej}; David Grove {David Grove Dblpgfxcieg}
+The APGAS library: resilient parallel and distributed programming in Java 8 | Olivier Tardieu {Olivier Tardieu Dblpjdxfhdc}
+Towards an efficient fault-tolerance scheme for GLB | Claudia Fohry {Claudia Fohry Dblpiaxjaic}; Marco Bungart {Marco Bungart Dblpbfjxbfia}; Jonas Posner {Jonas Posner Dblpbfjxbfid}
+Scalable parallel numerical constraint solver using global load balancing | Daisuke Ishii {Daisuke Ishii Dblpbbxgia}; Kazuki Yoshizoe {Kazuki Yoshizoe Dblpbjxfahh}; Toyotaro Suzumura {Toyotaro Suzumura Dblpjjxiee}

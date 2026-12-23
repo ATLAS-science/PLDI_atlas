@@ -1,0 +1,14 @@
+# One row per programme item of DRAGSTERS. Read by tools/import_items.py.
+year	kind	title	people	source
+2023	session	Organizers		https://pldi23.sigplan.org/home/dragsters-2023
+2023	talk	Organizing committee	Gilbert Louis Bernstein [organizer]#132/3907;Amir Shaikhha [organizer]#143/6186	https://pldi23.sigplan.org/home/dragsters-2023
+2023	session	Programme		https://pldi23.sigplan.org/home/dragsters-2023
+2023	talk	Matrix Decompositions over Database Joins	Dan Olteanu#o/DanOlteanu;Nils Vortmeier#122/8055;Dorde Zivanovic#317/7033	https://pldi23.sigplan.org/home/dragsters-2023
+2023	talk	NASOQ: Numerically Accurate Sparsity-Oriented QP Solver	Kazem Cheshmi#139/8318;Maryam Mehri Dehnavi#132/8891	https://pldi23.sigplan.org/home/dragsters-2023
+2023	talk	UniSparse: An Intermediate Language and Compiler for General Sparse Format Customization	Jie Liu#03/2134-72;Zhongyuan Zhao#40/9951-4;Zijian Ding#148/4853;Benjamin Brock#151/6708;Hongbo Rong#22/3141;Zhiru Zhang#81/4227	https://pldi23.sigplan.org/home/dragsters-2023
+2023	talk	Unification as a means of completing partial data structures	Joachim Kristensen#;Robin Kaarsgaard#163/9898;Michael Kirkedal Thomsen#73/3598	https://pldi23.sigplan.org/home/dragsters-2023
+2023	talk	Formalizing DRAGSTERS	Scott Kovach#325/4363	https://pldi23.sigplan.org/home/dragsters-2023
+2023	talk	Scaling Decision-Theoretic Probabilistic Programming Through Factorization	Minsung Cho#282/6165;Steven Holtzen#190/8502	https://pldi23.sigplan.org/home/dragsters-2023
+2023	keynote	Portable Compilation of Sparse Computation	Fredrik Kjolstad#60/9656	https://pldi23.sigplan.org/home/dragsters-2023
+2023	talk	F-IVM: Analytics over Relational Databases under Updates	Ahmet Kara#29/7117-2;Milos Nikolic#57/10355-1;Dan Olteanu#o/DanOlteanu;Haozhe Zhang#218/5378-1	https://pldi23.sigplan.org/home/dragsters-2023
+2023	talk	TeAAL: A Declarative Framework for Modeling Sparse Tensor Accelerators	Nandeeka Nayak#298/8576;Toluwanimi O. Odemuyiwa#342/8314;Shubham Ugare#227/3014;Christopher W. Fletcher#25/8166;Michael Pellauer#22/3969;Joel S. Emer#73/2231	https://pldi23.sigplan.org/home/dragsters-2023

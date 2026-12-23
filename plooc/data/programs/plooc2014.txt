@@ -1,0 +1,14 @@
+# PLOOC 2014 (2nd PLOOC), held with PLDI 2014
+# source: https://people.csail.mit.edu/asolar/plooc2014 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj} [organizer]; Swarat Chaudhuri {Swarat Chaudhuri Dblpdhxgbaa} [organizer]
+@session Programme | 
+@talk Test-Driven Synthesis for Automated Grading and Feedback for Introductory Computer Science Assignments | Daniel Perelman {Daniel Perelman Dblpabxbbfbf}
+@talk MOOC Tutoring With Statistical Models | Martin T. Vechev {Martin T. Vechev Dblpjdxcbij}
+@talk Tap Here: A Diff-powered programming Tutorial Engine | Michal Moskal {Michal Moskal Dblpcixhcb}
+@talk Teaching Finite Automata with Automata Tutor | Loris D'Antoni {Loris D'Antoni Dblpifxhha}
+@talk Build it Break it: A secure coding competition | Andrew Ruef {Andrew Ruef Dblpbdfxfjhg}
+@talk Feedback Generation for Performance Problems in Introductory Programming Assignments | Ivan Radicek {Ivan Radicek Dblpbedxhdgj}
+@talk Semantic Clustering of Student Solutions | Rishabh Singh {Rishabh Singh Dblpcfxhafgyb}

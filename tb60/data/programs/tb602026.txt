@@ -1,0 +1,22 @@
+# Tom Ball @ Sixty 2026 (1st Tom Ball @ Sixty), held with PLDI 2026
+# source: https://pldi26.sigplan.org/home/tb-60-2026 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Satish Chandra {Satish Chandra Dblpcxsatishchandra} [organizer]; Byron Cook {Byron Cook Dblpdgxbbd} [organizer]; Shuvendu K. Lahiri {Shuvendu K. Lahiri Dblpdcxcjad} [organizer]; Madan Musuvathi {Madan Musuvathi Dblpjfxgfhi} [organizer]; Mayur Naik {Mayur Naik Dblpjcxghje} [organizer]
+@session Programme | 
+@talk Recollections from SLAM-ming with Tom | Sriram Rajamani {Sriram Rajamani Dblpddfxdffa}
+@talk Tom and the evolution of abstraction | Kenneth L. McMillan {Kenneth L. McMillan Dblpmxkennethlmcmillan}
+@talk Reminiscences from Madison and Naperville | Satish Chandra {Satish Chandra Dblpcxsatishchandra}
+@talk From Bebop to Constrained Horn Clauses | Nikolaj Bjørner {Nikolaj Bjørner Dblpfbxjbc}
+@talk Research in Three-Part Harmony | Todd Millstein {Todd Millstein Dblpjdxeghj}
+@talk Riffing on some themes from Tom: Driver Verification, Testing, Abstraction & Theorem Proving | Nikhil Swamy {Nikhil Swamy Dblpbbxffgi}
+@talk The SLAM "GiveUp" | Rahul Kumar {Rahul Kumar Dblpjcxfaibyc}
+@talk Ju-jitsu with Ball-Larus (& Melski-Reps) or "We will publish no algorithm before its time" | Thomas Reps {Thomas Reps Dblprxtwreps}
+@talk Having a Ball with Tom since 1994 | Patrice Godefroid {Patrice Godefroid Dblpcaxbgdj}
+@talk The Question That Launched a Thousand Derivatives | Margus Veanes {Margus Veanes Dblpecxgieb}
+@talk Tracing the Ball-istic Trajectory of My Research: From Randoop to FastF, Memory Models and Semantic Merging | Shuvendu K. Lahiri {Shuvendu K. Lahiri Dblpdcxcjad}
+@talk Interdisciplinary Genius in the 21st Century: The Case of Tom Ball | Mooly Sagiv {Mooly Sagiv Dblpsxssagiv}
+@talk Profiling, not Slicing, is the Path to Success | James Larus {James Larus Dblplxjamesrlarus}
+@talk The BBC micro:bit revolution | Steve Hodges {Steve Hodges Dblphxstevehodges}
+@talk Paths Converge: Software Model Checking for the BBC micro:bit | Thomas Ball {Thomas Ball Dblpcjgxbfheyb}

@@ -1,0 +1,10 @@
+# One row per programme item of TRUST. Read by tools/import_items.py.
+year	kind	title	people	source
+2014	session	Organizers		https://dblp.org/db/conf/pldi/
+2014	talk	Organizing committee	Grigori Fursin [organizer]#61/2980;Bruce R. Childers [organizer]#00/91;Alex K. Jones [organizer]#j/AKJones;Daniel Mossé [organizer]#m/DanielMosse	https://dblp.org/db/conf/pldi/
+2014	session	Papers		https://dblp.org/db/conf/pldi/
+2014	paper	CARE, the comprehensive archiver for reproducible execution	Yves Janin#129/7713;Cédric Vincent#162/9705;Rémi Duraffort#162/9728	https://dblp.org/db/conf/pldi/
+2014	paper	Software in reproducible research: advice and best practice collected from experiences at the collaborations workshop	Shoaib Sufi#83/4297;Neil P. Chue Hong#74/3319;Simon Hettrick#142/4530;Mario Antonioletti#11/3589;Stephen Crouch#06/117;Alexander Hay#160/9629;Devasena Inupakutika#162/9725;Mike Jackson#j/MikeJackson3;Aleksandra Pawlik#119/0472;Giacomo Peru#162/9724;John Robinson#15/3010;Les Carr#c/LesCarr;David De Roure#l/DDRoure;Carole A. Goble#g/CaroleAGoble;Mark Parsons#96/3034	https://dblp.org/db/conf/pldi/
+2014	paper	Academia 2.0: removing the publisher middle-man while retaining impact	Raphael Poss#15/5377;Sebastian Altmeyer#62/3654;Mark Thompson#15/4274;Rob Jelier#01/5425	https://dblp.org/db/conf/pldi/
+2014	paper	Falsifiability of network security research: the good, the bad, and the ugly	Dennis Gamayunov#131/1164	https://dblp.org/db/conf/pldi/
+2014	paper	Community-driven reviewing and validation of publications	Grigori Fursin#61/2980;Christophe Dubach#54/4040	https://dblp.org/db/conf/pldi/

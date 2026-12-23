@@ -1,0 +1,14 @@
+# Infer 2023 (4th Infer), held with PLDI 2023
+# source: https://pldi23.sigplan.org/home/infer-2023 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Ákos Hajdu {Ákos Hajdu Dblpbfaxhibh} [organizer]
+@session Programme | 
+@talk A new Infer entry door: the Textual IR | David Pichardie {David Pichardie Dblpdhxghci}
+@talk Switching Ada analyses from BufferOverrun to Pulse | Boris Yakobowski {Boris Yakobowski Dblpibxdfdi}
+@talk Predictable inlining in OCaml | Pierre Oechsel
+@talk Lineage, a Data-Flow Analysis for Erlang | Thibault Suzanne {Thibault Suzanne Dblpbiexjjdc}; Radu Grigore {Radu Grigore Dblpbcxbdgj}
+@talk C# Taint Analysis and Augmenting Static Analysis with Large Language Models | Matthew Jin {Matthew Jin Dblpiexgbad}
+@talk Learning to Boost Disjunctive Static Bug-Finders | Yoonseok Ko {Yoonseok Ko Dblpbffxbacd}
+@talk Incremental Analysis in Infer | Benno Stein {Benno Stein Dblpgjxeiagyc}

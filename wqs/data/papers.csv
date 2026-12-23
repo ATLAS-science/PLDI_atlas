@@ -1,0 +1,34 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,session,Organizers,,,,wqs2024.txt
+1,2024,talk,Organizing committee,Alessandra Di Pierro (organizer); Mingsheng Ying (organizer); Nicola Assolini (organizer); Carsten Blank (organizer),Organizers,,wqs2024.txt
+1,2024,session,Programme,,,,wqs2024.txt
+1,2024,keynote,From ZX to first order logic: a survey of string diagrammatic calculi,Pawel Sobocinski,Programme,,wqs2024.txt
+1,2024,talk,"Fock, the rules (... or how to ZX-calculus for continuous variable quantum computation)",Razin A. Shaikh; Lia Yeh; Stefano Gogioso,Programme,,wqs2024.txt
+1,2024,keynote,Quantum application development for multi-processor systems using CUDA-Q,Bettina Heim,Programme,,wqs2024.txt
+1,2024,talk,Supporting End-Users in Realizing Quantum Computing Applications,Damian Rovara; Nils Quetschlich; Lukas Burgholzer; Robert Wille,Programme,,wqs2024.txt
+1,2024,talk,Dataflow-Based Optimization for QIR Programs,Junjie Luo; Haoyuan Zhang; Jianjun Zhao,Programme,,wqs2024.txt
+1,2024,talk,Towards an open-source framework to perform quantum calibration and characterization,Andrea Pasquale; Edoardo Pedicillo; Stefano Carrazza,Programme,,wqs2024.txt
+1,2024,keynote,Quantum program analysis: Verification and Testing,Nengkun Yu,Programme,,wqs2024.txt
+1,2024,talk,A Static Analysis for High-Level Quantum Programming Languages,Nicola Assolini; Alessandra Di Pierro; Isabella Mastroeni,Programme,,wqs2024.txt
+1,2024,talk,Efficient Formal Verification of Quantum Error Correcting Programs,Qifan Huang; Li Zhou; Wang Fang; Mingsheng Ying,Programme,,wqs2024.txt
+1,2024,talk,Verifying Quantum Circuits in GAP,Scott Wesley,Programme,,wqs2024.txt
+1,2024,keynote,"Mitiq, a toolbox for quantum error mitigation and error suppression",Nathan Shammah,Programme,,wqs2024.txt
+1,2024,talk,Quantum Backtracking in Qrisp Applied to Sudoku Problems,Raphael Seidel; René Zander; Matic Petrič; Niklas Steinmann; David Liu; Nikolay Tcholtchev; Manfred Hauswirth,Programme,,wqs2024.txt
+1,2024,talk,Classical Shadows for Property-Based Testing of Quantum Programs,Gabriel Joseph Pontolillo; Connor Lenihan; Mohammad Reza Mousavi; George Booth,Programme,,wqs2024.txt
+1,2024,talk,Hybrid Quantum-Classical Machine Learning with String Diagrams,Alexander Koziell-Pipe; Aleks Kissinger,Programme,,wqs2024.txt
+1,2024,talk,Classical Simulation of Quantum Circuits with Partial Interference Effects,Sinan Pehlivanoglu; Amr Sabry,Programme,,wqs2024.txt
+2,2025,session,Organizers,,,,wqs2025.txt
+2,2025,talk,Organizing committee,Carsten Blank (organizer); Alessandra Di Pierro (organizer); Mingsheng Ying (organizer); Nicola Assolini (organizer),Organizers,,wqs2025.txt
+2,2025,session,Programme,,,,wqs2025.txt
+2,2025,keynote,The quantum monad: structuring quantum advantage,Samson Abramsky,Programme,,wqs2025.txt
+2,2025,keynote,Breaking Good: Quantum Abstractions in the Wild - From High-Level Applications to Hardware-Adaptive Compilation,Yunong Shi,Programme,,wqs2025.txt
+2,2025,keynote,Scalable Quantum Compilation With Jasp,Raphael Seidel,Programme,,wqs2025.txt
+2,2025,talk,Tucker iterative quantum state preparation and Q-Alchemy SaaS,Carsten Blank,Programme,,wqs2025.txt
+2,2025,talk,From Fermions to Qubits: A ZX-Calculus Perspective,Haytham McDowall-Rose; Razin A. Shaikh; Lia Yeh,Programme,,wqs2025.txt
+2,2025,talk,A Semantics for Quantum Loops,Nicola Assolini; Alessandra Di Pierro,Programme,,wqs2025.txt
+2,2025,talk,Deriving a Kronecker-Free Functional Quantum Simulator,Martin Elsman,Programme,,wqs2025.txt
+2,2025,talk,Quantum Circuit Compilation with #SAT,Jingyi Mei; Alfons Laarman,Programme,,wqs2025.txt
+2,2025,talk,Optimization and Synthesis of Quantum Circuits with Global Gates,Alejandro Villoria; Henning Basold; Alfons Laarman,Programme,,wqs2025.txt
+2,2025,talk,Quantum Multiplexer Simplification for State Preparation,José A. de Carvalho; Carlos A. Batista; Tiago M. L. de Veras; Israel F. Araujo; Adenilton J. da Silva,Programme,,wqs2025.txt
+2,2025,talk,Automating Quantum Hoare Logic with Automata (Work-In-Progress),Fang-Yi Lo; Yo-Ga Chen; Yu-Fang Chen,Programme,,wqs2025.txt
+2,2025,talk,Noise-Aware Calibration-Based Adaptive Gate Folding for Linear Zero-Noise Extrapolation,Leanghok Hour; Myeongseong Go; Youngsun Han,Programme,,wqs2025.txt

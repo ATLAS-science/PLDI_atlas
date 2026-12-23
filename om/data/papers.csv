@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2001,session,Organizers,,,,om2001.txt
+1,2001,talk,Organizing committee,Rastislav Bodík (organizer); Vugranam C. Sreedhar (organizer),Organizers,,om2001.txt
+1,2001,session,Papers,,,,om2001.txt
+1,2001,paper,Stuck in the Middle: Challenges and Trends in Optimizing Middleware,Daniel M. Yellin,Papers,,om2001.txt
+1,2001,paper,Optimizing Component Interaction,Karin Högstedt; Doug Kimelman; Nan Wang,Papers,,om2001.txt
+1,2001,paper,Using Cohort Scheduling to Enhance Server Performance (Extended Abstract),James R. Larus; Michael Parkes,Papers,,om2001.txt
+1,2001,paper,Middleware For Building Adaptive Systems Via Configuration,Sanjai Narain; Ravichander Vaidyanathan; Stanley Moyer; William Stephens; Kirthika Parmeswaran; Abdul-Rahim Shareef,Papers,,om2001.txt
+1,2001,paper,Designing and Optimizing a Scalable CORBA Notification Service,Pradeep Gore; Ron Cytron; Douglas C. Schmidt; Carlos O'Ryan,Papers,,om2001.txt
+1,2001,paper,Issues in the Design of Adaptive Middleware Load Balancing,Ossama Othman; Douglas C. Schmidt,Papers,,om2001.txt
+1,2001,paper,Evaluating and Optimizing Thread Pool Strategies for Real-Time CORBA,Irfan Pyarali; Marina Spivak; Ron Cytron; Douglas C. Schmidt,Papers,,om2001.txt
+1,2001,paper,Designing an Efficient and Scalable Server-side Asynchrony Model for CORBA,Darrell Brunsch; Carlos O'Ryan; Douglas C. Schmidt,Papers,,om2001.txt
+1,2001,paper,Integration of QoS-Enabled Distributed Object Computing Middleware for Developing Next-Generation Distributed Application,Yamuna Krishnamurthy; Vishal Kachroo; David A. Karr; Craig Rodrigues; Douglas C. Schmidt,Papers,,om2001.txt
+1,2001,paper,Language and Compiler Support for Adaptive Distributed Applications,Vikram S. Adve; Vinh Vi Lam; Brian Ensink,Papers,,om2001.txt

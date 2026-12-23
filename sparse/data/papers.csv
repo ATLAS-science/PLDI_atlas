@@ -1,0 +1,41 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,session,Organizers,,,,sparse2024.txt
+1,2024,talk,Organizing committee,Saman Amarasinghe (organizer); Gilbert Louis Bernstein (organizer); Fredrik Kjolstad (organizer); Amir Shaikhha (organizer),Organizers,,sparse2024.txt
+1,2024,session,Programme,,,,sparse2024.txt
+1,2024,talk,Practical Considerations for Embracing Sparse Computation,Shoaib Kamil,Programme,,sparse2024.txt
+1,2024,talk,When Are We Done Optimizing?,Gilbert Louis Bernstein,Programme,,sparse2024.txt
+1,2024,panel,What are we doing?,Saman Amarasinghe; Gilbert Louis Bernstein; Shoaib Kamil,Programme,,sparse2024.txt
+1,2024,talk,Exploiting Sparsity and Redundancy,Matthias Boehm,Programme,,sparse2024.txt
+1,2024,talk,Recent Advances in Incremental View Maintenance,Haozhe Zhang,Programme,,sparse2024.txt
+1,2024,talk,Hybrid Relational Tensor Processing,Amir Shaikhha,Programme,,sparse2024.txt
+1,2024,talk,Mapping Sparse Applications to Accelerated Computing Systems,Olivia Hsu,Programme,,sparse2024.txt
+1,2024,panel,Databases and Hardware,Amir Shaikhha; Olivia Hsu; Haozhe Zhang; Matthias Boehm,Programme,,sparse2024.txt
+1,2024,talk,Equality Saturation and Joins,Max Willsey,Programme,,sparse2024.txt
+1,2024,talk,SpEQ: Translation of Sparse Codes using Equivalences,Avery Laird,Programme,,sparse2024.txt
+1,2024,talk,Design DSLs with xDSL,Tobias Grosser,Programme,,sparse2024.txt
+1,2024,talk,Compiling Control Flow in Sparse and Structured Array Programs,Willow Ahrens,Programme,,sparse2024.txt
+1,2024,panel,Compilation Frameworks,Max Willsey; Avery Laird; Tobias Grosser; Willow Ahrens,Programme,,sparse2024.txt
+1,2024,talk,Offloading-Efficient Sparse AI Systems,Luo Mai,Programme,,sparse2024.txt
+1,2024,talk,Continuous Arrays,Jaeyeon Won,Programme,,sparse2024.txt
+1,2024,talk,Mapping the landscape of locality optimisation: compact metadata and amortisation,Paul H. J. Kelly,Programme,,sparse2024.txt
+1,2024,talk,Four Languages for Portability,Fredrik Kjolstad,Programme,,sparse2024.txt
+1,2024,panel,Applications and Languages,Luo Mai; Jaeyeon Won; Paul H. J. Kelly; Fredrik Kjolstad,Programme,,sparse2024.txt
+2,2025,session,Organizers,,,,sparse2025.txt
+2,2025,talk,Organizing committee,Saman Amarasinghe (organizer); Gilbert Louis Bernstein (organizer); Fredrik Kjolstad (organizer); Amir Shaikhha (organizer),Organizers,,sparse2025.txt
+2,2025,session,Programme,,,,sparse2025.txt
+2,2025,talk,Insum: Sparse GPU Kernels Simplified and Optimized with Indirect Einsums,Saman Amarasinghe,Programme,,sparse2025.txt
+2,2025,talk,Intelligent Auto-Tuning for High-Performance Sparse Tensor Algebra,Jiajia Li,Programme,,sparse2025.txt
+2,2025,talk,Loop Fusion in Matrix Multiplications with Sparse Dependence,Kazem Cheshmi,Programme,,sparse2025.txt
+2,2025,panel,Panel 1,Saman Amarasinghe; Kazem Cheshmi; Jiajia Li,Programme,,sparse2025.txt
+2,2025,talk,Optimizations and abstractions for sparse machine learning,Charith Mendis,Programme,,sparse2025.txt
+2,2025,talk,Distributed Sparse Computing with Legate Sparse,Rohan Yadav,Programme,,sparse2025.txt
+2,2025,talk,Optimizing Recursive Sparse Computations,Amir Shaikhha,Programme,,sparse2025.txt
+2,2025,panel,Panel 2,Charith Mendis; Rohan Yadav; Amir Shaikhha,Programme,,sparse2025.txt
+2,2025,talk,PyData/Sparse & Finch: extending sparse computing in the Python ecosystem,Hameer Abbasi; Mateusz Sokol,Programme,,sparse2025.txt
+2,2025,talk,Compiling and Compressing Structured Tensors,Emilien Bauer,Programme,,sparse2025.txt
+2,2025,talk,Sparsity-Aware Autoscheduling for Numpy with Finch and Galley,Willow Ahrens,Programme,,sparse2025.txt
+2,2025,panel,Panel 3,Hameer Abbasi; Emilien Bauer; Willow Ahrens; Mateusz Sokol,Programme,,sparse2025.txt
+2,2025,talk,Hyperreal Specifications for Continuous Sparse Data Computations,Vladimir Gladshtein,Programme,,sparse2025.txt
+2,2025,talk,Quantum Simulation with Sparse Tensors,Meisam Tarabkhah,Programme,,sparse2025.txt
+2,2025,talk,Sparse Computing Drives Energy-Efficient Computation for Artificial Intelligence,Guohao Dai,Programme,,sparse2025.txt
+2,2025,panel,Panel 4,Meisam Tarabkhah; Vladimir Gladshtein; Guohao Dai,Programme,,sparse2025.txt

@@ -1,0 +1,42 @@
+# One row per programme item of Sparse. Read by tools/import_items.py.
+year	kind	title	people	source
+2024	session	Organizers		https://pldi24.sigplan.org/home/sparse-2024
+2024	talk	Organizing committee	Saman Amarasinghe [organizer]#410/1450;Gilbert Louis Bernstein [organizer]#132/3907;Fredrik Kjolstad [organizer]#60/9656;Amir Shaikhha [organizer]#143/6186	https://pldi24.sigplan.org/home/sparse-2024
+2024	session	Programme		https://pldi24.sigplan.org/home/sparse-2024
+2024	talk	Practical Considerations for Embracing Sparse Computation	Shoaib Kamil#57/3523	https://pldi24.sigplan.org/home/sparse-2024
+2024	talk	When Are We Done Optimizing?	Gilbert Louis Bernstein#132/3907	https://pldi24.sigplan.org/home/sparse-2024
+2024	panel	What are we doing?	Saman Amarasinghe#410/1450;Gilbert Louis Bernstein#132/3907;Shoaib Kamil#57/3523	https://pldi24.sigplan.org/home/sparse-2024
+2024	talk	Exploiting Sparsity and Redundancy	Matthias Boehm#75/887	https://pldi24.sigplan.org/home/sparse-2024
+2024	talk	Recent Advances in Incremental View Maintenance	Haozhe Zhang#	https://pldi24.sigplan.org/home/sparse-2024
+2024	talk	Hybrid Relational Tensor Processing	Amir Shaikhha#143/6186	https://pldi24.sigplan.org/home/sparse-2024
+2024	talk	Mapping Sparse Applications to Accelerated Computing Systems	Olivia Hsu#298/3557	https://pldi24.sigplan.org/home/sparse-2024
+2024	panel	Databases and Hardware	Amir Shaikhha#143/6186;Olivia Hsu#298/3557;Haozhe Zhang#;Matthias Boehm#75/887	https://pldi24.sigplan.org/home/sparse-2024
+2024	talk	Equality Saturation and Joins	Max Willsey#194/2846	https://pldi24.sigplan.org/home/sparse-2024
+2024	talk	SpEQ: Translation of Sparse Codes using Equivalences	Avery Laird#218/5548	https://pldi24.sigplan.org/home/sparse-2024
+2024	talk	Design DSLs with xDSL	Tobias Grosser#91/9231	https://pldi24.sigplan.org/home/sparse-2024
+2024	talk	Compiling Control Flow in Sparse and Structured Array Programs	Willow Ahrens#329/5497	https://pldi24.sigplan.org/home/sparse-2024
+2024	panel	Compilation Frameworks	Max Willsey#194/2846;Avery Laird#218/5548;Tobias Grosser#91/9231;Willow Ahrens#329/5497	https://pldi24.sigplan.org/home/sparse-2024
+2024	talk	Offloading-Efficient Sparse AI Systems	Luo Mai#81/10470	https://pldi24.sigplan.org/home/sparse-2024
+2024	talk	Continuous Arrays	Jaeyeon Won#199/2833	https://pldi24.sigplan.org/home/sparse-2024
+2024	talk	Mapping the landscape of locality optimisation: compact metadata and amortisation	Paul H. J. Kelly#60/732	https://pldi24.sigplan.org/home/sparse-2024
+2024	talk	Four Languages for Portability	Fredrik Kjolstad#60/9656	https://pldi24.sigplan.org/home/sparse-2024
+2024	panel	Applications and Languages	Luo Mai#81/10470;Jaeyeon Won#199/2833;Paul H. J. Kelly#60/732;Fredrik Kjolstad#60/9656	https://pldi24.sigplan.org/home/sparse-2024
+2025	session	Organizers		https://pldi25.sigplan.org/home/sparse-2025
+2025	talk	Organizing committee	Saman Amarasinghe [organizer]#410/1450;Gilbert Louis Bernstein [organizer]#132/3907;Fredrik Kjolstad [organizer]#60/9656;Amir Shaikhha [organizer]#143/6186	https://pldi25.sigplan.org/home/sparse-2025
+2025	session	Programme		https://pldi25.sigplan.org/home/sparse-2025
+2025	talk	Insum: Sparse GPU Kernels Simplified and Optimized with Indirect Einsums	Saman Amarasinghe#410/1450	https://pldi25.sigplan.org/home/sparse-2025
+2025	talk	Intelligent Auto-Tuning for High-Performance Sparse Tensor Algebra	Jiajia Li#89/9032-1	https://pldi25.sigplan.org/home/sparse-2025
+2025	talk	Loop Fusion in Matrix Multiplications with Sparse Dependence	Kazem Cheshmi#139/8318	https://pldi25.sigplan.org/home/sparse-2025
+2025	panel	Panel 1	Saman Amarasinghe#410/1450;Kazem Cheshmi#139/8318;Jiajia Li#89/9032-1	https://pldi25.sigplan.org/home/sparse-2025
+2025	talk	Optimizations and abstractions for sparse machine learning	Charith Mendis#163/3175	https://pldi25.sigplan.org/home/sparse-2025
+2025	talk	Distributed Sparse Computing with Legate Sparse	Rohan Yadav#243/1664	https://pldi25.sigplan.org/home/sparse-2025
+2025	talk	Optimizing Recursive Sparse Computations	Amir Shaikhha#143/6186	https://pldi25.sigplan.org/home/sparse-2025
+2025	panel	Panel 2	Charith Mendis#163/3175;Rohan Yadav#243/1664;Amir Shaikhha#143/6186	https://pldi25.sigplan.org/home/sparse-2025
+2025	talk	PyData/Sparse & Finch: extending sparse computing in the Python ecosystem	Hameer Abbasi#164/5705;Mateusz Sokol#322/8853	https://pldi25.sigplan.org/home/sparse-2025
+2025	talk	Compiling and Compressing Structured Tensors	Emilien Bauer#358/6571	https://pldi25.sigplan.org/home/sparse-2025
+2025	talk	Sparsity-Aware Autoscheduling for Numpy with Finch and Galley	Willow Ahrens#329/5497	https://pldi25.sigplan.org/home/sparse-2025
+2025	panel	Panel 3	Hameer Abbasi#164/5705;Emilien Bauer#358/6571;Willow Ahrens#329/5497;Mateusz Sokol#322/8853	https://pldi25.sigplan.org/home/sparse-2025
+2025	talk	Hyperreal Specifications for Continuous Sparse Data Computations	Vladimir Gladshtein#372/3526	https://pldi25.sigplan.org/home/sparse-2025
+2025	talk	Quantum Simulation with Sparse Tensors	Meisam Tarabkhah#397/6795	https://pldi25.sigplan.org/home/sparse-2025
+2025	talk	Sparse Computing Drives Energy-Efficient Computation for Artificial Intelligence	Guohao Dai#147/1470	https://pldi25.sigplan.org/home/sparse-2025
+2025	panel	Panel 4	Meisam Tarabkhah#397/6795;Vladimir Gladshtein#372/3526;Guohao Dai#147/1470	https://pldi25.sigplan.org/home/sparse-2025

@@ -1,0 +1,14 @@
+# One row per edition of ARRAY. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2014	1	pldi	June 12-13, 2014	Edinburgh, UK	https://dblp.org/db/conf/pldi/
+2	2015	2	pldi	June 15-17, 2015	Portland, OR, USA	https://dblp.org/db/conf/pldi/
+3	2016	3	pldi	June 14, 2016	Santa Barbara, CA, USA	https://dblp.org/db/conf/pldi/
+4	2017	4	pldi	June 18, 2017	Barcelona, Spain	https://dblp.org/db/conf/pldi/
+5	2018	5	pldi	June 19, 2018	Philadelphia, PA, USA	https://dblp.org/db/conf/pldi/
+6	2019	6	pldi	June 22, 2019	Phoenix, AZ, USA	https://dblp.org/db/conf/pldi/
+7	2021	7	pldi	June 21, 2021	Montreal, Canada (held online)	https://dblp.org/db/conf/pldi/
+8	2022	8	pldi	June 13, 2022	San Diego, CA, USA	https://pldi22.sigplan.org/home/ARRAY-2022
+9	2023	9	pldi	June 18, 2023	Orlando, FL, USA	https://pldi23.sigplan.org/home/ARRAY-2023
+10	2024	10	pldi	June 25, 2024	Copenhagen, Denmark	https://pldi24.sigplan.org/home/ARRAY-2024
+11	2025	11	pldi	June 17, 2025	Seoul, South Korea	https://pldi25.sigplan.org/home/ARRAY-2025
+12	2026	12	pldi	June 16, 2026	Boulder, CO, USA	https://pldi26.sigplan.org/home/ARRAY-2026

@@ -1,0 +1,16 @@
+# One row per programme item of Podelski Fest. Read by tools/import_items.py.
+year	kind	title	people	source
+2024	session	Organizers		https://pldi24.sigplan.org/home/podelski-2024
+2024	talk	Organizing committee	Thomas Wies [organizer]#23/5398;Martin Schäf [organizer]#41/7506;Andrey Rybalchenko [organizer]#r/AndreyRybalchenko	https://pldi24.sigplan.org/home/podelski-2024
+2024	session	Programme		https://pldi24.sigplan.org/home/podelski-2024
+2024	talk	Abstract Interpretation, Software Model Checking, and Beyond - A Celebration of the Work of Andreas Podelski	Thomas Ball#296/1574-1	https://pldi24.sigplan.org/home/podelski-2024
+2024	talk	Find, Use, and Conserve Tools for Formal Methods	Dirk Beyer#b/DirkBeyer1	https://pldi24.sigplan.org/home/podelski-2024
+2024	talk	Session Types for People who Love Automata	Thomas Wies#23/5398	https://pldi24.sigplan.org/home/podelski-2024
+2024	talk	Concurrent ∀∃-Hyperproperties	Ernst-Rüdiger Olderog#o/ErnstRudigerOlderog	https://pldi24.sigplan.org/home/podelski-2024
+2024	talk	Optimal Quantum Programs	Jens Palsberg#p/JPalsberg	https://pldi24.sigplan.org/home/podelski-2024
+2024	talk	Model Checking Distributed Software Systems	Rupak Majumdar#71/1981	https://pldi24.sigplan.org/home/podelski-2024
+2024	talk	Liveness to Safety for Distributed Systems	Lenore Zuck#z/LDZuck	https://pldi24.sigplan.org/home/podelski-2024
+2024	talk	On the Power of Temporal Prophecy	Jochen Hoenicke#79/3265	https://pldi24.sigplan.org/home/podelski-2024
+2024	talk	Reasoning About Hilbert's Choice Operator in SMT	Byron Cook#36/113	https://pldi24.sigplan.org/home/podelski-2024
+2024	talk	Living inside a Theorem Proving Universe	Natarajan Shankar#33/1623	https://pldi24.sigplan.org/home/podelski-2024
+2024	talk	Closing Remarks	Andreas Podelski#p/APodelski	https://pldi24.sigplan.org/home/podelski-2024

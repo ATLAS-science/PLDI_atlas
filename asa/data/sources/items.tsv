@@ -1,0 +1,22 @@
+# One row per programme item of ASA. Read by tools/import_items.py.
+year	kind	title	people	source
+2022	session	Organizers		https://pldi22.sigplan.org/home/asa-2022
+2022	talk	Organizing committee	Satish Chandra [organizer]#c/SatishChandra;Roshanak Zilouchian Moghaddam [organizer]#86/914	https://pldi22.sigplan.org/home/asa-2022
+2022	session	Programme		https://pldi22.sigplan.org/home/asa-2022
+2022	talk	Black Box Static Analyses with Deep Learning	Miltiadis Allamanis#121/4943	https://pldi22.sigplan.org/home/asa-2022
+2022	talk	Balancing the use of ML and Program Analysis for Bug finding	Willem Visser#54/5019	https://pldi22.sigplan.org/home/asa-2022
+2022	talk	Thinking Like a Developer? Comparing the Attention of Humans with Neural Models of Code	Michael Pradel#25/2188	https://pldi22.sigplan.org/home/asa-2022
+2022	talk	Program Synthesis, Program Semantics, and Large Language Models	Charles Sutton#59/5879	https://pldi22.sigplan.org/home/asa-2022
+2022	talk	Automated Software Testing: Bridging The Gap With Deep Learning	Elizabeth Dinella#214/8020	https://pldi22.sigplan.org/home/asa-2022
+2022	talk	Precise Program Reasoning using Probabilistic Methods	Mukund Raghothaman#03/10548	https://pldi22.sigplan.org/home/asa-2022
+2023	session	Organizers		https://pldi23.sigplan.org/home/asa-2023
+2023	talk	Organizing committee	Satish Chandra [organizer]#c/SatishChandra;Michael Pradel [organizer]#25/2188;Roshanak Zilouchian Moghaddam [organizer]#86/914	https://pldi23.sigplan.org/home/asa-2023
+2023	session	Programme		https://pldi23.sigplan.org/home/asa-2023
+2023	talk	How Programmers Interact with AI Assistants	Nadia Polikarpova#13/7489	https://pldi23.sigplan.org/home/asa-2023
+2023	talk	A Cambrian Explosion for Software Development Tools	Emery D. Berger#98/4487	https://pldi23.sigplan.org/home/asa-2023
+2023	talk	Towards Code-Aware AI Models for Code	Baishakhi Ray#74/1969	https://pldi23.sigplan.org/home/asa-2023
+2023	talk	Differentiable Symbolic Execution	Swarat Chaudhuri#37/6100	https://pldi23.sigplan.org/home/asa-2023
+2023	talk	Program Analysis at Uber Scale	Raj Barik#82/3284	https://pldi23.sigplan.org/home/asa-2023
+2023	talk	Why can't we all just get along? Training SA and AI tools to communicate	Yaniv David#145/1034	https://pldi23.sigplan.org/home/asa-2023
+2023	talk	AI-based Program Analysis via Relevance and Similarity	Kihong Heo#17/11515	https://pldi23.sigplan.org/home/asa-2023
+2023	talk	ItyFuzz: Snapshot-Based Fuzzer for Onchain Smart Contract Auditing	Koushik Sen#04/418	https://pldi23.sigplan.org/home/asa-2023

@@ -1,0 +1,15 @@
+# IC 2017 (1st IC), held with PLDI 2017
+# source: https://pldi17.sigplan.org/track/ic-2017-papers (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Sebastian Erdweg {Sebastian Erdweg Dblpgjxjbha} [organizer]; Matthew A. Hammer {Matthew A. Hammer Dblphdxbadcc} [organizer]
+@session Programme | 
+@keynote Incrementalizing the Rust Compiler | Nicholas D. Matsakis {Nicholas D. Matsakis Dblphexfhbc}
+@talk IncAL: A DSL for Incremental Program Analysis with Lattices | Tamás Szabó {Tamás Szabó Dblpffxgjgi}; Markus Völter {Markus Völter Dblphdxheb}; Sebastian Erdweg {Sebastian Erdweg Dblpgjxjbha}
+@talk Automated Incrementalization through Synthesis | Rohin Shah {Rohin Shah Dblpbefxbaaj}; Rastislav Bodík {Rastislav Bodík Dblpcaxbifi}
+@talk IceDust Calculation Strategy Composition Performance in Web Applications | Daco Harkes {Daco Harkes Dblpbeexecdf}; Eelco Visser {Eelco Visser Dblpaaxfhaf}
+@talk Automatic Incrementalization of Functional Reports | Ken Friis Larsen {Ken Friis Larsen Dblpgaxgfah}; Fritz Henglein {Fritz Henglein Dblphxfritzhenglein}
+@talk Incremental Relational Lenses | Rudi Horn {Rudi Horn Dblpccdxecjj}; James Cheney {James Cheney Dblpjgxdcfd}
+@talk Privacy-aware Distributed Incremental Computation | Mirko Köhler {Mirko Köhler Dblpddxbacddyb}; Philipp Haller {Philipp Haller Dblpjexfhig}; Sebastian Erdweg {Sebastian Erdweg Dblpgjxjbha}; Mira Mezini {Mira Mezini Dblpmxmiramezini}; Guido Salvaneschi {Guido Salvaneschi Dblpbexhjbf}
+@talk Tuning Data and Control Structures for Incremental Computation | Kyle Headley {Kyle Headley Dblpbgaxifcb}
