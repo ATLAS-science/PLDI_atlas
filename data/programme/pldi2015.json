@@ -1,0 +1,537 @@
+{
+ "year": 2015,
+ "source": "https://pldi15.sigplan.org/track/pldi2015-papers",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Distinguished Papers",
+   "chairs": [
+    "Steve Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatically improving accuracy for floating point expressions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Diagnosing type errors with class",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Provably correct peephole optimizations with alive",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Correctness",
+   "chairs": [
+    "Jens Palsberg {Jens Palsberg Dblppxjpalsberg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Algorithmic debugging of real-world haskell programs: deriving dependencies from the cost centre stack",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic error elimination by horizontal code transfer across multiple applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Light: replay via tightly bounded recording",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Many-core compiler fuzzing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Verification",
+   "chairs": [
+    "Zachary Tatlock {Zachary Tatlock Dblpcexciii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Mechanized verification of fine-grained concurrent programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Verification of producer-consumer synchronization in GPU programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Relaxing safely: verified on-the-fly garbage collection for x86-TSO",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Verifying read-copy-update in a logic for weak memory",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimization",
+   "chairs": [
+    "Michelle Strout {Michelle Mills Strout Dblpagxcj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "LaminarIR: compile-time queues for structured streams",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing off-chip accesses in multicores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving compiler scalability: optimizing large programs at small price",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "TOPLAS",
+   "chairs": [
+    "Michelle Strout {Michelle Mills Strout Dblpagxcj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Verification of a cryptographic primitive: SHA-256 (abstract)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Concurrency I",
+   "chairs": [
+    "Santosh Nagarakatte {Santosh Nagarakatte Dblpfhxbhdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Asynchronous programming, analysis and testing with state machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stateless model checking concurrent programs with maximal causality reduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesizing racy tests",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Push/Pull model of transactions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Synthesis I",
+   "chairs": [
+    "Kathleen Fisher {Kathleen Fisher Dblpidxfjig}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient synthesis of network updates",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient synthesis of probabilistic programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FlashRelate: extracting relational data from semi-structured spreadsheets using examples",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesizing data structure transformations from input-output examples",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Concurrency II",
+   "chairs": [
+    "Suresh Jagannathan {Suresh Jagannathan Dblpjxsjagannathan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Composing concurrency control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic partial order reduction for relaxed memory models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Monitoring refinement via symbolic reasoning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Preventing glitches and short circuits in high-level self-timed chip specifications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Analysis",
+   "chairs": [
+    "Yannis Smaragdakis {Yannis Smaragdakis Dblpsxysmaragdakis}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DAG inlining: a decision procedure for reachability-modulo-theories in hierarchical programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploring and enforcing security guarantees via program dependence graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Making numerical program analysis fast",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tree dependence analysis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Semantics I",
+   "chairs": [
+    "Hans-J. Boehm {Hans-Juergen Boehm Dblpedxcddj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A formal C memory model supporting integer-pointer casts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Defining the undefinedness of C",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "KJS: a complete formal semantics of JavaScript",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Verdi: a framework for implementing and formally verifying distributed systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance",
+   "chairs": [
+    "Mary Hall {Mary W. Hall Dblphxmarywhall}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Static detection of asymptotic performance bugs in collection traversals",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autotuning algorithmic choice for input sensitivity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Helium: lifting high-performance stencil kernels from stripped x86 binaries to halide DSL code",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Profile-guided meta-programming",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Semantics II",
+   "chairs": [
+    "Robert Bruce Findler {Robert Bruce Findler Dblpfxrbfindler}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Declarative programming over eventually consistent data stores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Blame and coercion: together again for the first time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lightweight, flexible object-oriented generics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Relatively complete counterexamples for higher-order programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Logic",
+   "chairs": [
+    "Nate Foster {Nate Foster Dblpbfxdcfd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatic induction proofs of data-structures in imperative programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compositional certified resource bounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Peer-to-peer affine commitment using bitcoin",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Termination and non-termination specification inference",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallelism",
+   "chairs": [
+    "Sara Baghsorkhi {Sara S. Baghsorkhi Dblpeixegah}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Celebrating diversity: a mixture of experts approach for runtime mapping in dynamic environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient execution of recursive programs on commodity vector hardware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Loop and data transformations for sparse matrix code",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesizing parallel graph programs via automated planning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Potpourri",
+   "chairs": [
+    "Tiark Rompf {Tiark Rompf Dblpbjxhdhd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Zero-overhead metaprogramming: reflection and metaobject protocols fast and without compromises",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finding counterexamples from parsing conflicts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interactive parser synthesis by example",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A simpler, safer programming and execution model for intermittent systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Synthesis II",
+   "chairs": [
+    "Işıl Dillig {Isil Dillig Dblpifxdgii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Concurrency debugging with differential schedule projections",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesis of machine code from semantics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesis of ranking functions using extremal counterexamples",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Type-and-example-directed program synthesis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: A Semantics-Directed Approach to Program Termination",
+     "authors": [
+      "Salvador Lucas {Salvador Lucas Dblplxsalvadorlucas}",
+      "José Meseguer {José Meseguer Dblpmxjosemeseguer}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: AutoTune: Autotuning programs with OpenTuner",
+     "authors": [
+      "Saman Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}",
+      "Jason Ansel {Jason Ansel Dblpgaxdjif}",
+      "Kalyan Veeramachaneni {Kalyan Veeramachaneni Dblphhxbbah}",
+      "Jeffrey Bosboom {Jeffrey Bosboom Dblpbfbxfedj}",
+      "Shoaib Kamil {Shoaib Kamil Dblpfhxdfcd}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Doop Framework 101",
+     "authors": [
+      "George Kastrinis {George Kastrinis Dblpffxbbeeb}",
+      "Yannis Smaragdakis {Yannis Smaragdakis Dblpsxysmaragdakis}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Machine Learning for Code Analytics",
+     "authors": [
+      "Veselin Raychev {Veselin Raychev Dblpcixiebc}",
+      "Martin Vechev {Martin T. Vechev Dblpjdxcbij}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Using PinPlay for Reproducible Analysis and Replay Debugging",
+     "authors": [
+      "Harish Patil {Harish Patil Dblppxharishpatil}",
+      "Milind Chabbi {Milind Chabbi Dblpbbfxeiha}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Program Analysis and Transformation with Rascal",
+     "authors": [
+      "Mark Hills {Mark Hills Dblpifxdhhhyb}",
+      "Paul Klint {Paul Klint Dblpkxpaulklint}",
+      "Jurgen Vinju {Jurgen J. Vinju Dblpffxfgcf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Using the Intel C++ Compiler for General Purpose Computation Offload to Intel Processor Graphics",
+     "authors": [
+      "Knud Kirkegaard {Knud Kirkegaard Dblpfgxdjjj}",
+      "Anoop M. Prabha"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbxstephenmblackburn": "b/StephenMBlackburn",
+  "Dblppxjpalsberg": "p/JPalsberg",
+  "Dblpcexciii": "24/2888",
+  "Dblpagxcj": "06/29",
+  "Dblpfhxbhdf": "57/1735",
+  "Dblpidxfjig": "83/5986",
+  "Dblpjxsjagannathan": "j/SJagannathan",
+  "Dblpsxysmaragdakis": "s/YSmaragdakis",
+  "Dblpedxcddj": "43/2339",
+  "Dblphxmarywhall": "h/MaryWHall",
+  "Dblpfxrbfindler": "f/RBFindler",
+  "Dblpbfxdcfd": "15/3253",
+  "Dblpeixegah": "48/4607",
+  "Dblpbjxhdhd": "19/7373",
+  "Dblpifxdgii": "85/3688",
+  "Dblplxsalvadorlucas": "l/SalvadorLucas",
+  "Dblpmxjosemeseguer": "m/JoseMeseguer",
+  "Dblpaxspamarasinghe": "a/SPAmarasinghe",
+  "Dblpgaxdjif": "60/3985",
+  "Dblphhxbbah": "77/1107",
+  "Dblpbfbxfedj": "151/5439",
+  "Dblpfhxdfcd": "57/3523",
+  "Dblpffxbbeeb": "55/11441",
+  "Dblpcixiebc": "28/8412",
+  "Dblpjdxcbij": "93/2189",
+  "Dblppxharishpatil": "p/HarishPatil",
+  "Dblpbbfxeiha": "115/4870",
+  "Dblpifxdhhhyb": "85/3777-1",
+  "Dblpkxpaulklint": "k/PaulKlint",
+  "Dblpffxfgcf": "55/5625",
+  "Dblpfgxdjjj": "56/3999"
+ }
+}

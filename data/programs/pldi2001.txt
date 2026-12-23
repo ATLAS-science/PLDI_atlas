@@ -1,0 +1,33 @@
+# PLDI 2001
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Design and Implementation of Generics for the .NET Common Language Runtime | Andrew Kennedy {Andrew Kennedy Dblpjdxccgc}; Don Syme {Don Syme Dblpccxciab}
+Dynamic Software Updating | Michael W. Hicks {Michael W. Hicks Dblphxmichaelwhicks}; Jonathan T. Moore {Jonathan T. Moore Dblphdxcb}; Scott Nettles {Scott Nettles Dblphbxdacj}
+Demand-Driven Pointer Analysis | Nevin Heintze {Nevin Heintze Dblphxnevinheintze}; Olivier Tardieu {Olivier Tardieu Dblpjdxfhdc}
+Incrementalized Pointer and Escape Analysis | Frédéric Vivien {Frédéric Vivien Dblpbexdihc}; Martin C. Rinard {Martin C. Rinard Dblprxmartincrinard}
+On the Importance of Points-to Analysis and Other Memory Disambiguation Methods for C Programs | Rakesh Ghiya {Rakesh Ghiya Dblpaexdede}; Daniel M. Lavery {Daniel M. Lavery Dblphdxebga}; David C. Sehr {David C. Sehr Dblpfbxceid}
+Enforcing High-Level Protocols in Low-Level Software | Robert DeLine {Robert DeLine Dblpdxrobertdeline}; Manuel Fähndrich {Manuel Fähndrich Dblpfxmanuelfahndrich}
+Language Support for Regions | David Gay {David Gay Dblpjixdjib}; Alex Aiken {Alex Aiken Dblpaxaaiken}
+Principled Scavenging | Stefan Monnier {Stefan Monnier Dblpddxbgjh}; Bratin Saha {Bratin Saha Dblpfcxgaee}; Zhong Shao {Zhong Shao Dblpdjjxajefyb}
+Java without the Coffee Breaks: A Nonintrusive Multiprocessor Garbage Collector | David F. Bacon {David F. Bacon Dblpbxdavidfbacon}; C. Richard Attanasio {C. Richard Attanasio Dblpdfxbbhe}; Han Bok Lee {Han Bok Lee Dblpiixehig}; V. T. Rajan {V. T. Rajan Dblpeexdjga}; Stephen E. Smith {Stephen E. Smith Dblpacxeaef}
+Heap Profiling for Space-Efficient Java | Ran Shaham {Ran Shaham Dblpibxggbh}; Elliot K. Kolodner {Elliot K. Kolodner Dblpfixbfef}; Shmuel Sagiv {Mooly Sagiv Dblpsxssagiv}
+Composing High-Performance Memory Allocators | Emery D. Berger {Emery D. Berger Dblpjixeeih}; Benjamin G. Zorn {Benjamin G. Zorn Dblpzxbgzorn}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}
+A Parallel, Real-Time Garbage Collector | Perry Cheng {Perry Cheng Dblphixdfd}; Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}
+SafeTSA: A Type Safe and Referentially Secure Mobile-Code Representation Based on Static Single Assignment Form | Wolfram Amme {Wolfram Amme Dblpfaxchfh}; Niall Dalton {Niall Dalton Dblpafxfjci}; Michael Franz {Michael Franz Dblpfxmichaelfranz}; Jeffery von Ronne {Jeffery von Ronne Dblpgjxfefa}
+Bytecode Compression via Profiled Grammar Rewriting | William S. Evans {William S. Evans Dblpexwsevans}; Christopher W. Fraser {Christopher W. Fraser Dblpfxcwfraser}
+Using Annotation to Reduce Dynamic Optimization Time | Chandra Krintz {Chandra Krintz Dblpihxbdbb}; Brad Calder {Brad Calder Dblpcxbradcalder}
+A Framework for Reducing the Cost of Instrumented Code | Matthew Arnold {Matthew Arnold Dblphixgejf}; Barbara G. Ryder {Barbara G. Ryder Dblprxbarbaragryder}
+Timestamped Whole Program Path Representation and its Applications | Youtao Zhang {Youtao Zhang Dblpzxyoutaozhang}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}
+Efficient Representations and Abstractions for Quantifying and Exploiting Data Reference Locality | Trishul M. Chilimbi {Trishul M. Chilimbi Dblpjjxcjeb}
+Automatic Predicate Abstraction of C Programs | Thomas Ball {Thomas Ball Dblpcjgxbfheyb}; Rupak Majumdar {Rupak Majumdar Dblphbxbjib}; Todd D. Millstein {Todd D. Millstein Dblpjdxeghj}; Sriram K. Rajamani {Sriram K. Rajamani Dblprxsriramkrajamani}
+Related Field Analysis | Aneesh Aggarwal {Aneesh Aggarwal Dblphcxebic}; Keith H. Randall {Keith H. Randall Dblpiaxcdjd}
+The Pointer Assertion Logic Engine | Anders Møller {Anders Møller Dblpffxghdj}; Michael I. Schwartzbach {Michael I. Schwartzbach Dblpsxmichaelischwartzbach}
+A Unified Framework for Schedule and Storage Optimization | William Thies {William Thies Dblpcexbegc}; Frédéric Vivien {Frédéric Vivien Dblpbexdihc}; Jeffrey Sheldon {Jeffrey Sheldon Dblpedxfjie}; Saman P. Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}
+Optimal Spilling for CISC Machines with Few Registers | Andrew W. Appel {Andrew W. Appel Dblpaxawappel}; Lal George {Lal George Dblpfixbfcd}
+Ultra-fast Aliasing Analysis using CLA: A Million Lines of C Code in a Second | Nevin Heintze {Nevin Heintze Dblphxnevinheintze}; Olivier Tardieu {Olivier Tardieu Dblpjdxfhdc}
+Dynamic Variables | David R. Hanson {David R. Hanson Dblphxdavidrhanson}; Todd A. Proebsting {Todd A. Proebsting Dblppxtaproebsting}
+Asynchronous Exceptions in Haskell | Simon Marlow {Simon Marlow Dblpfcxdhih}; Simon L. Peyton Jones {Simon L. Peyton Jones Dblpjxsimonlpeytonjones}; Andrew Moran {Andrew Moran Dblpahxbbhd}; John H. Reppy {John H. Reppy Dblprxjohnhreppy}
+Exact Analysis of the Cache Behavior of Nested Loops | Siddhartha Chatterjee {Siddhartha Chatterjee Dblpcxsiddharthachatterjee}; Erin Parker {Erin Parker Dblpjfxbdfa}; Philip J. Hanlon {Philip J. Hanlon Dblpchxffej}; Alvin R. Lebeck {Alvin R. Lebeck Dblplxarlebeck}
+SPL: A Language and Compiler for DSP Algorithms | Jianxin Xiong {Jianxin Xiong Dblpdfxcfcd}; Jeremy R. Johnson {Jeremy R. Johnson Dblpfhxebif}; Robert W. Johnson {Robert W. Johnson Dblpaaxbajj}; David A. Padua {David A. Padua Dblppxdavidapadua}
+ESP: A Language for Programmable Devices | Sanjeev Kumar {Sanjeev Kumar Dblpchxded}; Yitzhak Mandelbaum {Yitzhak Mandelbaum Dblpajxdggj}; Xiang Yu {Xiang Yu Dblpbjxcefd}; Kai Li {Kai Li Dblplxkailib}
+Facile: A Language and Compiler for High-Performance Processor Simulators | Eric Schnarr {Eric Schnarr Dblpffxeiaj}; Mark D. Hill {Mark D. Hill Dblphxmarkdhill}; James R. Larus {James R. Larus Dblplxjamesrlarus}

@@ -1,0 +1,67 @@
+{
+ "year": 2007,
+ "source": "https://www.compilers.iecc.com/comparch/article/07-05-017",
+ "read": "2026-12-23",
+ "note": "Only the tutorials are known.",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Using FindBugs for Research",
+     "authors": [
+      "David Hovemeyer {David Hovemeyer Dblpigxdjab}",
+      "William Pugh {William W. Pugh Dblppxwilliampugh}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: X10: Concurrent Programming for Modern Architectures",
+     "authors": [
+      "Vijay Saraswat {Vijay A. Saraswat Dblpsxvijayasaraswat}",
+      "Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}",
+      "Nathaniel Nystrom {Nathaniel Nystrom Dblpfexcdcc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Hands on Phoenix: A Framework for Program Analysis and Transformation",
+     "authors": [
+      "Jim Hogg",
+      "Kang Su Gatlin {Kang Su Gatlin Dblpcexcijf}",
+      "Andy Ayers {Andrew Ayers Dblphjxccb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Using Pin for Compiler and Computer Architecture Research and Education",
+     "authors": [
+      "Kim Hazelwood {Kim M. Hazelwood Dblphhxbbbh}",
+      "Dan Connors {Daniel A. Connors Dblpcxdanielaconnors}",
+      "David Kaeli {David R. Kaeli Dblpkxdavidrkaeli}",
+      "Vijay Janapa Reddi {Vijay Janapa Reddi Dblpiixcgba}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpigxdjab": "86/3901",
+  "Dblppxwilliampugh": "p/WilliamPugh",
+  "Dblpsxvijayasaraswat": "s/VijayASaraswat",
+  "Dblpsxviveksarkar": "s/VivekSarkar",
+  "Dblpfexcdcc": "54/2322",
+  "Dblpcexcijf": "24/2895",
+  "Dblphjxccb": "79/221",
+  "Dblphhxbbbh": "77/1117",
+  "Dblpcxdanielaconnors": "c/DanielAConnors",
+  "Dblpkxdavidrkaeli": "k/DavidRKaeli",
+  "Dblpiixcgba": "88/2610"
+ }
+}

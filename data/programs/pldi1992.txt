@@ -1,0 +1,33 @@
+# PLDI 1992
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+A New Approach to Debugging Optimized Code | Gary Brooks {Gary Brooks Dblpgdxeehf}; Gilbert J. Hansen {Gilbert J. Hansen Dblpaexfecf}; Steve Simmons {Steve Simmons Dblpabxefjj}
+Dynascope: A Tool for Program Directing | Rok Sosic {Rok Sosic Dblpsxroksosic}
+A Retargetable Debugger | Norman Ramsey {Norman Ramsey Dblprxnormanramsey}; David R. Hanson {David R. Hanson Dblphxdavidrhanson}
+Debugging Optimized Code with Dynamic Deoptimization | Urs Hölzle {Urs Hölzle Dblphxursholzle}; Craig Chambers {Craig Chambers Dblpcxcraigchambers}; David M. Ungar {David M. Ungar Dblpiexfjdh}
+The Design and Implementation of HoME | Kazuhiro Ogata {Kazuhiro Ogata Dblpcjxcdjj}; Satoshi Kurihara {Satoshi Kurihara Dblpiexcefj}; Mikio Inari {Mikio Inari Dblpddxeagc}; Norihisa Doi {Norihisa Doi Dblpjcxfdbd}
+A Customizable Substrate for Concurrent Languages | Suresh Jagannathan {Suresh Jagannathan Dblpjxsjagannathan}; James Philbin {James Philbin Dblpeixgcdj}
+A Concurrent Compiler for Modula-2+ | David B. Wortman {David B. Wortman Dblpwxdavidbwortman}; Michael D. Junkin {Michael D. Junkin Dblpihxdfdb}
+Sharlit - A Tool for Building Optimizers | Steven W. K. Tjiang {Steven W. K. Tjiang Dblpedxbgj}; John L. Hennessy {John L. Hennessy Dblphxjohnlhennessy}
+Prototyping Fortran-90 Compilers for Massively Parallel Machines | Marina C. Chen {Marina C. Chen Dblpcxmarinacchen}; James R. Cowie {James R. Cowie Dblpeixdbbd}
+Compiling Dataflow Analysis of Logic Programs | Jichang Tan {Jichang Tan Dblptxjichangtan}; I-Peng Lin {I-Peng Lin Dblpdaxfbig}
+Escape Analysis on Lists | Young Gil Park {Young Gil Park Dblpgbxbcge}; Benjamin Goldberg {Benjamin Goldberg Dblpfhxbfce}
+An Abstract Machine for CLP(R) | Joxan Jaffar {Joxan Jaffar Dblpjxjoxanjaffar}; Spiro Michaylov {Spiro Michaylov Dblpmxspiromichaylov}; Peter J. Stuckey {Peter J. Stuckey Dblpsxpeterjstuckey}; Roland H. C. Yap {Roland H. C. Yap Dblpyxrolandhcyap}
+Eliminating False Data Dependences using the Omega Test | William W. Pugh {William W. Pugh Dblppxwilliampugh}; David Wonnacott {David Wonnacott Dblpjgxedih}
+Delinearization: An Efficient Way to Break Multiloop Dependence Equations | Vadim Maslov {Vadim Maslov Dblpdaxcbgd}
+Beyond Induction Variables | Michael Wolfe {Michael Wolfe Dblpacxbce}
+A General Framework for Iteration-Reordering Loop Transformations | Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}; Radhika Thekkath {Radhika Thekkath Dblpidxggdj}
+Relaxing SIMD Control Flow Constraints using Loop Transformations | Reinhard von Hanxleden {Reinhard von Hanxleden Dblpbhxbigh}; Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}
+A Dynamic Scheduling Technique for Irregular Parallel Programs | Steven Lucco {Steven Lucco Dblpfdxdag}
+How to Analyze Large Programs Efficiently and Informatively | Dhananjay M. Dhamdhere {Dhananjay M. Dhamdhere Dblpdxdmdhamdhere}; Barry K. Rosen {Barry K. Rosen Dblpffxegba}; F. Kenneth Zadeck {F. Kenneth Zadeck Dblphdxegii}
+Lazy Code Motion | Jens Knoop {Jens Knoop Dblpkxjensknoop}; Oliver Rüthing {Oliver Rüthing Dblpaaxccj}; Bernhard Steffen {Bernhard Steffen Dblpsxbernhardsteffen}
+A Safe Approximate Algorithm for Interprocedural Pointer Aliasing | William Landi {William Landi Dblpjcxbhab}; Barbara G. Ryder {Barbara G. Ryder Dblprxbarbaragryder}
+Abstractions for Recursive Pointer Data Structures: Improving the Analysis of Imperative Programs | Laurie J. Hendren {Laurie J. Hendren Dblphxlauriejhendren}; Joseph Hummel {Joseph Hummel Dblphexfef}; Alexandru Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}
+Alphonse: Incremental Computation as a Programming Abstraction | Roger Hoover {Roger Hoover Dblpchxffjc}
+Compiler Support for Garbage Collection in a Statically Typed Language | Amer Diwan {Amer Diwan Dblpdxamerdiwan}; J. Eliot B. Moss {J. Eliot B. Moss Dblpmxjeliotbmoss}; Richard L. Hudson {Richard L. Hudson Dblpeaxghjh}
+Register Allocation for Software Pipelined Loops | B. Ramakrishna Rau {B. Ramakrishna Rau Dblpidxfjjg}; Meng Lee {Meng Lee Dblpjbxbajca}; Parthasarathy P. Tirumalai {Parthasarathy P. Tirumalai Dblpiaxcbhi}; Michael S. Schlansker {Michael S. Schlansker Dblpaaxiifh}
+Probalistic Register Allocation | Todd A. Proebsting {Todd A. Proebsting Dblppxtaproebsting}; Charles N. Fischer {Charles N. Fischer Dblpfxcnfischer}
+Rematerialization | Preston Briggs {Preston Briggs Dblpbcxfdbc}; Keith D. Cooper {Keith D. Cooper Dblpcxkeithdcooper}; Linda Torczon {Linda Torczon Dblptxlindatorczon}
+Avoiding Unconditional Jumps by Code Replication | Frank Mueller {Frank Mueller Dblpegxcjddyb}; David B. Whalley {David B. Whalley Dblpidxgjcc}
+Simple and Efficient BURS Table Generation | Todd A. Proebsting {Todd A. Proebsting Dblppxtaproebsting}
+Eliminating Branches using a Superoptimizer and the GNU C Compiler | Torbjörn Granlund {Torbjörn Granlund Dblphjxceij}; Richard Kenner {Richard Kenner Dblpcbxfjdh}

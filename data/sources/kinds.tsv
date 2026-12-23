@@ -1,0 +1,16 @@
+# Records that are not research papers of PLDI. Read by tools/import_dblp.py. Everything not listed here is a paper.
+# keynote, invited: talks printed in the proceedings.
+# key, kind, year, pages, title
+conf/pldi/Appel04	invited	2004	170	Social processes and proofs of theorems and programs, revisited.
+conf/pldi/Herlihy05	invited	2005	280	The transactional manifesto: software engineering and non-blocking synchronization.
+conf/pldi/Eggers10	invited	2010	98	2010 Athena lecture.
+conf/pldi/Larus13	keynote	2013	1-2	Look up!: your future is in the cloud.
+conf/pldi/Schneider13	keynote	2013	139-140	Programming languages in security: keynote.
+conf/pldi/Palem14	keynote	2014	1	What exactly is inexact computation good for?
+conf/pldi/StorkNSMFMA14	journal	2014	26	Æminium: a permission based concurrent-by-default programming language approach.
+conf/pldi/JagannathanPVPL14	journal	2014	27	Atomicity refinement for verified compilation.
+conf/pldi/AlglaveMT14	journal	2014	40	Herding cats: modelling, simulation, testing, and data-mining for weak memory.
+conf/pldi/AungHJR14	journal	2014	167	Specialization slicing.
+conf/pldi/Hoare14	keynote	2014	168	Laws of concurrent programming.
+conf/pldi/Misra14	keynote	2014	395	A personal perspective on concurrency.
+conf/pldi/Appel15	journal	2015	153	Verification of a cryptographic primitive: SHA-256 (abstract).

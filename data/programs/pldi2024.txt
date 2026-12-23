@@ -1,0 +1,151 @@
+# PLDI 2024
+# source: https://dblp.org/db/journals/pacmpl/pacmpl8 (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://pldi24.sigplan.org/track/pldi-2024-papers (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 88 papers of the proceedings placed in their sessions, 32 talks only in the programme, 1 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   The site names no chair for the sessions Managed Languages and Synthesis.
+Symbolic Execution for Quantum Error Correction Programs | Wang Fang {Wang Fang Dblpeaaxhgdgyb}; Mingsheng Ying {Mingsheng Ying Dblpbdxgfcf}
+@session Keynotes | 
+@keynote The Future of Fast Code: Giving Hardware What It Wants | Jonathan Ragan-Kelley {Jonathan Ragan-Kelley Dblpajxbaaa}
+@keynote AI-Assisted Programming Today and Tomorrow | Nadia Polikarpova {Nadia Polikarpova Dblpbdxheij}
+@keynote Much Still to Do in Compiler Verification (A Perspective from the CakeML Project) | Magnus O. Myreen {Magnus O. Myreen Dblpjcxcjff}
+@session Probabilistic Programming | Jeremy G. Siek {Jeremy G. Siek Dblphixgcbc}
+Bit Blasting Probabilistic Programs | Poorva Garg {Poorva Garg Dblpcchxiadh}; Steven Holtzen {Steven Holtzen Dblpbjaxifac}; Guy Van den Broeck {Guy Van den Broeck Dblpjgxhfcb}; Todd D. Millstein {Todd D. Millstein Dblpjdxeghj}
+Compiling Probabilistic Programs for Variable Elimination with Information Flow | Jianlin Li {Jianlin Li Dblpbgxdihi}; Eric Wang {Eric Wang Dblpacxfiih}; Yizhou Zhang {Yizhou Zhang Dblpbcaxcheayb}
+Equivalence and Similarity Refutation for Probabilistic Programs | Krishnendu Chatterjee {Krishnendu Chatterjee Dblpjcxfgac}; Ehsan Kafshdar Goharshady {Ehsan Kafshdar Goharshady Dblpcdgxfaah}; Petr Novotný {Petr Novotný Dblpjbxbajgb}; Ðorde Zikelic {Ðorde Zikelic Dblpbfaxijgi}
+GenSQL: A Probabilistic Programming System for Querying Generative Models of Database Tables | Mathieu Huot {Mathieu Huot Dblpcdexijec}; Matin Ghavami {Matin Ghavami Dblpdafxeehd}; Alexander K. Lew {Alexander K. Lew Dblpcecxefda}; Ulrich Schaechtle {Ulrich Schaechtle Dblpbddxbjjd}; Cameron E. Freer {Cameron E. Freer Dblpccxhccj}; Zane Shelby {Zane Shelby Dblpdiaxgcij}; Martin C. Rinard {Martin C. Rinard Dblprxmartincrinard}; Feras A. Saad {Feras A. Saad Dblpbifxbbcc}; Vikash K. Mansinghka {Vikash K. Mansinghka Dblpcdxbhdb}
+Probabilistic Programming with Programmable Variational Inference | McCoy R. Becker {McCoy R. Becker Dblpdiaxgeai}; Alexander K. Lew {Alexander K. Lew Dblpcecxefda}; Xiaoyan Wang {Xiaoyan Wang Dblpehxfdfi}; Matin Ghavami {Matin Ghavami Dblpdafxeehd}; Mathieu Huot {Mathieu Huot Dblpcdexijec}; Martin C. Rinard {Martin C. Rinard Dblprxmartincrinard}; Vikash K. Mansinghka {Vikash K. Mansinghka Dblpcdxbhdb}
+@session Quantum | Robert Rand {Robert Rand Dblpffxbadfj}
+Compilation of Qubit Circuits to Optimized Qutrit Circuits | Ritvik Sharma {Ritvik Sharma Dblpcidxaajh}; Sara Achour {Sara Achour Dblpbfcxfief}
+Qubit Recycling Revisited | Hanru Jiang {Hanru Jiang Dblpcchxifad}
+The T-Complexity Costs of Error Correction for Control Flow in Quantum Computation | Charles Yuan {Charles Yuan Dblpdadxbbac}; Michael Carbin {Michael Carbin Dblpahxdbbj}
+Compiling Conditional Quantum Gates without Using Helper Qubits | Keli Huang {Keli Huang Dblpcaexjibi}; Jens Palsberg {Jens Palsberg Dblppxjpalsberg}
+An Algebraic Language for Specifying Quantum Networks | Anita Buckley {Anita Buckley Dblpdfexjihh}; Pavel Chuprikov {Pavel Chuprikov Dblpbghxecih}; Rodrigo Otoni {Rodrigo Otoni Dblpcaixhhbe}; Robert Soulé {Robert Soulé Dblpejxgici}; Robert Rand {Robert Rand Dblpffxbadfj}; Patrick Eugster {Patrick Eugster Dblpbexeeed}
+@session Parsing and Compiling and Transforming | Stephen Kell {Stephen Kell Dblpaexeia}
+Daedalus: Safer Document Parsing | Iavor S. Diatchki {Iavor S. Diatchki Dblpcfxecea}; Mike Dodds {Mike Dodds Dblphhxggf}; Harrison Goldstein {Harrison Goldstein Dblpcagxgcje}; Bill Harris {Bill Harris Dblpdaxcide}; David A. Holland {David A. Holland Dblpdixceci}; Benoît Razet {Benoît Razet Dblpeaxgcjh}; Cole Schlesinger {Cole Schlesinger Dblpdbxbaaci}; Simon Winwood {Simon Winwood Dblphdxgai}
+SpEQ: Translation of Sparse Codes using Equivalences | Avery Laird {Avery Laird Dblpcbixffei}; Bangtian Liu {Bangtian Liu Dblpbgfxefeg}; Nikolaj S. Bjørner {Nikolaj S. Bjørner Dblpfbxjbc}; Maryam Mehri Dehnavi {Maryam Mehri Dehnavi Dblpbdcxiijb}
+Compiling with Abstract Interpretation | Dorian Lesbre {Dorian Lesbre Dblpdiaxjjcg}; Matthieu Lemerre {Matthieu Lemerre Dblpigxgdg}
+Don't Write, but Return: Replacing Output Parameters with Algebraic Data Types in C-to-Rust Translation | Jaemin Hong {Jaemin Hong Dblpcbfxgabb}; Sukyoung Ryu {Sukyoung Ryu Dblpadxchga}
+@journal Choral: Object-oriented Choreographic Programming | Saverio Giallorenzo {Saverio Giallorenzo Dblpbegxcahi}; Fabrizio Montesi {Fabrizio Montesi Dblpgfxdgad}; Marco Peressotti {Marco Peressotti Dblpbdgxgbfj}
+@session Pot Pourri 1 | Steve Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}
+Static Posterior Inference of Bayesian Probabilistic Programming via Polynomial Solving | Peixin Wang {Peixin Wang Dblpcdgxejje}; Tengshun Yang {Tengshun Yang Dblpdahxdjhe}; Hongfei Fu {Hongfei Fu Dblpbjxhbcd}; Guanyan Li {Guanyan Li Dblpdbfxegic}; C.-H. Luke Ong {C.-H. Luke Ong Dblpoxchlukeong}
+Consolidating Smart Contracts with Behavioral Contracts | Guannan Wei {Guannan Wei Dblpbfexdijjyb}; Danning Xie {Danning Xie Dblpdabxhjfi}; Wuqi Zhang {Wuqi Zhang Dblpcjfxifif}; Yongwei Yuan {Yongwei Yuan Dblpdegxhiic}; Zhuo Zhang {Zhuo Zhang Dblpbgxbcdeyc}
+NetBlocks: Staging Layouts for High-Performance Custom Host Network Stacks | Ajay Brahmakshatriya {Ajay Brahmakshatriya Dblpbjexhafb}; Christopher Rinard {Christopher Rinard Dblpdgixcfab}; Manya Ghobadi {Manya Ghobadi Dblpdhxbhae}; Saman P. Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}
+KATch: A Fast Symbolic Verifier for NetKAT | Mark Moeller {Mark Moeller Dblpdfbxdaec}; Jules Jacobs {Jules Jacobs Dblpcidxdeca}; Olivier Savary Bélanger {Olivier Savary Bélanger Dblpbgbxfieg}; David Darais {David Darais Dblpbaxigfg}; Cole Schlesinger {Cole Schlesinger Dblpdbxbaaci}; Steffen Smolka {Steffen Smolka Dblpbgexfiii}; Nate Foster {Nate Foster Dblpbfxdcfd}; Alexandra Silva {Alexandra Silva Dblpjcxbdhiyb}
+@session Formal Verification 1 | Jeehoon Kang {Jeehoon Kang Dblpbdaxjagf}
+Towards Trustworthy Automated Program Verifiers: Formally Validating Translations into an Intermediate Verification Language | Gaurav Parthasarathy {Gaurav Parthasarathy Dblpcffxhcbf}; Thibault Dardinier {Thibault Dardinier Dblpcccxdgbe}; Benjamin Bonneau {Benjamin Bonneau Dblpdgcxficg}; Peter Müller {Peter Müller Dblpmxpmullerb}; Alexander J. Summers {Alexander J. Summers Dblphgxfbga}
+Verified Extraction from Coq to OCaml | Yannick Forster {Yannick Forster Dblpbiixfgicyc}; Matthieu Sozeau {Matthieu Sozeau Dblpedxcaci}; Nicolas Tabareau {Nicolas Tabareau Dblpfgxdcif}
+Verification under Intel-x86 with Persistency | Parosh Aziz Abdulla {Parosh Aziz Abdulla Dblpaxpaabdulla}; Mohamed Faouzi Atig {Mohamed Faouzi Atig Dblpecxeaci}; Ahmed Bouajjani {Ahmed Bouajjani Dblpbxahmedbouajjani}; K. Narayan Kumar {K. Narayan Kumar Dblpfexcad}; Prakash Saivasan {Prakash Saivasan Dblpgcxbbegj}
+RefinedRust: A Type System for High-Assurance Verification of Rust Programs | Lennard Gäher {Lennard Gäher Dblpcjfxdebg}; Michael Sammler {Michael Sammler Dblpceixbgbd}; Ralf Jung {Ralf Jung Dblpfexeeidyc}; Robbert Krebbers {Robbert Krebbers Dblpjgxifhg}; Derek Dreyer {Derek Dreyer Dblpdxderekdreyer}
+Hyperblock Scheduling for Verified High-Level Synthesis | Yann Herklotz {Yann Herklotz Dblpcfjxdfje}; John Wickerson {John Wickerson Dblpcbxhjbf}
+@session Types and Effects | Yizhou Zhang {Yizhou Zhang Dblpbcaxcheayb}
+Space-Efficient Polymorphic Gradual Typing, Mostly Parametric | Atsushi Igarashi {Atsushi Igarashi Dblpdexfij}; Shota Ozaki {Shota Ozaki Dblpdiaxjhjc}; Taro Sekiyama {Taro Sekiyama Dblpbffxibch}; Yudai Tanabe {Yudai Tanabe Dblpcbexiehd}
+Associated Effects: Flexible Abstractions for Effectful Programming | Matthew Lutze {Matthew Lutze Dblpdbcxjicd}; Magnus Madsen {Magnus Madsen Dblpedxbaaic}
+Decidable Subtyping of Existential Types for Julia | Julia Belyakova {Julia Belyakova Dblpbifxhjgb}; Benjamin Chung {Benjamin Chung Dblpbeixdcfg}; Ross Tate {Ross Tate Dblpfgxijd}; Jan Vitek {Jan Vitek Dblpvxjanvitek}
+Numerical Fuzz: A Type System for Rounding Error Analysis | Ariel E. Kellison {Ariel E. Kellison Dblpcdgxcbad}; Justin Hsu {Justin Hsu Dblpdfxbajge}
+Stream Types | Joseph W. Cutler {Joseph W. Cutler Dblpcgixfhih}; Christopher Watson {Christopher Watson Dblpeixedaf}; Emeka Nkurumeh {Emeka Nkurumeh Dblpdiaxjhje}; Phillip Hilliard {Phillip Hilliard Dblpcjfxddde}; Harrison Goldstein {Harrison Goldstein Dblpcagxgcje}; Caleb Stanford {Caleb Stanford Dblpcacxjjif}; Benjamin C. Pierce {Benjamin C. Pierce Dblppxbenjamincpierce}
+@session Security and Cryptography | Klaus von Gleissenthall {Klaus von Gleissenthall Dblpigxbacgf}
+A Tensor Compiler with Automatic Data Packing for Simple and Efficient Fully Homomorphic Encryption | Aleksandar Krastev {Aleksandar Krastev Dblpbfdxbehc}; Nikola Samardzic {Nikola Samardzic Dblpchaxdjhe}; Simon Langowski {Simon Langowski Dblpcdfxgibc}; Srinivas Devadas {Srinivas Devadas Dblpbexdjhd}; Daniel Sánchez {Daniel Sánchez Dblpghxcadayd}
+Quantitative Robustness for Vulnerability Assessment | Guillaume Girol {Guillaume Girol Dblpchcxhbfe}; Guilhem Lacombe {Guilhem Lacombe Dblpciexibcj}; Sébastien Bardin {Sébastien Bardin Dblpbxsebastienbardin}
+Quest Complete: The Holy Grail of Gradual Security | Tianyu Chen {Tianyu Chen Dblpidxbabegybi}; Jeremy G. Siek {Jeremy G. Siek Dblphixgcbc}
+Foundational Integration Verification of a Cryptographic Server | Andres Erbsen {Andres Erbsen Dblpcccxecce}; Jade Philipoom {Jade Philipoom Dblpbfixfiba}; Dustin Jamner {Dustin Jamner Dblpcafxhbha}; Ashley Lin {Ashley Lin Dblpdiaxjhee}; Samuel Gruetter {Samuel Gruetter Dblpbhhxiafa}; Clément Pit-Claudel {Clément Pit-Claudel Dblpbffxibee}; Adam Chlipala {Adam Chlipala Dblpfcxhjg}
+@session Bugs | V. Krishna Nandivada {V. Krishna Nandivada Dblpcaxddbf}
+Refined Input, Degraded Output: The Counterintuitive World of Compiler Behavior | Theodoros Theodoridis {Theodoros Theodoridis Dblpjcxeadj}; Zhendong Su {Zhendong Su Dblpsxzhendongsu}
+Compatible Branch Coverage Driven Symbolic Execution for Efficient Bug Finding | Qiuping Yi {Qiuping Yi Dblpgixbafgg}; Yifan Yu {Yifan Yu Dblpghxdbfa}; Guowei Yang {Guowei Yang Dblpedxddggyb}
+Diffy: Data-Driven Bug Finding for Configurations | Siva Kesava Reddy Kakarla {Siva Kesava Reddy Kakarla Dblpcbdxaidb}; Francis Y. Yan {Francis Y. Yan Dblpccdxaied}; Ryan Beckett {Ryan Beckett Dblpbgbxgaeb}
+Boosting Compiler Testing by Injecting Real-World Code | Shaohua Li {Shaohua Li Dblpidxbjcgyc}; Theodoros Theodoridis {Theodoros Theodoridis Dblpjcxeadj}; Zhendong Su {Zhendong Su Dblpsxzhendongsu}
+@session Fast Linear Algebra | Zachary Tatlock {Zachary Tatlock Dblpcexciii}
+A Verified Compiler for a Functional Tensor Language | Amanda Liu {Amanda Liu Dblpdaaxbbbd}; Gilbert Bernstein {Gilbert Louis Bernstein Dblpbdcxdjah}; Adam Chlipala {Adam Chlipala Dblpfcxhjg}; Jonathan Ragan-Kelley {Jonathan Ragan-Kelley Dblpajxbaaa}
+Compilation of Modular and General Sparse Workspaces | Genghan Zhang {Genghan Zhang Dblpdcjxdhcf}; Olivia Hsu {Olivia Hsu Dblpcjixdffh}; Fredrik Kjolstad {Fredrik Kjolstad Dblpgaxjgfg}
+Descend: A Safe GPU Systems Programming Language | Bastian Köpcke {Bastian Köpcke Dblpbfaxfied}; Sergei Gorlatch {Sergei Gorlatch Dblpiexfccd}; Michel Steuwer {Michel Steuwer Dblpdfxbabab}
+@journal (De/Re)-Composition of Data-Parallel Computations via Multi-Dimensional Homomorphisms | Ari Rasch {Ari Rasch Dblpcaexhbaf}
+@session Formally Verified | Peter Müller {Peter Müller Dblpmxpmullerb}
+The Functional Essence of Imperative Binary Search Trees | Anton Lorenzen {Anton Lorenzen Dblpchaxgaeg}; Daan Leijen {Daan Leijen Dblplxdaanleijen}; Wouter Swierstra {Wouter Swierstra Dblpjgxdegj}; Sam Lindley {Sam Lindley Dblpjhxejeg}
+Quiver: Guided Abductive Inference of Separation Logic Specifications in Coq | Simon Spies {Simon Spies Dblpcdcxfchh}; Lennard Gäher {Lennard Gäher Dblpcjfxdebg}; Michael Sammler {Michael Sammler Dblpceixbgbd}; Derek Dreyer {Derek Dreyer Dblpdxderekdreyer}
+Maximum Consensus Floating Point Solutions for Infeasible Low-Dimensional Linear Programs with Convex Hull as the Intermediate Representation | Mridul Aanjaneya {Mridul Aanjaneya Dblpibxfdfj}; Santosh Nagarakatte {Santosh Nagarakatte Dblpfhxbhdf}
+Live Verification in an Interactive Proof Assistant | Samuel Gruetter {Samuel Gruetter Dblpbhhxiafa}; Viktor Fukala {Viktor Fukala Dblpdiaxjhde}; Adam Chlipala {Adam Chlipala Dblpfcxhjg}
+Predictable Verification using Intrinsic Definitions | Adithya Murali {Adithya Murali Dblpcdexifdi}; Cody Rivera {Cody Rivera Dblpcfixdbed}; P. Madhusudan {P. Madhusudan Dblpmxpmadhusudan}
+@session Managed Languages | 
+Linear Matching of JavaScript Regular Expressions | Aurèle Barrière {Aurèle Barrière Dblpccaxecjb}; Clément Pit-Claudel {Clément Pit-Claudel Dblpbffxibee}
+RichWasm: Bringing Safe, Fine-Grained, Shared-Memory Interoperability Down to WebAssembly | Michael Fitzgibbons {Michael Fitzgibbons Dblpdghxabdj}; Zoe Paraskevopoulou {Zoe Paraskevopoulou Dblpbghxbfjj}; Noble Mushtak {Noble Mushtak Dblpdbexgeaj}; Michelle Thalakottur {Michelle Thalakottur Dblpdfbxgggj}; Jose Sulaiman Manzur {Jose Sulaiman Manzur Dblpdiaxjghf}; Amal Ahmed {Amal Ahmed Dblpaxamalahmed}
+Bringing the WebAssembly Standard up to Speed with SpecTec | Dongjun Youn {Dongjun Youn Dblpcifxehgj}; Wonho Shin {Wonho Shin Dblpdbbxijbh}; Jaehyun Lee {Jaehyun Lee Dblpbjdxicgg}; Sukyoung Ryu {Sukyoung Ryu Dblpadxchga}; Joachim Breitner {Joachim Breitner Dblpiaxjich}; Philippa Gardner {Philippa Gardner Dblpgxphilippagardner}; Sam Lindley {Sam Lindley Dblpjhxejeg}; Matija Pretnar {Matija Pretnar Dblpcbxejh}; Xiaojia Rao {Xiaojia Rao Dblpdafxjage}; Conrad Watt {Conrad Watt Dblpbgfxciab}; Andreas Rossberg {Andreas Rossberg Dblpjaxdecf}
+Optimistic Stack Allocation and Dynamic Heapification for Managed Runtimes | Aditya Anand {Aditya Anand Dblpceixibjdyc}; Solai Adithya {Solai Adithya Dblpdiaxjibi}; Swapnil Rustagi {Swapnil Rustagi Dblpdibxaccd}; Priyam Seth {Priyam Seth Dblpdibxaagg}; Vijay Sundaresan {Vijay Sundaresan Dblpfbxcjfj}; Daryl Maier {Daryl Maier Dblpbbxecca}; V. Krishna Nandivada {V. Krishna Nandivada Dblpcaxddbf}; Manas Thakur {Manas Thakur Dblpcdfxjgha}
+Concurrent Immediate Reference Counting | Jaehwang Jung {Jaehwang Jung Dblpbijxfghe}; Jeonghyeon Kim {Jeonghyeon Kim Dblpdagxefee}; Matthew J. Parkinson {Matthew J. Parkinson Dblpbjxfeed}; Jeehoon Kang {Jeehoon Kang Dblpbdaxjagf}
+@session Grammars and Code and Formalisms | Nadia Polikarpova {Nadia Polikarpova Dblpbdxheij}
+Equivalence by Canonicalization for Synthesis-Backed Refactoring | Justin Lubin {Justin Lubin Dblpcccxfiif}; Jeremy Ferguson {Jeremy Ferguson Dblpdibxaahb}; Kevin Ye {Kevin Ye Dblpdiaxjidf}; Jacob Yim {Jacob Yim Dblpdfjxigde}; Sarah E. Chasins {Sarah E. Chasins Dblphgxbadcc}
+PL4XGL: A Programming Language Approach to Explainable Graph Learning | Minseok Jeon {Minseok Jeon Dblpcahxgffh}; Jihyeok Park {Jihyeok Park Dblpbeexecec}; Hakjoo Oh {Hakjoo Oh Dblpbdxhfdh}
+Syntactic Code Search with Sequence-to-Tree Matching: Supporting Syntactic Search with Incomplete Code Fragments | Gabriel Matute {Gabriel Matute Dblpcgexcgea}; Wode Ni {Wode Ni Dblpcgbxhgfe}; Titus Barik {Titus Barik Dblpbccxgddh}; Alvin Cheung {Alvin Cheung Dblpbgxejbf}; Sarah E. Chasins {Sarah E. Chasins Dblphgxbadcc}
+V-Star: Learning Visibly Pushdown Grammars from Program Inputs | Xiaodong Jia {Xiaodong Jia Dblpfixjbibye}; Gang Tan {Gang Tan Dblpjbxgcag}
+Hashing Modulo Context-Sensitive 𝛼-Equivalence | Lasse Blaauwbroek {Lasse Blaauwbroek Dblpcgbxdchf}; Miroslav Olsák {Miroslav Olsák Dblpbjcxbige}; Herman Geuvers {Herman Geuvers Dblpehxccfb}
+@session Formal Verification 2 | Clément Pit-Claudel {Clément Pit-Claudel Dblpbffxibee}
+Mechanised Hypersafety Proofs about Structured Data | Vladimir Gladshtein {Vladimir Gladshtein Dblpdhcxdfcg}; Qiyuan Zhao {Qiyuan Zhao Dblpcibxjcbj}; Willow Ahrens {Willow Ahrens Dblpdcjxfejh}; Saman P. Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}; Ilya Sergey {Ilya Sergey Dblphhxjhha}
+Hyper Hoare Logic: (Dis-)Proving Program Hyperproperties | Thibault Dardinier {Thibault Dardinier Dblpcccxdgbe}; Peter Müller {Peter Müller Dblpmxpmullerb}
+A HAT Trick: Automatically Verifying Representation Invariants using Symbolic Finite Automata | Zhe Zhou {Zhe Zhou Dblpdexgfad}; Qianchuan Ye {Qianchuan Ye Dblpcdcxfcei}; Benjamin Delaware {Benjamin Delaware Dblpaixdehi}; Suresh Jagannathan {Suresh Jagannathan Dblpjxsjagannathan}
+@session SIGPLAN + TOPLAS | Qirun Zhang {Qirun Zhang Dblpbixifcd}
+@talk CQS: A Formally-Verified Framework for Fair and Abortable Synchronization | Nikita Koval {Nikita Koval Dblpcdfxcfgd}; Dmitry Khalanskiy {Dmitry Khalanskiy Dblpdahxdbdi}; Dan Alistarh {Dan Alistarh Dblpdgxdcfb}
+@talk Program Reconditioning: Avoiding Undefined Behaviour When Finding and Reducing Compiler Bugs | Bastien Lecoeur {Bastien Lecoeur Dblpdfexbece}; Hasan Mohsin {Hasan Mohsin Dblpcjexbihh}; Alastair F. Donaldson {Alastair F. Donaldson Dblpbbxfjdd}
+@journal CFLOBDDs: Context-Free-Language Ordered Binary Decision Diagrams | Meghana Aparna Sistla {Meghana Aparna Sistla Dblpcehxbdjb}; Swarat Chaudhuri {Swarat Chaudhuri Dblpdhxgbaa}; Thomas W. Reps {Thomas W. Reps Dblprxtwreps}
+@session Solvers for Fun and Profit | Santosh Nagarakatte {Santosh Nagarakatte Dblpfhxbhdf}
+SuperStack: Superoptimization of Stack-Bytecode via Greedy, Constraint-Based, and SAT Techniques | Elvira Albert {Elvira Albert Dblpaxelviraalbert}; Maria Garcia de la Banda {Maria Garcia de la Banda Dblpbxmariajgarciadelabanda}; Alejandro Hernández-Cerezo {Alejandro Hernández-Cerezo Dblpdbhxedci}; Alexey Ignatiev {Alexey Ignatiev Dblpcgxjhcj}; Albert Rubio {Albert Rubio Dblpcjxggie}; Peter J. Stuckey {Peter J. Stuckey Dblpsxpeterjstuckey}
+Inductive Approach to Spacer | Takeshi Tsukada {Takeshi Tsukada Dblpjhxhbic}; Hiroshi Unno {Hiroshi Unno Dblpcexgafi}
+SMT Theory Arbitrage: Approximating Unbounded Constraints using Bounded Theories | Benjamin Mikek {Benjamin Mikek Dblpddhxjhdj}; Qirun Zhang {Qirun Zhang Dblpbixifcd}
+@session Synthesis | 
+From Batch to Stream: Automatic Generation of Online Algorithms | Ziteng Wang {Ziteng Wang Dblpfcxbahccyb}; Shankara Pailoor {Shankara Pailoor Dblpccexjdih}; Aaryan Prakash {Aaryan Prakash Dblpchgxhfgg}; Yuepeng Wang {Yuepeng Wang Dblpbddxdiee}; Isil Dillig {Isil Dillig Dblpifxdgii}
+Superfusion: Eliminating Intermediate Data Structures via Inductive Synthesis | Ruyi Ji {Ruyi Ji Dblpcbdxicie}; Yuwei Zhao {Yuwei Zhao Dblpbcaxbbec}; Nadia Polikarpova {Nadia Polikarpova Dblpbdxheij}; Yingfei Xiong {Yingfei Xiong Dblpicxcghd}; Zhenjiang Hu {Zhenjiang Hu Dblpcexfbjjyc}
+Recursive Program Synthesis using Paramorphisms | Qiantan Hong {Qiantan Hong Dblpdiaxjibb}; Alex Aiken {Alex Aiken Dblpaxaaiken}
+Reward-Guided Synthesis of Intelligent Agents with Control Structures | Guofeng Cui {Guofeng Cui Dblpcbixbbgd}; Yuning Wang {Yuning Wang Dblpbdcxiace}; Wenjie Qiu {Wenjie Qiu Dblpbcaxbbfbyc}; He Zhu {He Zhu Dblpfjxciacyb}
+@journal Decomposition-based Synthesis for Applying Divide-and-Conquer-like Algorithmic Paradigms | Ruyi Ji {Ruyi Ji Dblpcbdxicie}; Yuwei Zhao {Yuwei Zhao Dblpbcaxbbec}; Yingfei Xiong {Yingfei Xiong Dblpicxcghd}; Di Wang {Di Wang Dblpbixfebaybh}; Lu Zhang {Lu Zhang Dblpzxluzhangb}; Zhenjiang Hu {Zhenjiang Hu Dblpcexfbjjyc}
+@session Concurrent and Distributed | Suresh Jagannathan {Suresh Jagannathan Dblpjxsjagannathan}
+A Lightweight Polyglot Code Transformation Language | Ameya Ketkar {Ameya Ketkar Dblpcahxgffe}; Daniel Ramos {Daniel Ramos Dblpbfxbdgh}; Lazaro Clapp {Lazaro Clapp Dblpbgfxjgde}; Raj Barik {Raj Barik Dblpicxdcie}; Murali Krishna Ramanathan {Murali Krishna Ramanathan Dblphfxfeb}
+SPORE: Combining Symmetry and Partial Order Reduction | Michalis Kokologiannakis {Michalis Kokologiannakis Dblpcaexdhag}; Iason Marmanis {Iason Marmanis Dblpdbdxacja}; Viktor Vafeiadis {Viktor Vafeiadis Dblpgjxbfej}
+IsoPredict: Dynamic Predictive Analysis for Detecting Unserializable Behaviors in Weakly Isolated Data Store Applications | Chujun Geng {Chujun Geng Dblpdhfxajjc}; Spyros Blanas {Spyros Blanas Dblpgfxfddi}; Michael D. Bond {Michael D. Bond Dblpdgxcefd}; Yang Wang {Yang Wang Dblpwxyangwangj}
+LiDO: Linearizable Byzantine Distributed Objects with Refinement-Based Liveness Proofs | Longfei Qiu {Longfei Qiu Dblpbjcxebda}; Yoonseung Kim {Yoonseung Kim Dblpbhdxjefd}; Ji-Yong Shin {Ji-Yong Shin Dblpahxhagd}; Jieung Kim {Jieung Kim Dblpgexbaehf}; Wolf Honoré {Wolf Honoré Dblpcdaxhihj}; Zhong Shao {Zhong Shao Dblpdjjxajefyb}
+A Family of Fast and Memory Efficient Lock- and Wait-Free Reclamation | Ruslan Nikolaev {Ruslan Nikolaev Dblpjixjhchyb}; Binoy Ravindran {Binoy Ravindran Dblpgbxcjif}
+@session Program Analysis 1 | Jens Palsberg {Jens Palsberg Dblppxjpalsberg}
+Efficient Static Vulnerability Analysis for JavaScript with Multiversion Dependency Graphs | Mafalda Ferreira {Mafalda Ferreira Dblpdbdxeijf}; Miguel Monteiro {Miguel Monteiro Dblpccdxgaef}; Tiago Brito {Tiago Brito Dblpbiixfgfi}; Miguel E. Coimbra {Miguel E. Coimbra Dblpbdexcjfd}; Nuno Santos {Nuno Santos Dblpahxjghyb}; Limin Jia {Limin Jia Dblpijxbgbyb}; José Fragoso Santos {José Fragoso Santos Dblpbcbxfffc}
+Floating-Point TVPI Abstract Domain | Joao Rivera {Joao Rivera Dblpcihxhdeb}; Franz Franchetti {Franz Franchetti Dblpfdxgeff}; Markus Püschel {Markus Püschel Dblpdhxgdff}
+Reducing Static Analysis Unsoundness with Approximate Interpretation | Mathias Rud Laursen {Mathias Rud Laursen Dblpdiaxjhfc}; Wenyuan Xu {Wenyuan Xu Dblpbaxdihiyh}; Anders Møller {Anders Møller Dblpffxghdj}
+Falcon: A Scalable Analytical Cache Model | Arjun Pitchanathan {Arjun Pitchanathan Dblpciaxejgf}; Kunwar Grover {Kunwar Grover Dblpdfcxbcih}; Tobias Grosser {Tobias Grosser Dblpjbxjcdb}
+@journal Interactive Abstract Interpretation with Demanded Summarization | Benno Stein {Benno Stein Dblpgjxeiagyc}; Bor-Yuh Evan Chang {Bor-Yuh Evan Chang Dblpgixgacj}; Manu Sridharan {Manu Sridharan Dblpidxcffj}
+@session Pot Pourri 2 | Caleb Stanford {Caleb Stanford Dblpcacxjjif}
+Falcon: A Fused Approach to Path-Sensitive Sparse Data Dependence Analysis | Peisen Yao {Peisen Yao Dblpcgjxibea}; Jinguo Zhou {Jinguo Zhou Dblpfhxjgfg}; Xiao Xiao {Xiao Xiao Dblpijxgceiyd}; Qingkai Shi {Qingkai Shi Dblpbefxdjed}; Rongxin Wu {Rongxin Wu Dblpjcxjbac}; Charles Zhang {Charles Zhang Dblpfbxhaaiyb}
+A Proof Recipe for Linearizability in Relaxed Memory Separation Logic | Sunho Park {Sunho Park Dblphexgicf}; Jaewoo Kim {Jaewoo Kim Dblpjgxggfh}; Ike Mulder {Ike Mulder Dblpdcbxfhjh}; Jaehwang Jung {Jaehwang Jung Dblpbijxfghe}; Janggun Lee {Janggun Lee Dblpdeixejia}; Robbert Krebbers {Robbert Krebbers Dblpjgxifhg}; Jeehoon Kang {Jeehoon Kang Dblpbdaxjagf}
+Compositional Semantics for Shared-Variable Concurrency | Mikhail Svyatlovskiy {Mikhail Svyatlovskiy Dblpddaxedhj}; Shai Mermelstein {Shai Mermelstein Dblpdiaxjijj}; Ori Lahav {Ori Lahav Dblpiexhefi}
+Input-Relational Verification of Deep Neural Networks | Debangshu Banerjee {Debangshu Banerjee Dblpcgixghfgyb}; Changming Xu {Changming Xu Dblpcjxhiacyb}; Gagandeep Singh {Gagandeep Singh Dblpgexdhehyb}
+Automated Verification of Fundamental Algebraic Laws | George Zakhour {George Zakhour Dblpdfexbegb}; Pascal Weisenburger {Pascal Weisenburger Dblpbiixbjef}; Guido Salvaneschi {Guido Salvaneschi Dblpbexhjbf}
+@session Close to the Hardware | Steve Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}
+Allo: A Programming Model for Composable Accelerator Design | Hongzheng Chen {Hongzheng Chen Dblpcdgxggdb}; Niansong Zhang {Niansong Zhang Dblpccjxaeij}; Shaojie Xiang {Shaojie Xiang Dblpcbexjibb}; Zhichen Zeng {Zhichen Zeng Dblpdefxggdcyc}; Mengjia Dai {Mengjia Dai Dblpdhfxbdde}; Zhiru Zhang {Zhiru Zhang Dblpibxecch}
+VESTA: Power Modeling with Language Runtime Events | Joseph Raskind {Joseph Raskind Dblpdibxaaha}; Timur Babakol {Timur Babakol Dblpchixaeei}; Khaled Mahmoud {Khaled Mahmoud Dblpbjgxgead}; Yu David Liu {Yu David Liu Dblpdaxdefg}
+Modular Hardware Design of Pipelined Circuits with Hazards | Minseong Jang {Minseong Jang Dblpddjxagda}; Jungin Rhee {Jungin Rhee Dblpdiaxjjed}; Woojin Lee {Woojin Lee Dblpeixcabeyg}; Shuangshuang Zhao {Shuangshuang Zhao Dblpcbbxddhb}; Jeehoon Kang {Jeehoon Kang Dblpbdaxjagf}
+Jacdac: Service-Based Prototyping of Embedded Systems | Thomas Ball {Thomas Ball Dblpcjgxbfheyb}; Peli de Halleux {Peli de Halleux Dblpdhxdeah}; James Devine {James Devine Dblpbjxcijj}; Steve Hodges {Steve Hodges Dblphxstevehodges}; Michal Moskal {Michal Moskal Dblpcixhcb}
+Wavefront Threading Enables Effective High-Level Synthesis | Blake Pelton {Blake Pelton Dblpcejxffbf}; Adam Sapek {Adam Sapek Dblpcbixcfce}; Ken Eguro {Ken Eguro Dblpggxhig}; Daniel Lo {Daniel Lo Dblpaixhigd}; Alessandro Forin {Alessandro Forin Dblphfxdaih}; Matt Humphrey {Matt Humphrey Dblpbhfxgbfd}; Jinwen Xi {Jinwen Xi Dblpjfxgdhf}; David Cox {David Cox Dblphcxhjg}; Rajas Karandikar {Rajas Karandikar Dblpdhixebif}; Johannes de Fine Licht {Johannes de Fine Licht Dblpcbexhbbi}; Evgeny Babin {Evgeny Babin Dblpdhixfbge}; Adrian M. Caulfield {Adrian M. Caulfield Dblpicxdfdg}; Doug Burger {Doug Burger Dblpbxdougburger}
+@session Program Analysis 2 | Anders Møller {Anders Møller Dblpffxghdj}
+Scaling Type-Based Points-to Analysis with Saturation | Christian Wimmer {Christian Wimmer Dblpfjxfdjf}; Codrut Stancu {Codrut Stancu Dblpbfaxjjfb}; David Kozak {David Kozak Dblpcjcxeidf}; Thomas Würthinger {Thomas Würthinger Dblpgdxfgec}
+Program Analysis for Adaptive Data Analysis | Jiawen Liu {Jiawen Liu Dblpcabxbcfg}; Weihao Qu {Weihao Qu Dblpcbhxjcbh}; Marco Gaboardi {Marco Gaboardi Dblpiexddjg}; Deepak Garg {Deepak Garg Dblpefxghigyb}; Jonathan R. Ullman {Jonathan R. Ullman Dblpbgixihhi}
+Robust Resource Bounds with Static Analysis and Bayesian Inference | Long Pham {Long Pham Dblpadxjfdh}; Feras A. Saad {Feras A. Saad Dblpbifxbbcc}; Jan Hoffmann {Jan Hoffmann Dblphfxecf}
+Context-Free Language Reachability via Skewed Tabulation | Yuxiang Lei {Yuxiang Lei Dblpcejxjjgg}; Camille Bossut {Camille Bossut Dblpdiaxjhci}; Yulei Sui {Yulei Sui Dblpfixbafgh}; Qirun Zhang {Qirun Zhang Dblpbixifcd}
+Static Analysis for Checking the Disambiguation Robustness of Regular Expressions | Konstantinos Mamouras {Konstantinos Mamouras Dblpeixgieg}; Alexis Le Glaunec {Alexis Le Glaunec Dblpdcbxfide}; Wu Angela Li {Angela W. Li Dblpdhbxecfb}; Agnishom Chattopadhyay {Agnishom Chattopadhyay Dblpcejxfeja}
+@session SIGPLAN papers | 
+@journal Two Birds with One Stone: Boosting Code Generation and Code Search via a Generative Adversarial Network | Shangwen Wang {Shangwen Wang Dblpcbjxbgef}; Bo Lin {Bo Lin Dblpjhxddjybb}; Zhensu Sun {Zhensu Sun Dblpcgcxjefj}; Ming Wen {Ming Wen Dblpjjxbbajyb}; Yepang Liu {Yepang Liu Dblpbcfxbice}; Yan Lei {Yan Lei Dblpjexdgajyf}; Xiaoguang Mao {Xiaoguang Mao Dblpibxihcf}
+@session Tutorials | 
+@talk Tutorial: Algorithms and Applications for Provable Repair of Deep Neural Networks | Aditya V. Thakur {Aditya V. Thakur Dblpgixbjef}
+@talk Tutorial: Concurrent Algorithms in Kotlin Coroutines | Nikita Koval {Nikita Koval Dblpcdfxcfgd}
+@talk Tutorial: Democratizing DSL development with the BuildIt Framework | Ajay Brahmakshatriya {Ajay Brahmakshatriya Dblpbjexhafb}; Saman Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}
+@talk Tutorial: Quick and dirty development of static analyses with LiSA | Luca Negrini {Luca Negrini Dblpcggxhhegyb}; Pietro Ferrara {Pietro Ferrara Dblpcgxdfad}
+@talk Tutorial: Static Code Analysis with SootUp | Eric Bodden {Eric Bodden Dblpjexfhee}; Markus Schmidt {Markus Schmidt Dblpdhcxjghj}; Jonas Klauke {Jonas Klauke Dblpchaxgjda}; Kadiray Karakaya {Kadiray Karakaya Dblpciixbagb}; Stefan Schott {Stefan Schott Dblpddhxahia}
+@session Student Research Competition | Chandrakana Nandi {Chandrakana Nandi Dblpbfhxicea}; Rachit Nigam {Rachit Nigam Dblpcaaxfdgc}
+@poster Am I sweeping right? | Pedro Barroso {Pedro Barroso Dblpcgaxgdea}
+@poster A Never-Ending Trace: Catching Goto and Recursive Divergence | Caroline Cronjäger {Caroline Cronjäger Dblpdcgxgeeg}
+@poster AutoSpec: Automating the Refinement of Reinforcement Learning Specifications | Tanmay Ambadkar {Tanmay Ambadkar Dblpddcxgdih}
+@poster Coping with shared mutable state in a typestate-oriented concurrent language | João Mota {João Mota Dblpebxbdi}
+@poster Evaluating PBT Frameworks in OCaml | Nikhil Kamath {Nikhil Kamath Dblpeddxaijd}
+@poster Exceptions in a Message Passing Interpretation of Substructural Logic | Shengchao Yang
+@poster Formally Verified Low-Level C Implementation of Crit-Bit Trees in a Live Verification Tool | Viktor Fukala {Viktor Fukala Dblpdiaxjhde}
+@poster GRust: A Programming Language for Automotive Engineering | Émilie Thomé
+@poster Mechanized semantics for ECMAScript regexes | Noé De Santo {Noé De Santo Dblpdhcxdgcg}
+@poster Monitoring Linearizability in Polynomial Time | Zheng Han Lee
+@poster Neural Abstract Interpretation | Shaurya Gomber {Shaurya Gomber Dblpdhfxbbdh}
+@poster Revealing Optimizations in High-Performance Kernel Libraries: A Program Synthesis Approach to Schedule Reconstruction | Hongzheng Chen {Hongzheng Chen Dblpcdgxggdb}
+@poster Synthesising Programming Languages | Yuxi Ling {Yuxi Ling Dblpddgxiafb}
+@poster VOLPIC: Verifying Lifted Pascal in Coq | Charles Averill {Charles Averill Dblpcjcxjibf}
+@poster Who checks the checkers? Steps towards reliable equivalence checking | Michalis Pardalos {Michalis Pardalos Dblpdccxaddc}
+@poster Parallelism with Flow Data for Distributed Tensor | Songlin Huang {Songlin Huang Dblpceaxccaj}

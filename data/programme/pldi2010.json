@@ -1,0 +1,382 @@
+{
+ "year": 2010,
+ "source": "https://doi.org/10.1145/1806596",
+ "read": "2026-12-23",
+ "note": "The names and chairs of the sessions, in their order, come from the session records of the ACM proceedings. Where one session ends and the next begins was worked out from the titles of the papers. Tutorials: https://www.cs.umd.edu/~mwh/pldi10tutorials/program.html",
+ "sessions": [
+  {
+   "title": "Dynamic analysis",
+   "chairs": [
+    "David Bacon {David F. Bacon Dblpbxdavidfbacon}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An analysis of the dynamic behavior of JavaScript programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Breadcrumbs: efficient context sensitivity for dynamic bug detection analyses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Decoupled lifeguards: enabling path optimizations for dynamic correctness checking tools",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Jinn: synthesizing dynamic bug detectors for foreign language interfaces",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Improving parallelism 1",
+   "chairs": [
+    "David Gay {David Gay Dblpjixdjib}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Safe programmable speculative parallelism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Supporting speculative parallelization in the presence of dynamic data structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cache topology aware computation mapping for multicores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A GPGPU compiler for memory optimization and parallelism management",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited talk",
+   "chairs": [
+    "Ben Zorn {Benjamin G. Zorn Dblpzxbgzorn}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "2010 Athena lecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Verification",
+   "chairs": [
+    "David Walker {David Walker Dblpfdxfhbeyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Safe to the last instruction: automated verification of a type-safe operating system",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bringing extensibility to verified compilers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ur: statically-typed metaprogramming with type-level record computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parameterized verification of transactional memories",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Heap management",
+   "chairs": [
+    "Robert Grimm {Robert Grimm Dblpgxrobertgrimm}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Schism: fragmentation-tolerant real-time garbage collection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Detecting inefficiently-used containers to avoid bloat",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finding low-utility data structures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Singular topics",
+   "chairs": [
+    "Alex Aiken {Alex Aiken Dblpaxaaiken}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Evaluating the accuracy of Java profilers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Green: a framework for supporting energy-conscious programming using controlled approximation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GUESSTIMATE: a programming model for collaborative distributed systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A context-free markup language for semi-structured text",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Printing floating-point numbers quickly and accurately with integers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Managing concurrency 1",
+   "chairs": [
+    "Evelyn Duesterwald {Evelyn Duesterwald Dblpbixfddf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adversarial memory for detecting destructive races",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PACER: proportional detection of data races",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lock elision for read-only critical sections in Java",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Static analysis and synthesis",
+   "chairs": [
+    "Ana Milanova {Ana L. Milanova Dblpcfcxdhje}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Smooth interpretation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The reachability-bound problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resolving and exploiting the k-CFA paradox: illuminating functional vs. object-oriented program analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Complete functional synthesis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Managing concurrency 2",
+   "chairs": [
+    "Ranjit Jhala {Ranjit Jhala Dblpehxecee}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Line-up: a complete and automatic linearizability checker",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MemSAT: checking axiomatic specifications of memory models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DRFX: a simple and efficient memory model for concurrent programming languages",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Improving parallelism 2",
+   "chairs": [
+    "Ras Bodik {Rastislav Bodík Dblpcaxbifi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FlumeJava: easy, efficient data-parallel pipelines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Composing parallel software efficiently with lithe",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bamboo: a data-centric, object-oriented approach to many-core software",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Types",
+   "chairs": [
+    "Jonathan Aldrich {Jonathan Aldrich Dblpghxgidh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Mint: Java multi-stage programming using weak separability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Type-preserving compilation of end-to-end verification of security enforcement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inferable object-oriented typed assembly language",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mixing type checking and symbolic execution",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimization",
+   "chairs": [
+    "Jan Vitek {Jan Vitek Dblpvxjanvitek}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Evaluating iterative optimization across 1000 datasets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Software data spreading: leveraging distributed caches to improve single thread performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Z-rays: divide arrays and conquer speed and flexibility",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Traceable data types for self-adjusting computation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Decision Engines for Software Analysis using Satisfiability Modulo Theories Solvers",
+     "authors": [
+      "Leonardo de Moura {Leonardo de Moura Dblpdxleonardomdemoura}",
+      "Nikolaj Bjørner {Nikolaj S. Bjørner Dblpfbxjbc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Semantics of shared variables and synchronization (memory models)",
+     "authors": [
+      "Sarita V. Adve {Sarita V. Adve Dblpjhxebib}",
+      "Hans-J. Boehm {Hans-Juergen Boehm Dblpedxcddj}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Static and Dynamic Program Analysis using WALA",
+     "authors": [
+      "Manu Sridharan {Manu Sridharan Dblpidxcffj}",
+      "Julian Dolby {Julian Dolby Dblpaixhaci}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Parallelizing Irregular Applications through the Exploitation of Amorphous Data-Parallelism",
+     "authors": [
+      "Keshav Pingali {Keshav Pingali Dblphbxfhdf}",
+      "Milind Kulkarni {Milind Kulkarni Dblpehxbaad}",
+      "Mario Mendez-Lojo {Mario Méndez-Lojo Dblpmxmariomendezlojo}",
+      "Donald Nguyen {Donald Nguyen Dblpeixehab}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbxdavidfbacon": "b/DavidFBacon",
+  "Dblpjixdjib": "98/3981",
+  "Dblpzxbgzorn": "z/BGZorn",
+  "Dblpfdxfhbeyb": "53/5714-1",
+  "Dblpgxrobertgrimm": "g/RobertGrimm",
+  "Dblpaxaaiken": "a/AAiken",
+  "Dblpbixfddf": "18/5335",
+  "Dblpcfcxdhje": "252/3794",
+  "Dblpehxecee": "47/4244",
+  "Dblpcaxbifi": "20/1858",
+  "Dblpghxgidh": "67/6837",
+  "Dblpvxjanvitek": "v/JanVitek",
+  "Dblpdxleonardomdemoura": "d/LeonardoMdeMoura",
+  "Dblpfbxjbc": "51/912",
+  "Dblpjhxebib": "97/4181",
+  "Dblpedxcddj": "43/2339",
+  "Dblpidxcffj": "83/2559",
+  "Dblpaixhaci": "08/7028",
+  "Dblphbxfhdf": "71/5735",
+  "Dblpehxbaad": "47/1003",
+  "Dblpmxmariomendezlojo": "m/MarioMendezLojo",
+  "Dblpeixehab": "48/4701"
+ }
+}

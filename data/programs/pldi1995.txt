@@ -1,0 +1,49 @@
+# PLDI 1995
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://compilers.iecc.com/comparch/article/95-03-065 (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 28 papers of the proceedings placed in their sessions, 5 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Session 1 | Laurie Hendren {Laurie J. Hendren Dblphxlauriejhendren}
+Efficient Context-Sensitive Pointer Analysis for C Programs | Robert P. Wilson {Robert P. Wilson Dblpwxrobertpwilson}; Monica S. Lam {Monica S. Lam Dblplxmonicaslam}
+Context-Insensitive Alias Analysis Reconsidered | Erik Ruf {Erik Ruf Dblprxerikruf}
+Flow-Sensitive Interprocedural Constant Propagation | Paul R. Carini {Paul R. Carini Dblpehxjcc}; Michael Hind {Michael Hind Dblpeaxggfc}
+@session Session 2 | Michael Burke {Michael G. Burke Dblpdhxbgai}
+APT: A Data Structure for Optimal Control Dependence Computation | Keshav Pingali {Keshav Pingali Dblphbxfhdf}; Gianfranco Bilardi {Gianfranco Bilardi Dblpdgxbadg}
+Efficient Building and Placing of Gating Functions | Peng Tu {Peng Tu Dblpedxdbc}; David A. Padua {David A. Padua Dblppxdavidapadua}
+@session Session 3 | John Ellis {John R. Ellis Dblpghxcfgf}
+Avoiding Conditional Branches by Code Replication | Frank Mueller {Frank Mueller Dblpegxcjddyb}; David B. Whalley {David B. Whalley Dblpidxgjcc}
+Accurate Static Branch Prediction by Value Range Propagation | Jason R. C. Patterson {Jason R. C. Patterson Dblpfjxjae}
+Corpus-Based Static Branch Prediction | Brad Calder {Brad Calder Dblpcxbradcalder}; Dirk Grunwald {Dirk Grunwald Dblpgxdirkgrunwald}; Donald C. Lindsay {Donald C. Lindsay Dblpijxbcbh}; James H. Martin {James H. Martin Dblpfgxdddb}; Michael Mozer {Michael Mozer Dblpmxmichaelcmozer}; Benjamin G. Zorn {Benjamin G. Zorn Dblpzxbgzorn}
+@session Session 4 | Mark Linton {Mark A. Linton Dblpdgxcdjd}
+Selective Specialization for Object-Oriented Languages | Jeffrey Dean {Jeffrey Dean Dblpdxjeffreydean}; Craig Chambers {Craig Chambers Dblpcxcraigchambers}; David Grove {David Grove Dblpgfxcieg}
+Simple and Effective Link-Time Optimization of Modula-3 Programs | Mary F. Fernandez {Mary F. Fernandez Dblpfxmaryffernandez}
+A Type-Based Compiler for Standard ML | Zhong Shao {Zhong Shao Dblpdjjxajefyb}; Andrew W. Appel {Andrew W. Appel Dblpaxawappel}
+@session Session 5 | David Wall {David W. Wall Dblpjdxbhj}
+Register Allocation Using Lazy Saves, Eager Restores, and Greedy Shuffling | Robert G. Burger {Robert G. Burger Dblpbxrobertgburger}; Oscar Waddell {Oscar Waddell Dblpjjxeice}; R. Kent Dybvig {R. Kent Dybvig Dblpdxrkentdybvig}
+Scheduling and Mapping: Software Pipelining in the Presence of Structural Hazards | Erik R. Altman {Erik R. Altman Dblphfxfhbe}; Ramaswamy Govindarajan {R. Govindarajan Dblpefxdfjc}; Guang R. Gao {Guang R. Gao Dblpgxguangrgao}
+Improving Balanced Scheduling with Compiler Optimizations that Increase Instruction-Level Parallelism | Jack L. Lo {Jack L. Lo Dblpeaxceed}; Susan J. Eggers {Susan J. Eggers Dblpexsjeggers}
+@session Session 6 | John Reppy {John H. Reppy Dblprxjohnhreppy}
+Implementation of the Data-Flow Synchronous Language SIGNAL | Pascalin Amagbégnon {Pascalin Amagbégnon Dblpgbxeafd}; Loïc Besnard {Loïc Besnard Dblpbbxfhde}; Paul Le Guernic {Paul Le Guernic Dblpcexcfaj}
+Better Static Memory Management: Improving Region-Based Analysis of Higher-Order Languages | Alexander Aiken {Alex Aiken Dblpaxaaiken}; Manuel Fähndrich {Manuel Fähndrich Dblpfxmanuelfahndrich}; Raph Levien {Raph Levien Dblpfgxbhhi}
+Storage Assignment to Decrease Code Size | Stan Y. Liao {Stan Y. Liao Dblpjbxegdi}; Srinivas Devadas {Srinivas Devadas Dblpbexdjhd}; Kurt Keutzer {Kurt Keutzer Dblpkxkurtkeutzer}; Steven W. K. Tjiang {Steven W. K. Tjiang Dblpedxbgj}; Albert R. Wang {Albert R. Wang Dblpdcxbicf}
+@session Session 7 | Steven Lucco {Steven Lucco Dblpfdxdag}
+Optimizing Parallel Programs with Explicit Synchronization | Arvind Krishnamurthy {Arvind Krishnamurthy Dblpkxakrishnamurthy}; Katherine A. Yelick {Katherine A. Yelick Dblpyxkayelick}
+Unifying Data and Control Transformations for Distributed Shared Memory Machines | Michal Cierniak {Michal Cierniak Dblpdgxecea}; Wei Li {Wei Li Dblpgexgacfybf}
+The LRPD Test: Speculative Run-Time Parallelization of Loops with Privatization and Reduction Parallelization | Lawrence Rauchwerger {Lawrence Rauchwerger Dblprxlawrencerauchwerger}; David A. Padua {David A. Padua Dblppxdavidapadua}
+@session Session 8 | David Chase {David R. Chase Dblpdjxcfif}
+The Power of Assignment Motion | Jens Knoop {Jens Knoop Dblpkxjensknoop}; Oliver Rüthing {Oliver Rüthing Dblpaaxccj}; Bernhard Steffen {Bernhard Steffen Dblpsxbernhardsteffen}
+Global Code Motion / Global Value Mumbering | Cliff Click {Cliff Click Dblpdjxeejj}
+Interprocedural Partial Redundancy Elimination and its Application to Distributed Memory Compilation | Gagan Agrawal {Gagan Agrawal Dblpaxgagrawal}; Joel H. Saltz {Joel H. Saltz Dblpsxjoelhsaltz}; Raja Das {Raja Das Dblpfhxcdid}
+@session Session 9 | David Hanson {David R. Hanson Dblphxdavidrhanson}
+Elimination of Redundant Array Subscript Range Checks | Priyadarshan Kolte {Priyadarshan Kolte Dblpdfxehca}; Michael Wolfe {Michael Wolfe Dblpacxbce}
+Tile Size Selection Using Cache Organization and Data Layout | Stephanie Coleman {Stephanie Coleman Dblpacxecda}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}
+@session Session 10 | Todd Proebsting {Todd A. Proebsting Dblppxtaproebsting}
+EEL: Machine-Independent Executable Editing | James R. Larus {James R. Larus Dblplxjamesrlarus}; Eric Schnarr {Eric Schnarr Dblpffxeiaj}
+Garbage Collection Using a Dynamic Threatening Boundary | David A. Barrett {David A. Barrett Dblpgixcbij}; Benjamin G. Zorn {Benjamin G. Zorn Dblpzxbgzorn}
+Stack Caching for Interpreters | M. Anton Ertl {M. Anton Ertl Dblpbfxece}
+@session Panel | 
+@panel Q & A Panel Session | Anne Rogers {Anne Rogers Dblpcgxfad} [moderator]; Tim Budd {Timothy A. Budd Dblpcgxdaii}; Luca Cardelli {Luca Cardelli Dblpcxlucacardelli}; John R. Ellis {John R. Ellis Dblpghxcfgf}; Mads Tofte {Mads Tofte Dblpjbxgffc}
+@session Tutorials | 
+@talk Tutorial: Type-Driven Language Design | Luca Cardelli {Luca Cardelli Dblpcxlucacardelli}
+@talk Tutorial: A View on Standard ML | Mads Tofte {Mads Tofte Dblpjbxgffc}
+@talk Tutorial: Multiparadigm Programming in Leda | Tim Budd {Timothy A. Budd Dblpcgxdaii}
+@talk Tutorial: Is Safe C++ an Oxymoron? | John R. Ellis {John R. Ellis Dblpghxcfgf}

@@ -1,0 +1,42 @@
+# PLDI 2003
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://www.cs.ucr.edu/~gupta/PLDI2003/sessions.html (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 28 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Embedded Systems | Nevin Heintze {Nevin Heintze Dblphxnevinheintze}
+The nesC language: A holistic approach to networked embedded systems | David Gay {David Gay Dblpjixdjib}; Philip Alexander Levis {Philip Alexander Levis Dblpjbxcggf}; J. Robert von Behren {J. Robert von Behren Dblphixceed}; Matt Welsh {Matt Welsh Dblpwxmattwelsh}; Eric A. Brewer {Eric A. Brewer Dblpbxericabrewer}; David E. Culler {David E. Culler Dblpcxdavideculler}
+Linear analysis and optimization of stream programs | Andrew A. Lamb {Andrew A. Lamb Dblpjexeaif}; William Thies {William Thies Dblpcexbegc}; Saman P. Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}
+Taming the IXP network processor | Lal George {Lal George Dblpfixbfcd}; Matthias Blume {Matthias Blume Dblpbxmatthiasblume}
+@session Power-Aware Compilation | Chandra Krintz {Chandra Krintz Dblpihxbdbb}
+The design, implementation, and evaluation of a compiler algorithm for CPU energy reduction | Chung-Hsing Hsu {Chung-Hsing Hsu Dblpaaxdeeb}; Ulrich Kremer {Ulrich Kremer Dblpbjxgcgg}
+Compile-time dynamic voltage scaling settings: opportunities and limits | Fen Xie {Fen Xie Dblpcdxiha}; Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}; Sharad Malik {Sharad Malik Dblphjxgjde}
+@session Code Optimization I | Santosh Pande {Santosh Pande Dblpaixgice}
+A comparison of empirical and model-driven optimization | Kamen Yotov {Kamen Yotov Dblpgbxdbhb}; Xiaoming Li {Xiaoming Li Dblpdgxdahbye}; Gang Ren {Gang Ren Dblphfxdjdbyc}; Michael Cibulskis {Michael Cibulskis Dblpebxghbc}; Gerald DeJong {Gerald DeJong Dblpahxbcjj}; María Jesús Garzarán {María Jesús Garzarán Dblpjfxgefb}; David A. Padua {David A. Padua Dblppxdavidapadua}; Keshav Pingali {Keshav Pingali Dblphbxfhdf}; Paul Stodghill {Paul Stodghill Dblpghxefje}; Peng Wu {Peng Wu Dblpwxpengwub}
+Meta optimization: improving compiler heuristics with machine learning | Mark Stephenson {Mark Stephenson Dblpehxdfaj}; Saman P. Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}; Martin C. Martin {Martin C. Martin Dblpegxehhc}; Una-May O'Reilly {Una-May O'Reilly Dblpoxunamayoreilly}
+Compile-time composition of run-time data and iteration reorderings | Michelle Mills Strout {Michelle Mills Strout Dblpagxcj}; Larry Carter {Larry Carter Dblpcxlarrycarter}; Jeanne Ferrante {Jeanne Ferrante Dblpfxjeanneferrante}
+@session Program Analysis | Jens Palsberg {Jens Palsberg Dblppxjpalsberg}
+Points-to analysis using BDDs | Marc Berndl {Marc Berndl Dblpbexcach}; Ondrej Lhoták {Ondrej Lhoták Dblpafxegj}; Feng Qian {Feng Qian Dblpfexehg}; Laurie J. Hendren {Laurie J. Hendren Dblphxlauriejhendren}; Navindra Umanee {Navindra Umanee Dblpidxeged}
+Static conflict analysis for multi-threaded object-oriented programs | Christoph von Praun {Christoph von Praun Dblpchxdiia}; Thomas R. Gross {Thomas R. Gross Dblpgxthomasrgross}
+Checking and inferring local non-aliasing | Alex Aiken {Alex Aiken Dblpaxaaiken}; Jeffrey S. Foster {Jeffrey S. Foster Dblpbixcafa}; John Kodumal {John Kodumal Dblpaaxfeba}; Tachio Terauchi {Tachio Terauchi Dblpjgxiij}
+@session Error Detection and Debugging I | Jong-Deok Choi {Jong-Deok Choi Dblpihxbefj}
+Bug isolation via remote program sampling | Ben Liblit {Ben Liblit Dblplxbenliblit}; Alex Aiken {Alex Aiken Dblpaxaaiken}; Alice X. Zheng {Alice X. Zheng Dblphjxdcah}; Michael I. Jordan {Michael I. Jordan Dblpjxmichaelijordan}
+CSSV: towards a realistic tool for statically detecting all buffer overflows in C | Nurit Dor {Nurit Dor Dblphcxfhba}; Michael Rodeh {Michael Rodeh Dblpjjxcige}; Shmuel Sagiv {Mooly Sagiv Dblpsxssagiv}
+A practical flow-sensitive and context-sensitive C and C++ memory leak detector | David L. Heine {David L. Heine Dblpfhxcgeg}; Monica S. Lam {Monica S. Lam Dblplxmonicaslam}
+@session Error Detection and Debugging II | Amer Diwan {Amer Diwan Dblpdxamerdiwan}
+Debugging temporal specifications with concept analysis | Glenn Ammons {Glenn Ammons Dblpjcxdada}; David Mandelin {David Mandelin Dblpjexgbf}; Rastislav Bodík {Rastislav Bodík Dblpcaxbifi}; James R. Larus {James R. Larus Dblplxjamesrlarus}
+A static analyzer for large safety-critical software | Bruno Blanchet {Bruno Blanchet Dblpbxbrunoblanchet}; Patrick Cousot {Patrick Cousot Dblpcxpcousot}; Radhia Cousot {Radhia Cousot Dblpcxrcousot}; Jérôme Feret {Jérôme Feret Dblpfxjeromeferet}; Laurent Mauborgne {Laurent Mauborgne Dblpmxlaurentmauborgne}; Antoine Miné {Antoine Miné Dblpgixbehj}; David Monniaux {David Monniaux Dblpmxdavidmonniaux}; Xavier Rival {Xavier Rival Dblprxxavierrival}
+@session Validation | Manuvir Das {Manuvir Das Dblpdxmanuvirdas}
+A provably sound TAL for back-end optimization | Juan Chen {Juan Chen Dblpfexchbh}; Dinghao Wu {Dinghao Wu Dblpfexcgjg}; Andrew W. Appel {Andrew W. Appel Dblpaxawappel}; Hai Fang {Hai Fang Dblpffxeijc}
+Automatically proving the correctness of compiler optimizations | Sorin Lerner {Sorin Lerner Dblpbbxdgee}; Todd D. Millstein {Todd D. Millstein Dblpjdxeghj}; Craig Chambers {Craig Chambers Dblpcxcraigchambers}
+CCured in the real world | Jeremy Condit {Jeremy Condit Dblpdcxehe}; Matthew Harren {Matthew Harren Dblpebxfhih}; Scott McPeak {Scott McPeak Dblpdhxbbjd}; George C. Necula {George C. Necula Dblpnxgeorgecnecula}; Westley Weimer {Westley Weimer Dblpafxebch}
+@session Code Optimization II | Mary Hall {Mary W. Hall Dblphxmarywhall}
+Predicting whole-program locality through reuse distance analysis | Chen Ding {Chen Ding Dblpidxciccyb}; Yutao Zhong {Yutao Zhong Dblpfbxdbhi}
+Static array storage optimization in MATLAB | Pramod G. Joisha {Pramod G. Joisha Dblpdhxcecg}; Prithviraj Banerjee {Prithviraj Banerjee Dblpbxprithvirajbanerjee}
+Stride prefetching by dynamically inspecting objects | Tatsushi Inagaki {Tatsushi Inagaki Dblphgxbejf}; Tamiya Onodera {Tamiya Onodera Dblphaxbhfj}; Hideaki Komatsu {Hideaki Komatsu Dblpcbxfcie}; Toshio Nakatani {Toshio Nakatani Dblpfhxggaj}
+Optimizing indirect branch prediction accuracy in virtual machine interpreters | M. Anton Ertl {M. Anton Ertl Dblpbfxece}; David Gregg {David Gregg Dblpgxdavidgregg}
+@session Code Optimization III | Kemal Ebcioglu {Kemal Ebcioglu Dblpgfxgjad}
+A compiler framework for speculative analysis and optimizations | Jin Lin {Jin Lin Dblpehxgibg}; Tong Chen {Tong Chen Dblpccxbfbcyba}; Wei-Chung Hsu {Wei-Chung Hsu Dblpagxgdgi}; Pen-Chung Yew {Pen-Chung Yew Dblpyxpenchungyew}; Roy Dz-Ching Ju {Roy Dz-Ching Ju Dblpjxroydzchingju}; Tin-Fook Ngai {Tin-Fook Ngai Dblpjdxccgh}; Sun Chan {Sun Chan Dblphjxdihc}
+Region-based hierarchical operation partitioning for multicluster processors | Michael L. Chu {Michael L. Chu Dblpebxficd}; Kevin Fan {Kevin Fan Dblpcixbibc}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}
+A region-based compilation technique for a Java just-in-time compiler | Toshio Suganuma {Toshio Suganuma Dblpdfxbdjc}; Toshiaki Yasue {Toshiaki Yasue Dblpeexehfb}; Toshio Nakatani {Toshio Nakatani Dblpfhxggaj}
+@session Type Systems | John Hatcliff {John Hatcliff Dblpfcxfhdj}
+Ownership types for safe region-based memory management in real-time Java | Chandrasekhar Boyapati {Chandrasekhar Boyapati Dblpbexeiaf}; Alexandru Salcianu {Alexandru Salcianu Dblpeaxfaa}; William S. Beebee {William S. Beebee Dblpegxfhaa}; Martin C. Rinard {Martin C. Rinard Dblprxmartincrinard}
+A type and effect system for atomicity | Cormac Flanagan {Cormac Flanagan Dblpfxcormacflanagan}; Shaz Qadeer {Shaz Qadeer Dblpqxshazqadeer}

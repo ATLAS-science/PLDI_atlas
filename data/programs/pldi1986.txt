@@ -1,0 +1,31 @@
+# PLDI 1986
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Optimal chaining in expression trees | David Bernstein {David Bernstein Dblpcexgde}; Haran Boral {Haran Boral Dblphfxcfgc}; Ron Y. Pinter {Ron Y. Pinter Dblphjxcjjh}
+Efficient instruction scheduling for a pipelined architecture | Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; Steven S. Muchnick {Steven S. Muchnick Dblpacxgdhj}
+Compile-time partitioning and scheduling of parallel programs | Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}; John L. Hennessy {John L. Hennessy Dblphxjohnlhennessy}
+Compilation for a high-performance systolic array | Thomas R. Gross {Thomas R. Gross Dblpgxthomasrgross}; Monica S. Lam {Monica S. Lam Dblplxmonicaslam}
+Efficient incremental evaluation of aggregate values in attribute grammars | Roger Hoover {Roger Hoover Dblpchxffjc}; Tim Teitelbaum {Tim Teitelbaum Dblptxtimteitelbaum}
+Generation of run-time environments | Gail E. Kaiser {Gail E. Kaiser Dblpkxgailekaiser}
+Interprocedural optimization: eliminating unnecessary recompilation | Keith D. Cooper {Keith D. Cooper Dblpcxkeithdcooper}; Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}; Linda Torczon {Linda Torczon Dblptxlindatorczon}
+Transformations of denotational semantics in semantics directed compiler generation | Véronique Royer {Véronique Royer Dblpbaxddbi}
+A globalizing transformation for attribute grammars | Kari-Jouko Räihä {Kari-Jouko Räihä Dblpjhxbbja}; Jorma Tarhio {Jorma Tarhio Dblptxjormatarhio}
+Automatic generation of fixed-point-finding evaluators for circular, but well-defined, attribute grammars | Rodney Farrow {Rodney Farrow Dblpehxced}
+Effectiveness of a machine-level, global optimizer | Mark Scott Johnson {Mark Scott Johnson Dblphfxggdcyb}; Terrence C. Miller {Terrence C. Miller Dblpihxbbde}
+Data flow analysis for 'intractable' system software | Harold Johnson {Harold Johnson Dblpjexgajc}
+EPIC - a retargetable, highly optimizing Lisp compiler | Robert R. Kessler {Robert R. Kessler Dblpkxrobertrkessler}; John C. Peterson {John C. Peterson Dblpbhxbfbb}; Harold Carr {Harold Carr Dblpcgxgfga}; Gerald P. Duggan {Gerald P. Duggan Dblpeaxghf}; J. Knell {J. Knell Dblpgbxgjje}; Jed J. Krohnfeldt {Jed J. Krohnfeldt Dblpaexghfh}
+Unifying view of recent LALR(1) lookahead set algorithms | Fred Ives {Fred Ives Dblpchxeccf}
+A practical arbitrary look-ahead LR parsing technique | Manuel E. Bermudez {Manuel E. Bermudez Dblpbxmebermudez}; Karl M. Schimpf {Karl M. Schimpf Dblpedxegjj}
+Very fast LR parsing | Thomas J. Pennello {Thomas J. Pennello Dblpecxfbbj}
+Interprocedural constant propagation | David Callahan {David Callahan Dblpeaxcife}; Keith D. Cooper {Keith D. Cooper Dblpcxkeithdcooper}; Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}; Linda Torczon {Linda Torczon Dblptxlindatorczon}
+Interprocedural dependence analysis and parallelization | Michael G. Burke {Michael G. Burke Dblpdhxbgai}; Ron Cytron {Ron Cytron Dblpcxrcytron}
+Direct parallelization of call statements | Rémi Triolet {Rémi Triolet Dblpbcxjf}; François Irigoin {François Irigoin Dblpbbxedgd}; Paul Feautrier {Paul Feautrier Dblpfcxffdh}
+Implementing RUSSELL | Hans-Juergen Boehm {Hans-Juergen Boehm Dblpedxcddj}; Alan J. Demers {Alan J. Demers Dblpadxfiga}
+Static evaluation of functional programs | Gary Lindstrom {Gary Lindstrom Dblplxgarylindstrom}
+Efficient compilation of linear recursive functions into object level loops | Peter G. Harrison {Peter G. Harrison Dblphxpetergharrison}; Hessam Khoshnevisan {Hessam Khoshnevisan Dblpddxefdf}
+ORBIT: an optimizing compiler for scheme | Norman Adams {Norman Adams Dblpdbxggge}; David A. Kranz {David A. Kranz Dblpfdxggcj}; Richard Kelsey {Richard Kelsey Dblpchxghfd}; Jonathan Rees {Jonathan Rees Dblpjhxfbdc}; Paul Hudak {Paul Hudak Dblphxpaulhudak}; James Philbin {James Philbin Dblpeixgcdj}
+A retargetable instruction reorganizer | Jack W. Davidson {Jack W. Davidson Dblpdxjwdavidson}
+Integrating code generation and optimization | Christopher W. Fraser {Christopher W. Fraser Dblpfxcwfraser}; Alan L. Wendt {Alan L. Wendt Dblpjgxgbbe}
+Discovering machine-specific code improvements | Peter B. Kessler {Peter B. Kessler Dblpbcxebfd}
+Register allocation in the SPUR Lisp compiler | James R. Larus {James R. Larus Dblplxjamesrlarus}; Paul N. Hilfinger {Paul N. Hilfinger Dblpegxfefh}
+Global register allocation at link time | David W. Wall {David W. Wall Dblpjdxbhj}

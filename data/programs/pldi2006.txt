@@ -1,0 +1,58 @@
+# PLDI 2006
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://doi.org/10.1145/1133981 (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 36 papers of the proceedings placed in their sessions, 4 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   The names and chairs of the sessions, in their order, come from the session records of the ACM proceedings. Where one session ends and the next begins was worked out from the titles of the papers.
+@session Transactions | Eliot Moss {J. Eliot B. Moss Dblpmxjeliotbmoss}
+The Atomos transactional programming language | Brian D. Carlstrom {Brian D. Carlstrom Dblpaaxbiji}; Austen McDonald {Austen McDonald Dblpjaxgdaj}; Hassan Chafi {Hassan Chafi Dblpjexdfic}; JaeWoong Chung {JaeWoong Chung Dblpiexfcif}; Chi Cao Minh {Chi Cao Minh Dblpcbxfgha}; Christoforos E. Kozyrakis {Christoforos E. Kozyrakis Dblpkxchristoforosekozyrakis}; Kunle Olukotun {Kunle Olukotun Dblpoxkunleolukotun}
+Optimizing memory transactions | Tim Harris {Tim Harris Dblpgbxdide}; Mark Plesko {Mark Plesko Dblpfjxbgga}; Avraham Shinnar {Avraham Shinnar Dblpbcxfajg}; David Tarditi {David Tarditi Dblpjbxgdgf}
+Compiler and runtime support for efficient software transactional memory | Ali-Reza Adl-Tabatabai {Ali-Reza Adl-Tabatabai Dblpaxaradltabatabai}; Brian T. Lewis {Brian T. Lewis Dblplxbriantlewis}; Vijay Menon {Vijay Menon Dblpcbxbbdiyc}; Brian R. Murphy {Brian R. Murphy Dblpbhxdif}; Bratin Saha {Bratin Saha Dblpfcxgaee}; Tatiana Shpeisman {Tatiana Shpeisman Dblpibxgfcb}
+@session Compilers | Jack Davidson {Jack W. Davidson Dblpdxjwdavidson}
+Better extensibility through modular syntax | Robert Grimm {Robert Grimm Dblpgxrobertgrimm}
+Fast and flexible instruction selection with on-demand tree-parsing automata | M. Anton Ertl {M. Anton Ertl Dblpbfxece}; Kevin Casey {Kevin Casey Dblpfjxjij}; David Gregg {David Gregg Dblpgxdavidgregg}
+A framework for unrestricted whole-program optimization | Spyridon Triantafyllis {Spyridon Triantafyllis Dblpaexdcgf}; Matthew J. Bridges {Matthew J. Bridges Dblpbcxfaag}; Easwaran Raman {Easwaran Raman Dblpddxeadh}; Guilherme Ottoni {Guilherme Ottoni Dblpaaxbhdf}; David I. August {David I. August Dblpbjxfacf}
+@session Dynamic techniques | Jeffrey Foster {Jeffrey S. Foster Dblpbixcafa}
+Practical dynamic software updating for C | Iulian Neamtiu {Iulian Neamtiu Dblpegxcigj}; Michael W. Hicks {Michael W. Hicks Dblphxmichaelwhicks}; Gareth Paul Stoyle {Gareth Paul Stoyle Dblphbxbgaj}; Manuel Oriol {Manuel Oriol Dblpoxmanueloriol}
+Artemis: practical runtime monitoring of applications for execution anomalies | Long Fei {Long Fei Dblpidxgiee}; Samuel P. Midkiff {Samuel P. Midkiff Dblpjfxcedi}
+An experimental analysis of self-adjusting computation | Umut A. Acar {Umut A. Acar Dblpeexdecb}; Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Matthias Blume {Matthias Blume Dblpbxmatthiasblume}; Kanat Tangwongsan {Kanat Tangwongsan Dblpgexedbg}
+@session Parallelism | Michael Schwartzbach {Michael I. Schwartzbach Dblpsxmichaelischwartzbach}
+Shared memory programming for large scale machines | Christopher Barton {Christopher Barton Dblpahxecid}; Calin Cascaval {Calin Cascaval Dblpcxcalincascaval}; George Almási {George Almási Dblpaxgeorgealmasi}; Yili Zheng {Yili Zheng Dblpifxeahf}; Montse Farreras {Montse Farreras Dblpbjxdadh}; Siddhartha Chatterjee {Siddhartha Chatterjee Dblpcxsiddharthachatterjee}; José Nelson Amaral {José Nelson Amaral Dblpaxjosenelsonamaral}
+Optimizing data permutations for SIMD devices | Gang Ren {Gang Ren Dblphfxdjdbyc}; Peng Wu {Peng Wu Dblpwxpengwub}; David A. Padua {David A. Padua Dblppxdavidapadua}
+Auto-vectorization of interleaved data for SIMD | Dorit Nuzman {Dorit Nuzman Dblpbbxgegg}; Ira Rosen {Ira Rosen Dblpjdxcdij}; Ayal Zaks {Ayal Zaks Dblpiaxcdeh}
+@session Memory safety | Satish Chandra {Satish Chandra Dblpcxsatishchandra}
+SAFECode: enforcing alias analysis for weakly typed languages | Dinakar Dhurjati {Dinakar Dhurjati Dblpbfxbhj}; Sumant Kowshik {Sumant Kowshik Dblpefxdcde}; Vikram S. Adve {Vikram S. Adve Dblphixeedi}
+DieHard: probabilistic memory safety for unsafe languages | Emery D. Berger {Emery D. Berger Dblpjixeeih}; Benjamin G. Zorn {Benjamin G. Zorn Dblpzxbgzorn}
+Pruning dynamic slices with confidence | Xiangyu Zhang {Xiangyu Zhang Dblpjfxdhgayb}; Neelam Gupta {Neelam Gupta Dblpjbxffgd}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}
+@session Medley | Thomas Ball {Thomas Ball Dblpcjgxbfheyb}
+Context-sensitive domain-independent algorithm composition and selection | Troy A. Johnson {Troy A. Johnson Dblpedxcff}; Rudolf Eigenmann {Rudolf Eigenmann Dblpexrudolfeigenmann}
+Reducing NoC energy consumption through compiler-directed channel voltage scaling | Guangyu Chen {Guangyu Chen Dblpcxguangyuchen}; Feihui Li {Feihui Li Dblplxfeihuili}; Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; Mary Jane Irwin {Mary Jane Irwin Dblpixmaryjaneirwin}
+@session Register allocation and instruction scheduling | Keith Cooper {Keith D. Cooper Dblpcxkeithdcooper}
+A global progressive register allocator | David Ryan Koes {David Ryan Koes Dblpkxdavidryankoes}; Seth Copen Goldstein {Seth Copen Goldstein Dblpgxscgoldstein}
+Profile-based global live-range splitting | Takuya Nakaike {Takuya Nakaike Dblpaaxgdef}; Tatsushi Inagaki {Tatsushi Inagaki Dblphgxbejf}; Hideaki Komatsu {Hideaki Komatsu Dblpcbxfcie}; Toshio Nakatani {Toshio Nakatani Dblpfhxggaj}
+Automatic instruction scheduler retargeting by reverse-engineering | Matthew J. Bridges {Matthew J. Bridges Dblpbcxfaag}; Neil Vachharajani {Neil Vachharajani Dblpeaxbbjh}; Guilherme Ottoni {Guilherme Ottoni Dblpaaxbhdf}; David I. August {David I. August Dblpbjxfacf}
+@session Runtime optimization and profiling | Laurie Hendren {Laurie J. Hendren Dblphxlauriejhendren}
+Online performance auditing: using hot optimizations without getting burned | Jeremy Lau {Jeremy Lau Dblpcixdgcd}; Matthew Arnold {Matthew Arnold Dblphixgejf}; Michael Hind {Michael Hind Dblpeaxggfc}; Brad Calder {Brad Calder Dblpcxbradcalder}
+Cache-conscious coallocation of hot data streams | Trishul M. Chilimbi {Trishul M. Chilimbi Dblpjjxcjeb}; Ran Shaham {Ran Shaham Dblpibxggbh}
+Accurate, efficient, and adaptive calling context profiling | Xiaotong Zhuang {Xiaotong Zhuang Dblphbxbdbi}; Mauricio J. Serrano {Mauricio J. Serrano Dblpcbxbgae}; Harold W. Cain {Harold W. Cain Dblpaexbjcb}; Jong-Deok Choi {Jong-Deok Choi Dblpihxbefj}
+@session Language constructs | Todd Millstein {Todd D. Millstein Dblpjdxeghj}
+Algorithm specialization in generic programming: challenges of constrained generics in C++ | Jaakko Järvi {Jaakko Järvi Dblpebxcibc}; Douglas P. Gregor {Douglas P. Gregor Dblpcfxeafi}; Jeremiah Willcock {Jeremiah Willcock Dblpdexdgga}; Andrew Lumsdaine {Andrew Lumsdaine Dblpbdxfgg}; Jeremy G. Siek {Jeremy G. Siek Dblphixgcbc}
+Eventrons: a safe programming construct for high-frequency hard real-time applications | Daniel Spoonhower {Daniel Spoonhower Dblpfbxeihh}; Joshua S. Auerbach {Joshua S. Auerbach Dblpecxfjeg}; David F. Bacon {David F. Bacon Dblpbxdavidfbacon}; Perry Cheng {Perry Cheng Dblphixdfd}; David Grove {David Grove Dblpgfxcieg}
+Continuations and transducer composition | Olin Shivers {Olin Shivers Dblpsxolinshivers}; Matthew Might {Matthew Might Dblpfhxcbci}
+@session Race detection | Mooly Sagiv {Mooly Sagiv Dblpsxssagiv}
+Effective static race detection for Java | Mayur Naik {Mayur Naik Dblpjcxghje}; Alex Aiken {Alex Aiken Dblpaxaaiken}; John Whaley {John Whaley Dblpcjxdfji}
+LOCKSMITH: context-sensitive correlation analysis for race detection | Polyvios Pratikakis {Polyvios Pratikakis Dblpidxdadb}; Jeffrey S. Foster {Jeffrey S. Foster Dblpbixcafa}; Michael W. Hicks {Michael W. Hicks Dblphxmichaelwhicks}
+@session Garbage collection | Susan Graham {Susan L. Graham Dblpdbxggeh}
+Profile-guided proactive garbage collection for locality optimization | Wen-ke Chen {Wen-ke Chen Dblpgbxffej}; Sanjay Bhansali {Sanjay Bhansali Dblpaaxegaj}; Trishul M. Chilimbi {Trishul M. Chilimbi Dblpjjxcjeb}; Xiaofeng Gao {Xiaofeng Gao Dblpjfxgjehyd}; Weihaw Chuang {Weihaw Chuang Dblpbixeeai}
+Correctness-preserving derivation of concurrent garbage collection algorithms | Martin T. Vechev {Martin T. Vechev Dblpjdxcbij}; Eran Yahav {Eran Yahav Dblpfexfbdd}; David F. Bacon {David F. Bacon Dblpbxdavidfbacon}
+The Compressor: concurrent, incremental, and parallel compaction | Haim Kermany {Haim Kermany Dblpfhxfcid}; Erez Petrank {Erez Petrank Dblpcjxdcih}
+Free-Me: a static analysis for automatic individual object reclamation | Samuel Z. Guyer {Samuel Z. Guyer Dblpedxcci}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}; Daniel Frampton {Daniel Frampton Dblpbgxfcfd}
+@session Static analysis | Patrick Cousot {Patrick Cousot Dblpcxpcousot}
+Combining abstract interpreters | Sumit Gulwani {Sumit Gulwani Dblpgxsumitgulwani}; Ashish Tiwari {Ashish Tiwari Dblptxashishtiwari}
+Refinement-based context-sensitive points-to analysis for Java | Manu Sridharan {Manu Sridharan Dblpidxcffj}; Rastislav Bodík {Rastislav Bodík Dblpcaxbifi}
+Modular verification of assembly code with stack-based control abstractions | Xinyu Feng {Xinyu Feng Dblpagxdejeyb}; Zhong Shao {Zhong Shao Dblpdjjxajefyb}; Alexander Vaynberg {Alexander Vaynberg Dblpiixbae}; Sen Xiang {Sen Xiang Dblphexeiic}; Zhaozhong Ni {Zhaozhong Ni Dblpgcxbefg}
+Termination proofs for systems code | Byron Cook {Byron Cook Dblpdgxbbd}; Andreas Podelski {Andreas Podelski Dblppxapodelski}; Andrey Rybalchenko {Andrey Rybalchenko Dblprxandreyrybalchenko}
+@session Tutorials | 
+@talk Tutorial: Expressing and Enforcing Security with Programming Languages | Andrew Myers {Andrew C. Myers Dblpmxandrewcmyers}
+@talk Tutorial: Binary Program Rewriting with Diablo | Bjorn De Sutter {Bjorn De Sutter Dblpiaxfbbb}
+@talk Tutorial: bddbddb: Using Datalog and BDDs for Program Analysis | John Whaley {John Whaley Dblpcjxdfji}
+@talk Tutorial: The Fortress Programming Language | Guy L. Steele Jr. {Guy L. Steele Jr. Dblpsxguylsteelejr}; Jan-Willem Maessen {Jan-Willem Maessen Dblpiaxcfdh}; Sukyoung Ryu {Sukyoung Ryu Dblpadxchga}

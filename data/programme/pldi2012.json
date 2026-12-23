@@ -1,0 +1,422 @@
+{
+ "year": 2012,
+ "source": "https://pldi12.cs.purdue.edu/",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Heed the Rise of the Virtual Machines",
+     "authors": [
+      "Ole Agesen {Ole Agesen Dblphdxghch}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Parallelism from the middle out",
+     "authors": [
+      "Doug Lea {Doug Lea Dblplxdouglea}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Should you trust your experimental results?",
+     "authors": [
+      "Amer Diwan {Amer Diwan Dblpdxamerdiwan}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "GPUs and FPGAs",
+   "chairs": [
+    "Tony Hosking {Antony L. Hosking Dblphxantonylhosking}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Compiling a high-level language for GPUs: (via language support for architectures and compilers)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive input-aware compilation for graphics engines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "And then there were none: a stall-free real-time garbage collector for reconfigurable hardware",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Foundations",
+   "chairs": [
+    "Nathaniel Nystrom {Nathaniel Nystrom Dblpfexcdcc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The implicit calculus: a new foundation for generic programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deterministic parallelism via liquid effects",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Speculative linearizability",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance Analysis",
+   "chairs": [
+    "Amer Diwan {Amer Diwan Dblpdxamerdiwan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Algorithmic profiling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding and detecting real-world performance bugs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Input-sensitive profiling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Language-Based Techniques",
+   "chairs": [
+    "Wenguang Chen {Wenguang Chen Dblpgaxiba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Language-based control and mitigation of timing channels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Diderot: a parallel DSL for image analysis and visualization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesising graphics card programs from DSLs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallelism",
+   "chairs": [
+    "Dan Grossman {Dan Grossman Dblpgxdangrossman}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parcae: a system for flexible parallel execution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "JANUS: exploiting parallelism via hindsight",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reagents: expressing and composing fine-grained concurrency",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reasoning, Inference, and Symbolic Execution",
+   "chairs": [
+    "Eran Yahav {Eran Yahav Dblpfexfbdd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Proving acceptability properties of relaxed nondeterministic approximate programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automated error diagnosis using abductive inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient state merging in symbolic execution",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Program Analysis I",
+   "chairs": [
+    "Anders Møller {Anders Møller Dblpffxghdj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Sound and precise analysis of parallel programs through schedule specialization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallelizing top-down interprocedural analyses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design and implementation of sparse global analyses for C-like languages",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Web Applications",
+   "chairs": [
+    "Robby Findler {Robert Bruce Findler Dblpfxrbfindler}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast and precise hybrid type inference for JavaScript",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Race detection for web applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Engage: a deployment management system",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Type-Based Techniques",
+   "chairs": [
+    "Ben Liblit {Ben Liblit Dblplxbenliblit}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Type-directed completion of partial expressions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-stabilizing Java",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Type-directed automatic incrementalization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "C and C++",
+   "chairs": [
+    "Hans-J. Boehm {Hans-Juergen Boehm Dblpedxcddj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Synchronising C/C++ and POWER",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SuperC: parsing all of C by taming the preprocessor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Test-case reduction for C compiler bugs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimization",
+   "chairs": [
+    "Laurie Hendren {Laurie J. Hendren Dblphxlauriejhendren}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A compiler framework for extracting superword level parallelism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Speculative separation for privatization and reductions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic trace-based analysis of vectorization potential of applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Verification",
+   "chairs": [
+    "Eran Yahav {Eran Yahav Dblpfexfbdd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Verifying GPU kernels by test amplification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RockSalt: better, faster, stronger SFI for the x86",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesizing software verifiers from proof rules",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Synthesis",
+   "chairs": [
+    "Zhendong Su {Zhendong Su Dblpsxzhendongsu}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Concurrent data representation synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic synthesis for relaxed memory models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automated synthesis of symbolic instruction encodings from I/O samples",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Program Analysis II",
+   "chairs": [
+    "Susan Eisenbach {Susan Eisenbach Dblpexsusaneisenbach}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A dynamic program analysis to find floating-point accuracy problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Chimera: hybrid program analysis for determinism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Static analysis and compiler design for idempotent processing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Loop Optimization",
+   "chairs": [
+    "Chenggang Wu {Chenggang Wu Dblpfbxdfcjyc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Effective parallelization of loops in the presence of I/O operations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Polyhedra scanning revisited",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Logical inference techniques for loop parallelization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Concurrency Bugs",
+   "chairs": [
+    "Cormac Flanagan {Cormac Flanagan Dblpfxcormacflanagan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fully automatic and precise detection of thread safety violations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable and precise dynamic datarace detection for structured parallelism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multicore acceleration of priority-based schedulers for concurrency bug detection",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblphdxghch": "73/6727",
+  "Dblplxdouglea": "l/DougLea",
+  "Dblpdxamerdiwan": "d/AmerDiwan",
+  "Dblphxantonylhosking": "h/AntonyLHosking",
+  "Dblpfexcdcc": "54/2322",
+  "Dblpgaxiba": "60/810",
+  "Dblpgxdangrossman": "g/DanGrossman",
+  "Dblpfexfbdd": "54/5133",
+  "Dblpffxghdj": "55/6739",
+  "Dblpfxrbfindler": "f/RBFindler",
+  "Dblplxbenliblit": "l/BenLiblit",
+  "Dblpedxcddj": "43/2339",
+  "Dblphxlauriejhendren": "h/LaurieJHendren",
+  "Dblpsxzhendongsu": "s/ZhendongSu",
+  "Dblpexsusaneisenbach": "e/SusanEisenbach",
+  "Dblpfbxdfcjyc": "51/3529-2",
+  "Dblpfxcormacflanagan": "f/CormacFlanagan"
+ }
+}

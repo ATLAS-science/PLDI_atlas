@@ -1,0 +1,37 @@
+# PLDI 1982
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Cray Pascal | Nazim H. Madhavji {Nazim H. Madhavji Dblpmxnazimhmadhavji}; I. R. Wilson {I. R. Wilson Dblpeexbgac}
+Experience with Porting Techniques on a COBOL 74 Compiler | I. M. Kipps {I. M. Kipps Dblpbfxgiib}
+An Overview of the PL.8 Compiler | Marc A. Auslander {Marc A. Auslander Dblpegxedge}; Martin Hopkins {Martin Hopkins Dblphbxchbc}
+An Experiment in Table Driven Code Generation | Susan L. Graham {Susan L. Graham Dblpdbxggeh}; Robert R. Henry {Robert R. Henry Dblpchxbhba}; Robert A. Schulman {Robert A. Schulman Dblphaxcefi}
+An Implementation of a Code Generator Specification Language for Table Driven Code Generators | Peter L. Bird {Peter L. Bird Dblpchxdacc}
+Experience with an Automatic Code Generator Generator | Rudolf Landwehr {Rudolf Landwehr Dblpbixfhcc}; Hans-Stephan Jansohn {Hans-Stephan Jansohn Dblpbfxdhaj}; Gerhard Goos {Gerhard Goos Dblpgxgerhardgoos}
+A Practical Method for Syntactic Error Diagnosis and Recovery | Michael G. Burke {Michael G. Burke Dblpdhxbgai}; Gerald A. Fisher {Gerald A. Fisher Dblpeexeebe}
+A Forward Move Algorithm for LL and LR Parsers | Jon Mauney {Jon Mauney Dblpfdxgcch}; Charles N. Fischer {Charles N. Fischer Dblpfxcnfischer}
+Semantic Errors - Diagnosis and Repair | C. W. Johnson {C. W. Johnson Dblpgjxeggb}; Colin Runciman {Colin Runciman Dblprxcrunciman}
+Register Allocation & Spilling via Graph Coloring | Gregory J. Chaitin {Gregory J. Chaitin Dblpcxgjchaitin}
+The Design of a Data Flow Analyzer | Anita L. Chow {Anita L. Chow Dblpcaxcicg}; Andres Rudmik {Andres Rudmik Dblpafxjjd}
+Optimization of Range Checking | Victoria Markstein {Victoria Markstein Dblpmxvickymarkstein}; John Cocke {John Cocke Dblpcxjohncocke}; Peter W. Markstein {Peter W. Markstein Dblpjbxbegf}
+gprof: a Call Graph Execution Profiler | Susan L. Graham {Susan L. Graham Dblpdbxggeh}; Peter B. Kessler {Peter B. Kessler Dblpbcxebfd}; Marshall K. McKusick {Marshall K. McKusick Dblpmxmkmckusick}
+A Facility for the Downward Execution of a High-Level Language | Thomas N. Turba {Thomas N. Turba Dblpjfxgbhe}
+A Flexible Compiler Structure That Allows Dynamic Phase Ordering | Wilf R. LaLonde {Wilf R. LaLonde Dblplxwrlalonde}; Jim des Rivières {Jim des Rivières Dblphixecba}
+Tailoring Testing to a Specific Compiler - Experiences | Harlan K. Seyfer {Harlan K. Seyfer Dblpcaxcjh}
+Compiler Construction Using Attribute Grammars | Kai Koskimies {Kai Koskimies Dblpgaxdbfj}; Kari-Jouko Räihä {Kari-Jouko Räihä Dblpjhxbbja}; Matti Sarjakoski {Matti Sarjakoski Dblpjfxcaie}
+LINGUIST-86: Yet Another Translator Writing System Based On Attribute Grammars | Rodney Farrow {Rodney Farrow Dblpehxced}
+A Truly Generative Semantics-Directed Compiler Generator | Harald Ganzinger {Harald Ganzinger Dblpgxharaldganzinger}; Robert Giegerich {Robert Giegerich Dblpgxrobertgiegerich}; Ulrich Möncke {Ulrich Möncke Dblpbhxcbca}; Reinhard Wilhelm {Reinhard Wilhelm Dblpwxreinhardwilhelm}
+A Practical Method for Code Generation Based on Exhaustive Search | David W. Krumme {David W. Krumme Dblpiaxeaag}; David H. Ackley {David H. Ackley Dblpbbxeadi}
+Analyzing Exotic Instructions for a Retargetable Code Generator | Thomas M. Morgan {Thomas M. Morgan Dblphdxggcc}; Lawrence A. Rowe {Lawrence A. Rowe Dblprxlawrencearowe}
+Engineering a Production Code Generator | John Crawford {John Crawford Dblpdaxgjbc}
+Experience with an Experimental Compiler Generator Based on Denotational Semantics | James Bodwin {James Bodwin Dblpacxecgh}; Laurette Bradley {Laurette Bradley Dblpchxceff}; Kohji Kanda {Kohji Kanda Dblphgxbggc}; Diane Litle {Diane Litle Dblpfbxfcj}; Uwe F. Pleban {Uwe F. Pleban Dblpefxbcf}
+Denotational Semantics as a Specification of Code Generators | Martin R. Raskovsky {Martin R. Raskovsky Dblpifxggej}
+Control Flow Aspects of Semantics Directed Compiling (Summary) | Ravi Sethi {Ravi Sethi Dblpdexdacg}
+An Optimizing Compiler for Lexically Scoped LISP | Rodney A. Brooks {Rodney A. Brooks Dblpbxrodneyabrooks}; Richard P. Gabriel {Richard P. Gabriel Dblpgxrichardpgabriel}; Guy L. Steele Jr. {Guy L. Steele Jr. Dblpsxguylsteelejr}
+Current Status of a Portable Lisp Compiler | Martin L. Griss {Martin L. Griss Dblpdbxc}; Eric Benson {Eric Benson Dblpbexcdih}; Anthony C. Hearn {Anthony C. Hearn Dblpihxbaib}
+An Applicative Compiler for a Parallel Machine | Ian W. Moor {Ian W. Moor Dblpahxgbdc}
+The Linear Graph Package, a Compiler Building Environment | Howard Z. Marshall {Howard Z. Marshall Dblpagxejfj}
+An Efficient Separate Compilation Strategy for Very Large Programs | Andres Rudmik {Andres Rudmik Dblpafxjjd}; Barbara G. Moore {Barbara G. Moore Dblpdcxfcgg}
+The Design of an Integrated Support Software System | Arra Avakian {Arra Avakian Dblpdexfbja}; Sam Haradhvala {Sam Haradhvala Dblpafxjfd}; Julian Horn {Julian Horn Dblpjbxeige}; Bruce Knobe {Bruce Knobe Dblpfixfdgc}
+A Single-Pass Syntax-Directed Front End for Ada | Theodore P. Baker {Theodore P. Baker Dblpajxddjb}
+Experience with the Normal Semantic Definition of HAL/S | Terrence W. Pratt {Terrence W. Pratt Dblpcaxdcjd}; George D. Maydwell {George D. Maydwell Dblpdaxddgi}
+An Attribute Grammar for Ada | Sophia Drossopoulou {Sophia Drossopoulou Dblpdxsophiadrossopoulou}; James S. Uhl {James S. Uhl Dblpdcxgbdi}; Guido Persch {Guido Persch Dblpeexceii}; Gerhard Goos {Gerhard Goos Dblpgxgerhardgoos}; Manfred Dausmann {Manfred Dausmann Dblpgexecj}; Georg Winterstein {Georg Winterstein Dblpcfxdgbf}

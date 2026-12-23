@@ -1,0 +1,65 @@
+# PLDI 2009
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://doi.org/10.1145/1542476 (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 41 papers of the proceedings placed in their sessions, 7 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   The names and chairs of the sessions, in their order, come from the session records of the ACM proceedings. Where one session ends and the next begins was worked out from the titles of the papers. Fun Ideas and Thoughts: https://people.csail.mit.edu/rabbah/conferences/09/pldi/fit/
+@session Adaptation | John Cavazos {John Cavazos Dblphbxffdi}
+Dynamic software updates: a VM-centric approach | Suriya Subramanian {Suriya Subramanian Dblpebxeeed}; Michael W. Hicks {Michael W. Hicks Dblphxmichaelwhicks}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}
+Safe and timely updates to multi-threaded programs | Iulian Neamtiu {Iulian Neamtiu Dblpegxcigj}; Michael W. Hicks {Michael W. Hicks Dblphxmichaelwhicks}
+CEAL: a C-based language for self-adjusting computation | Matthew A. Hammer {Matthew A. Hammer Dblphdxbadcc}; Umut A. Acar {Umut A. Acar Dblpeexdecb}; Yan Chen {Yan Chen Dblpiixcichyb}
+PetaBricks: a language and compiler for algorithmic choice | Jason Ansel {Jason Ansel Dblpgaxdjif}; Cy P. Chan {Cy P. Chan Dblpfaxhagc}; Yee Lok Wong {Yee Lok Wong Dblpcgxhagc}; Marek Olszewski {Marek Olszewski Dblpiexfbej}; Qin Zhao {Qin Zhao Dblpcdxdegd}; Alan Edelman {Alan Edelman Dblphjxebgg}; Saman P. Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}
+@session Program analysis for security | Cormac Flanagan {Cormac Flanagan Dblpfxcormacflanagan}
+Staged information flow for javascript | Ravi Chugh {Ravi Chugh Dblpfexebie}; Jeffrey A. Meister {Jeffrey A. Meister Dblpjixhagc}; Ranjit Jhala {Ranjit Jhala Dblpehxecee}; Sorin Lerner {Sorin Lerner Dblpbbxdgee}
+Laminar: practical fine-grained decentralized information flow control | Indrajit Roy {Indrajit Roy Dblprxindrajitroy}; Donald E. Porter {Donald E. Porter Dblpaixehdc}; Michael D. Bond {Michael D. Bond Dblpdgxcefd}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}; Emmett Witchel {Emmett Witchel Dblphgxgaic}
+Merlin: specification inference for explicit information flow problems | V. Benjamin Livshits {Benjamin Livshits Dblpegxcjce}; Aditya V. Nori {Aditya V. Nori Dblpnxadityavnori}; Sriram K. Rajamani {Sriram K. Rajamani Dblprxsriramkrajamani}; Anindya Banerjee {Anindya Banerjee Dblpgfxbjca}
+TAJ: effective taint analysis of web applications | Omer Tripp {Omer Tripp Dblpaixhagc}; Marco Pistoia {Marco Pistoia Dblppxmarcopistoia}; Stephen J. Fink {Stephen J. Fink Dblpfxstephenfink}; Manu Sridharan {Manu Sridharan Dblpidxcffj}; Omri Weisman {Omri Weisman Dblpacxhagd}
+@session Races and deadlocks | Shaz Qadeer {Shaz Qadeer Dblpqxshazqadeer}
+Lightweight annotations for controlling sharing in concurrent data structures | Zachary R. Anderson {Zachary R. Anderson Dblpiixdcde}; David Gay {David Gay Dblpjixdjib}; Mayur Naik {Mayur Naik Dblpjcxghje}
+A randomized dynamic program analysis technique for detecting real deadlocks | Pallavi Joshi {Pallavi Joshi Dblpcbxchj}; Chang-Seo Park {Chang-Seo Park Dblphdxbaee}; Koushik Sen {Koushik Sen Dblpaexebi}; Mayur Naik {Mayur Naik Dblpjcxghje}
+FastTrack: efficient and precise dynamic race detection | Cormac Flanagan {Cormac Flanagan Dblpfxcormacflanagan}; Stephen N. Freund {Stephen N. Freund Dblpjdxcagf}
+LiteRace: effective sampling for lightweight data-race detection | Daniel Marino {Daniel Marino Dblpjcxfihg}; Madanlal Musuvathi {Madanlal Musuvathi Dblpjfxgfhi}; Satish Narayanasamy {Satish Narayanasamy Dblpchxdica}
+@session Transactions, locks, and parallelism | Hans Boehm {Hans-Juergen Boehm Dblpedxcddj}
+Progress guarantee for parallel programs via bounded lock-freedom | Erez Petrank {Erez Petrank Dblpcjxdcih}; Madanlal Musuvathi {Madanlal Musuvathi Dblpjfxgfhi}; Bjarne Steensgaard {Bjarne Steensgaard Dblpsxbjarnesteensgaard}
+Stretching transactional memory | Aleksandar Dragojevic {Aleksandar Dragojevic Dblpjexhagb}; Rachid Guerraoui {Rachid Guerraoui Dblpgxrachidguerraoui}; Michal Kapalka {Michal Kapalka Dblpgjxegfe}
+Parallelizing sequential applications on commodity hardware using a low-cost software transactional memory | Mojtaba Mehrara {Mojtaba Mehrara Dblpcbxceda}; Jeff Hao {Jeff Hao Dblpgfxhagb}; Po-Chun Hsu {Po-Chun Hsu Dblpjcxhagc}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}
+Towards a holistic approach to auto-parallelization: integrating profile-driven parallelism detection and machine-learning based mapping | Georgios Tournavitis {Georgios Tournavitis Dblpdexhagc}; Zheng Wang {Zheng Wang Dblpwxzhengwangb}; Björn Franke {Björn Franke Dblpfgxedeb}; Michael F. P. O'Boyle {Michael F. P. O'Boyle Dblpahxfcb}
+@session Foundations | Viktor Kuncak {Viktor Kuncak Dblpkxviktorkuncak}
+A decision procedure for subset constraints over regular languages | Pieter Hooimeijer {Pieter Hooimeijer Dblphjxchhj}; Westley Weimer {Westley Weimer Dblpafxebch}
+Verifiable composition of deterministic grammars | August Schwerdfeger {August Schwerdfeger Dblpicxece}; Eric Van Wyk {Eric Van Wyk Dblpdjxgjih}
+Analyzing recursive programs using a fixed-point calculus | Salvatore La Torre {Salvatore La Torre Dblpddxfaeb}; Parthasarathy Madhusudan {P. Madhusudan Dblpmxpmadhusudan}; Gennaro Parlato {Gennaro Parlato Dblpbbxbacj}
+Program verification using templates over predicate abstraction | Saurabh Srivastava {Saurabh Srivastava Dblpsxsaurabhsrivastava}; Sumit Gulwani {Sumit Gulwani Dblpgxsumitgulwani}
+@session Memory and errors | Erez Petrank {Erez Petrank Dblpcjxdcih}
+GC assertions: using the garbage collector to check heap properties | Edward Aftandilian {Edward Aftandilian Dblpjixfcec}; Samuel Z. Guyer {Samuel Z. Guyer Dblpedxcci}
+SoftBound: highly compatible and complete spatial memory safety for c | Santosh Nagarakatte {Santosh Nagarakatte Dblpfhxbhdf}; Jianzhou Zhao {Jianzhou Zhao Dblphhxbdij}; Milo M. K. Martin {Milo M. K. Martin Dblpcbxdjai}; Steve Zdancewic {Steve Zdancewic Dblpjjxdedh}
+Implementation of the memory-safe full ANSI-C compiler | Yutaka Oiwa {Yutaka Oiwa Dblpggxdhgi}
+Error propagation analysis for file systems | Cindy Rubio-González {Cindy Rubio-González Dblpgjxejf}; Haryadi S. Gunawi {Haryadi S. Gunawi Dblpiexfgge}; Ben Liblit {Ben Liblit Dblplxbenliblit}; Remzi H. Arpaci-Dusseau {Remzi H. Arpaci-Dusseau Dblpaxremziharpacidusseau}; Andrea C. Arpaci-Dusseau {Andrea C. Arpaci-Dusseau Dblpaxandreacarpacidusseau}
+@session Types | Stephen Freund {Stephen N. Freund Dblpjdxcagf}
+Sharing classes between families | Xin Qi {Xin Qi Dblpgdxcbgybc}; Andrew C. Myers {Andrew C. Myers Dblpmxandrewcmyers}
+Typed self-representation | Tillmann Rendel {Tillmann Rendel Dblphcxdidc}; Klaus Ostermann {Klaus Ostermann Dblpfbxdcad}; Christian Hofer {Christian Hofer Dblpbexbbdc}
+Type-based data structure verification | Ming Kawaguchi {Ming Kawaguchi Dblpjcxcbif}; Patrick Maxim Rondon {Patrick Maxim Rondon Dblpifxfbhe}; Ranjit Jhala {Ranjit Jhala Dblpehxecee}
+@session Optimizations and proofs | Steve Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}
+Verified validation of lazy code motion | Jean-Baptiste Tristan {Jean-Baptiste Tristan Dblpeaxdcde}; Xavier Leroy {Xavier Leroy Dblpadxdfc}
+Proving optimizations correct using parameterized program equivalence | Sudipta Kundu {Sudipta Kundu Dblpicxdgbc}; Zachary Tatlock {Zachary Tatlock Dblpcexciii}; Sorin Lerner {Sorin Lerner Dblpbbxdgee}
+An integrated proof language for imperative programs | Karen Zee {Karen Zee Dblphexdibh}; Viktor Kuncak {Viktor Kuncak Dblpkxviktorkuncak}; Martin C. Rinard {Martin C. Rinard Dblprxmartincrinard}
+@session Program analysis and invariants | Laurie Hendren {Laurie J. Hendren Dblphxlauriejhendren}
+Automatic generation of library bindings using static analysis | Tristan Ravitch {Tristan Ravitch Dblphhxhagc}; Steve Jackson {Steve Jackson Dblpdcjxeehd}; Eric Aderhold {Eric Aderhold Dblpdgxhagc}; Ben Liblit {Ben Liblit Dblplxbenliblit}
+Snugglebug: a powerful approach to weakest preconditions | Satish Chandra {Satish Chandra Dblpcxsatishchandra}; Stephen J. Fink {Stephen J. Fink Dblpfxstephenfink}; Manu Sridharan {Manu Sridharan Dblpidxcffj}
+Control-flow refinement and progress invariants for bound analysis | Sumit Gulwani {Sumit Gulwani Dblpgxsumitgulwani}; Sagar Jain {Sagar Jain Dblpicxhagc}; Eric Koskinen {Eric Koskinen Dblpdixfjac}
+@session Memory management and bloat | Kenjiro Taura {Kenjiro Taura Dblpecxbhig}
+A study of memory management for web-based applications on multicore processors | Hiroshi Inoue {Hiroshi Inoue Dblpdjxeijb}; Hideaki Komatsu {Hideaki Komatsu Dblpcbxfcie}; Toshio Nakatani {Toshio Nakatani Dblpfhxggaj}
+Efficiently and precisely locating memory leaks and bloat | Gene Novark {Gene Novark Dblpgfxggg}; Emery D. Berger {Emery D. Berger Dblpjixeeih}; Benjamin G. Zorn {Benjamin G. Zorn Dblpzxbgzorn}
+Chameleon: adaptive selection of collections | Ohad Shacham {Ohad Shacham Dblpibxegjh}; Martin T. Vechev {Martin T. Vechev Dblpjdxcbij}; Eran Yahav {Eran Yahav Dblpfexfbdd}
+Go with the flow: profiling copies to find runtime bloat | Guoqing Xu {Guoqing Harry Xu Dblpjaxihaf}; Matthew Arnold {Matthew Arnold Dblphixgejf}; Nick Mitchell {Nick Mitchell Dblpcfxdice}; Atanas Rountev {Atanas Rountev Dblpidxbebc}; Gary Sevitsky {Gary Sevitsky Dblpccxeae}
+@session Parallelism, performance, and traces | David Grove {David Grove Dblpgfxcieg}
+Programming model for a heterogeneous x86 platform | Bratin Saha {Bratin Saha Dblpfcxgaee}; Xiaocheng Zhou {Xiaocheng Zhou Dblpffxbcjc}; Hu Chen {Hu Chen Dblpaexbcig}; Ying Gao {Ying Gao Dblpbfxbdaa}; Shoumeng Yan {Shoumeng Yan Dblpaixggbb}; Mohan Rajagopalan {Mohan Rajagopalan Dblphixgjfe}; Jesse Fang {Jesse Fang Dblphhxbcj}; Peinan Zhang {Peinan Zhang Dblpfixbcfa}; Ronny Ronen {Ronny Ronen Dblpacxecji}; Avi Mendelson {Avi Mendelson Dblpabxbdjh}
+Binary analysis for measurement and attribution of program performance | Nathan R. Tallent {Nathan R. Tallent Dblpfexfadj}; John M. Mellor-Crummey {John M. Mellor-Crummey Dblpmxjmmellorcrummey}; Michael W. Fagan {Michael W. Fagan Dblpjbxhagc}
+Semantics-aware trace analysis | Kevin J. Hoffman {Kevin J. Hoffman Dblphixefah}; Patrick Eugster {Patrick Eugster Dblpbexeeed}; Suresh Jagannathan {Suresh Jagannathan Dblpjxsjagannathan}
+Trace-based just-in-time type specialization for dynamic languages | Andreas Gal {Andreas Gal Dblpeexcbcb}; Brendan Eich {Brendan Eich Dblpiaxghfe}; Mike Shaver {Mike Shaver Dblpidxhagc}; David Anderson {David Anderson Dblpfjxcdcb}; David Mandelin {David Mandelin Dblpjexgbf}; Mohammad R. Haghighat {Mohammad R. Haghighat Dblpicxbjbf}; Blake Kaplan {Blake Kaplan Dblpbjxhagc}; Graydon Hoare {Graydon Hoare Dblpjfxhagc}; Boris Zbarsky {Boris Zbarsky Dblpajxhagd}; Jason Orendorff {Jason Orendorff Dblpibxhagc}; Jesse Ruderman {Jesse Ruderman Dblphjxhagc}; Edwin W. Smith {Edwin W. Smith Dblpffxdibj}; Rick Reitmaier {Rick Reitmaier Dblpfhxecgh}; Michael Bebenita {Michael Bebenita Dblpfgxcbde}; Mason Chang {Mason Chang Dblpjfxehah}; Michael Franz {Michael Franz Dblpfxmichaelfranz}
+@session Fun Ideas and Thoughts (FIT) | Rodric Rabbah {Rodric M. Rabbah Dblpihxdje}
+@talk Gradual programming: bridging the semantic gap | Bor-Yuh Chang {Bor-Yuh Evan Chang Dblpgixgacj}; Amer Diwan {Amer Diwan Dblpdxamerdiwan}; Jeremy Siek {Jeremy G. Siek Dblphixgcbc}
+@talk Productivity programming for future computers | Ras Bodik {Rastislav Bodík Dblpcaxbifi}; Justin Bonnar; Doug Kimelman {Doug Kimelman Dblpjcxgfbe}
+@talk One representation to rule them all | Paul Biggar {Paul Biggar Dblpafxcggi}; David Gregg {David Gregg Dblpgxdavidgregg}
+@talk A block-based bytecode format to simplify and improve JITs | Christian Wimmer {Christian Wimmer Dblpfjxfdjf}
+@talk A determinizing compiler | Nalini Vasudevan {Nalini Vasudevan Dblpfbxfhcf}; Stephen Edwards {Stephen A. Edwards Dblpgaxfgdi}
+@talk Mutable state in parallel programs | Matteo Frigo {Matteo Frigo Dblpebxgafc}
+@talk Simple thread semantics require race detection | Hans Boehm {Hans-Juergen Boehm Dblpedxcddj}

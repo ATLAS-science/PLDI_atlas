@@ -1,0 +1,32 @@
+# PLDI 1991
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Efficient and Exact Data Dependence Analysis | Dror E. Maydan {Dror E. Maydan Dblpbgxgech}; John L. Hennessy {John L. Hennessy Dblphxjohnlhennessy}; Monica S. Lam {Monica S. Lam Dblplxmonicaslam}
+Practical Dependence Testing | Gina Goff {Gina Goff Dblpiexd}; Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}; Chau-Wen Tseng {Chau-Wen Tseng Dblptxchauwentseng}
+A Data Locality Optimizing Algorithm | Michael E. Wolf {Michael E. Wolf Dblpacxbicb}; Monica S. Lam {Monica S. Lam Dblplxmonicaslam}
+CCG: A Prototype Coagulating Code Generator | W. G. Morris {W. G. Morris Dblpfbxefef}
+Predicting Program Behavior Using Real or Estimated Profiles | David W. Wall {David W. Wall Dblpjdxbhj}
+Procedure Merging with Instruction Caches | Scott McFarling {Scott McFarling Dblpgexddic}
+Strictness and Binding-Time Analyses: Two for the Price of One | John Launchbury {John Launchbury Dblplxjlaunchbury}
+Parameterized Partial Evaluation | Charles Consel {Charles Consel Dblpcxcconsel}; Siau-Cheng Khoo {Siau-Cheng Khoo Dblpkxsiauchenkhoo}
+The Semantic Approach to Program Slicing | G. A. Venkatesh {G. A. Venkatesh Dblphbxdece}
+Automatic Generation of Global Optimizers | Deborah Whitfield {Deborah Whitfield Dblpjdxcdh}; Mary Lou Soffa {Mary Lou Soffa Dblpsxmarylousoffa}
+Size and Access Inference for Data-Parallel Programs | Siddhartha Chatterjee {Siddhartha Chatterjee Dblpcxsiddharthachatterjee}; Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Allan L. Fisher {Allan L. Fisher Dblpfixegif}
+Fortran at Ten Gigaflops: The Connection Machine Convolution Compiler | Mark Bromley {Mark Bromley Dblpjcxedcc}; Steven Heller {Steven Heller Dblpjexcbac}; Timothy S. McNerney {Timothy S. McNerney Dblpjaxcbhh}; Guy L. Steele Jr. {Guy L. Steele Jr. Dblpsxguylsteelejr}
+Mostly Parallel Garbage Collection | Hans-Juergen Boehm {Hans-Juergen Boehm Dblpedxcddj}; Alan J. Demers {Alan J. Demers Dblpadxfiga}; Scott Shenker {Scott Shenker Dblpdexffjd}
+Tag-Free Garbage Collection for Strongly Typed Programming Languages | Benjamin Goldberg {Benjamin Goldberg Dblpfhxbfce}
+Effective "Static-Graph" Reorganization to Improve Locality in Garbage-Collected Systems | Paul R. Wilson {Paul R. Wilson Dblpedxbjabyb}; Michael S. Lam {Michael S. Lam Dblphdxddd}; Thomas G. Moher {Thomas G. Moher Dblpcaxdcbe}
+Register Allocation via Hierarchical Graph Coloring | David Callahan {David Callahan Dblpeaxcife}; Brian D. Koblenz {Brian D. Koblenz Dblpfaxbec}
+A Timed Petri-Net Model for Fine-Grain Loop Scheduling | Guang R. Gao {Guang R. Gao Dblpgxguangrgao}; Yue-Bong Wong {Yue-Bong Wong Dblpgbxdhfj}; Qi Ning {Qi Ning Dblpdgxfcie}
+Circular Scheduling: A New Technique to Perform Software Pipelining | Suneel Jain {Suneel Jain Dblpbgxhadd}
+The Marion System for Retargetable Instruction Scheduling | David G. Bradlee {David G. Bradlee Dblpecxbbad}; Robert R. Henry {Robert R. Henry Dblpchxbhba}; Susan J. Eggers {Susan J. Eggers Dblpexsjeggers}
+Global Instruction Scheduling for Superscalar Machines | David Bernstein {David Bernstein Dblpcexgde}; Michael Rodeh {Michael Rodeh Dblpjjxcige}
+Linear-Time, Optimal Code Scheduling for Delayed-Load Architectures | Todd A. Proebsting {Todd A. Proebsting Dblppxtaproebsting}; Charles N. Fischer {Charles N. Fischer Dblpfxcnfischer}
+Refinement Types for ML | Timothy S. Freeman {Timothy S. Freeman Dblpjhxiabg}; Frank Pfenning {Frank Pfenning Dblppxfpfenning}
+Soft Typing | Robert Cartwright {Robert Cartwright Dblpcxrcartwright}; Mike Fagan {Mike Fagan Dblpdfxebbi}
+CML: A Higher-Order Concurrent Language | John H. Reppy {John H. Reppy Dblprxjohnhreppy}
+A Methodology for Managing Hard Constraints in CLP Systems | Joxan Jaffar {Joxan Jaffar Dblpjxjoxanjaffar}; Spiro Michaylov {Spiro Michaylov Dblpmxspiromichaylov}; Roland H. C. Yap {Roland H. C. Yap Dblpyxrolandhcyap}
+Generalized Algorithmic Debugging and Testing | Peter Fritzson {Peter Fritzson Dblpfxpeterfritzson}; Tibor Gyimóthy {Tibor Gyimóthy Dblpcdxcde}; Mariam Kamkar {Mariam Kamkar Dblpkxmariamkamkar}; Nahid Shahmehri {Nahid Shahmehri Dblpsxnahidshahmehri}
+Occurences in Debugger Specifications | Yves Bertot {Yves Bertot Dblpgaxceaf}
+Monitoring Semantics: A Formal Framework for Specifying, Implementing, and Reasoning about Execution Monitors | Amir Kishon {Amir Kishon Dblpeexgddi}; Paul Hudak {Paul Hudak Dblphxpaulhudak}; Charles Consel {Charles Consel Dblpcxcconsel}
+Advice to Authors of Extended Abstracts | William W. Pugh {William W. Pugh Dblppxwilliampugh}

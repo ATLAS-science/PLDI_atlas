@@ -1,0 +1,33 @@
+# PLDI 1987
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Mimic: a fast system/370 simulator | Cathy May {Cathy May Dblpiaxfhje}
+A block-and-actions generator as an alternative to a simulator for collecting architecture measurements | Miquel Huguet {Miquel Huguet Dblpgaxebeh}; Tomás Lang {Tomás Lang Dblpffxghge}; Yuval Tamir {Yuval Tamir Dblpacxecjd}
+Automatic design and implementation of language data types | Stan Shebs {Stan Shebs Dblphgxggfa}; Robert R. Kessler {Robert R. Kessler Dblpkxrobertrkessler}
+Incremental re-execution of programs | Raghu Karinthi {Raghu Karinthi Dblpjfxeehj}; Mark D. Weiser {Mark D. Weiser Dblpwxmarkweiser}
+Enhancement through extension: the extension interpreter | David Notkin {David Notkin Dblpnxdavidnotkin}; William G. Griswold {William G. Griswold Dblpgxwilliamggriswold}
+The type inference and coercion facilities in the scratchpad II interpreter | Robert S. Sutor {Robert S. Sutor Dblpbgxbbbj}; Richard D. Jenks {Richard D. Jenks Dblpjjxgdci}
+The Illinois functional programming interpreter | Arch Douglas Robison {Arch Douglas Robison Dblpdfixdcae}
+Efficient interpretation of synchronizable series expressions | Richard C. Waters {Richard C. Waters Dblpfhxeiba}
+An eductive interpreter for Lucid | Antony A. Faustini {Antony A. Faustini Dblpcjxdgic}; William W. Wadge {William W. Wadge Dblpwxwilliamwwadge}
+A generator for language-specific debugging systems | Rolf Bahlke {Rolf Bahlke Dblpjixbehc}; Bernhard Moritz {Bernhard Moritz Dblpcbxcieg}; Gregor Snelting {Gregor Snelting Dblpsxgregorsnelting}
+DI: an interactive debugging interpreter for applicative languages | Stephen K. Skedzielewski {Stephen K. Skedzielewski Dblpfixdeia}; Robert Kim Yates {Robert Kim Yates Dblpjcxfjgg}; R. R. Oldehoeft {R. R. Oldehoeft Dblpfdxdjdc}
+Selective interpretation as a technique for debugging computationally intensive programs | Benjamin B. Chase {Benjamin B. Chase Dblpffxehgj}; Robert T. Hood {Robert T. Hood Dblpcexefci}
+Implementation of a high-speed Prolog interpreter | Andreas Krall {Andreas Krall Dblpkxandreaskrall}
+Efficient interpretation of Prolog programs | Jonas Barklund {Jonas Barklund Dblpeexccdi}
+A recursive interpreter for the Icon programming language | Janalee O'Bagy {Janalee O'Bagy Dblpjhxcadi}; Ralph E. Griswold {Ralph E. Griswold Dblpdaxcgac}
+Two-level hybrid interpreter/native code execution for combined space-time program efficiency | Thomas Pittman {Thomas Pittman Dblphcxfcic}
+TOOLS: a unifying approach to object-oriented language interpretation | Kai Koskimies {Kai Koskimies Dblpgaxdbfj}; Jukka Paakki {Jukka Paakki Dblppxjpaakki}
+GL-a denotational testbed with continuations and partial continuations as first-class objects | Gregory F. Johnson {Gregory F. Johnson Dblpacxdjji}
+A Fortran 77 interpreter for mutation analysis | A. Jefferson Offutt {A. Jefferson Offutt Dblpoxajeffersonoffutt}; K. N. King {K. N. King Dblpfgxeafi}
+Cint: a RISC interpreter for the C programming language | Jack W. Davidson {Jack W. Davidson Dblpdxjwdavidson}; Joseph V. Gresh {Joseph V. Gresh Dblpafxfjbf}
+Design of an interpretive environment for Turing | James R. Cordy {James R. Cordy Dblpcxjamesrcordy}; T. C. Nicholas Graham {T. C. Nicholas Graham Dblpgxtcnicholasgraham}
+Interpreting ABF - a language for document construction | Henry Harr {Henry Harr Dblpcdxdihe}; Martha W. Evens {Martha W. Evens Dblpexmarthawevens}; James Sprowl {James Sprowl Dblpcgxbch}
+Constructive real interpretation of numerical programs | Hans-Juergen Boehm {Hans-Juergen Boehm Dblpedxcddj}
+The JADE interpreter: a RISC interpreter for syntax directed editing | Christopher F. Clark {Christopher F. Clark Dblpbcxfdbd}
+Managing stack frames in Smalltalk | J. Eliot B. Moss {J. Eliot B. Moss Dblpmxjeliotbmoss}
+Memory allocation and higher-order functions | Olivier Danvy {Olivier Danvy Dblpdxolivierdanvy}
+Incremental incrementally compacting garbage collection | Bernard Lang {Bernard Lang Dblpjhxecgh}; Francis Dupont {Francis Dupont Dblpchxebi}
+Distributed garbage collection | J. Dana Eckart {J. Dana Eckart Dblpcbxdeig}; Richard J. LeBlanc {Richard J. LeBlanc Dblplxrjleblanc}
+Parallelism, persistence and meta-cleanliness in the symmetric Lisp interpreter | David Gelernter {David Gelernter Dblpgxdavidgelernter}; Suresh Jagannathan {Suresh Jagannathan Dblpjxsjagannathan}; Thomas London {Thomas London Dblpghxdfec}
+CCAL: An interpreted language for experimentation in concurrent control | Phil Kearns {Phil Kearns Dblpeixbjbg}; Chris Cipriani {Chris Cipriani Dblpjfxhhaf}; Mitzi Freeman {Mitzi Freeman Dblpicxhhaf}

@@ -1,0 +1,250 @@
+{
+ "year": 2000,
+ "source": "https://suif.stanford.edu/~lam/pldi00/",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Runtime Techniques",
+   "chairs": [
+    "Michael D. Smith {Michael D. Smith Dblpbgdxbhjayb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamo: a transparent dynamic optimization system",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Practicing JUDO: Java under dynamic optimizations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Split-stream dictionary program compression",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Pointer Analysis",
+   "chairs": [
+    "Laurie Hendren {Laurie J. Hendren Dblphxlauriejhendren}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Unification-based pointer analysis with directional assignments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Off-line variable substitution for scaling points-to analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modular interprocedural pointer analysis using access paths: design, implementation, and evaluation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Program Correctness",
+   "chairs": [
+    "Jens Knoop {Jens Knoop Dblpkxjensknoop}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Safety checking of machine code",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Translation validation for an optimizing compiler",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A certifying compiler for Java",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compilation for Parallel Hardware",
+   "chairs": [
+    "Linda Torczon {Linda Torczon Dblptxlindatorczon}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bitwidth analysis with application to silicon compilation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal instruction scheduling using integer programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved spill code generation for software pipelined loops",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting superword level parallelism with multimedia instruction sets",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "High-Level Transforms",
+   "chairs": [
+    "Saman Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Compiler analysis of irregular memory accesses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transforming loops to recursion for multi-level memory hierarchies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Symbolic bounds analysis of pointers, array indices, and accessed memory regions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Analysis of Java Programs",
+   "chairs": [
+    "Susan Eggers {Susan J. Eggers Dblpexsjeggers}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A framework for interprocedural optimization in the presence of dynamic class loading",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Effective synchronization removal for Java",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Type-based race detection for Java",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Foundations",
+   "chairs": [
+    "Alex Aiken {Alex Aiken Dblpaxaaiken}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On loops, dominators, and dominance frontier",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Functional reactive programming from first principles",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable context-sensitive flow analysis using instantiation constraints",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Garbage Collection",
+   "chairs": [
+    "Amer Diwan {Amer Diwan Dblpdxamerdiwan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Contaminated garbage collection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A generational on-the-fly garbage collector for Java",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Handling Real-Life Issues",
+   "chairs": [
+    "Dawson Engler {Dawson R. Engler Dblpexdrengler}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A single intermediate language that supports multiple implementations of exceptions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient algorithms for bidirectional debugging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Caching function calls using precise dependencies",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimizations for Java",
+   "chairs": [
+    "Thomas Gross {Thomas R. Gross Dblpgxthomasrgross}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ABCD: eliminating array bounds checks on demand",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Field analysis: getting useful and low-cost interprocedural information",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An automatic object inlining optimization and its evaluation",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbgdxbhjayb": "163/1790-1",
+  "Dblphxlauriejhendren": "h/LaurieJHendren",
+  "Dblpkxjensknoop": "k/JensKnoop",
+  "Dblptxlindatorczon": "t/LindaTorczon",
+  "Dblpaxspamarasinghe": "a/SPAmarasinghe",
+  "Dblpexsjeggers": "e/SJEggers",
+  "Dblpaxaaiken": "a/AAiken",
+  "Dblpdxamerdiwan": "d/AmerDiwan",
+  "Dblpexdrengler": "e/DREngler",
+  "Dblpgxthomasrgross": "g/ThomasRGross"
+ }
+}

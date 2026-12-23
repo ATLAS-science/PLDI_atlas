@@ -1,0 +1,34 @@
+# PLDI 1989
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+A Framework for Construction and Evaluation of High-Level Specifications for Program Analysis Techniques | G. A. Venkatesh {G. A. Venkatesh Dblphbxdece}
+The Semantics of Program Dependence | Robert Cartwright {Robert Cartwright Dblpcxrcartwright}; Matthias Felleisen {Matthias Felleisen Dblpfxmfelleisen}
+Dependence Analysis for Pointer Variables | Susan Horwitz {Susan Horwitz Dblphxsusanhorwitz}; Phil Pfeiffer {Phil Pfeiffer Dblphdxdgch}; Thomas W. Reps {Thomas W. Reps Dblprxtwreps}
+A Technique for Summarizing Data Access and Its Use in Parallelism Enhancing Transformations | Vasanth Balasundaram {Vasanth Balasundaram Dblpafxfac}; Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}
+Automatic Generation of DAG Parallelism | Ron Cytron {Ron Cytron Dblpcxrcytron}; Michael Hind {Michael Hind Dblpeaxggfc}; Wilson C. Hsieh {Wilson C. Hsieh Dblpdbxbhge}
+Process Decomposition Through Locality of Reference | Anne Rogers {Anne Rogers Dblpcgxfad}; Keshav Pingali {Keshav Pingali Dblphbxfhdf}
+Mul-T: A High-Performance Parallel Lisp | David A. Kranz {David A. Kranz Dblpfdxggcj}; Robert H. Halstead Jr. {Robert H. Halstead Jr. Dblpdhxcfja}; Eric Mohr {Eric Mohr Dblphfxgibf}
+Parallel Compilation for a Parallel Machine | Thomas R. Gross {Thomas R. Gross Dblpgxthomasrgross}; Angelika Zobel {Angelika Zobel Dblphixigb}; Markus Zolg {Markus Zolg Dblpdhxgchg}
+Experience with CST: Programming and Implementation | Waldemar Horwat {Waldemar Horwat Dblpfaxjj}; Andrew A. Chien {Andrew A. Chien Dblpcxaachien}; William J. Dally {William J. Dally Dblpdxwjdally}
+A Fresh Look at Combinator Graph Reduction | Philip J. Koopman Jr. {Philip J. Koopman Jr. Dblpkxphilipkoopman}; Peter Lee {Peter Lee Dblplxpeterleeb}
+A VHDL Compiler Based on Attribute Grammar Methodology | Rodney Farrow {Rodney Farrow Dblpehxced}; Alec G. Stanculescu {Alec G. Stanculescu Dblphaxbgid}
+Higher-Order Attribute Grammars | Harald Vogt {Harald Vogt Dblpabxbhhd}; S. Doaitse Swierstra {S. Doaitse Swierstra Dblpsxsdswierstra}; Matthijs F. Kuiper {Matthijs F. Kuiper Dblpbexgaig}
+Customization: Optimizing Compiler Technology for SELF, A Dynamically-Typed Object-Oriented Programming Language | Craig Chambers {Craig Chambers Dblpcxcraigchambers}; David M. Ungar {David M. Ungar Dblpiexfjdh}
+An LR Substring Parser for Noncorrecting Syntax Error Recovery | Gordon V. Cormack {Gordon V. Cormack Dblpcxgvcormack}
+Scannerless NSLR(1) Parsing of Programming Languages | Daniel J. Salomon {Daniel J. Salomon Dblpfjxecj}; Gordon V. Cormack {Gordon V. Cormack Dblpcxgvcormack}
+Incremental Generation of Parsers | Jan Heering {Jan Heering Dblphxjanheering}; Paul Klint {Paul Klint Dblpkxpaulklint}; J. Rekers {J. Rekers Dblpfdxfcec}
+Type Inference in the Presence of Type Abstraction | Hans-Juergen Boehm {Hans-Juergen Boehm Dblpedxcddj}
+Type Reconstruction with First-Class Polymorphic Values | James W. O'Toole Jr. {James W. O'Toole Jr. Dblpiixghad}; David K. Gifford {David K. Gifford Dblpgxdavidkgifford}
+Reasoning about Continuations with Control Effects | Pierre Jouvelot {Pierre Jouvelot Dblphjxgda}; David K. Gifford {David K. Gifford Dblpgxdavidkgifford}
+BEG - A Generator for Efficient Back Ends | Helmut Emmelmann {Helmut Emmelmann Dblpjjxbchf}; Friedrich-Wilhelm Schröer {Friedrich-Wilhelm Schröer Dblpghxdhgc}; Rudolf Landwehr {Rudolf Landwehr Dblpbixfhcc}
+A Language for Writing Code Generators | Christopher W. Fraser {Christopher W. Fraser Dblpfxcwfraser}
+Inline Function Expansion for Compiling C Programs | Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}; Pohua P. Chang {Pohua P. Chang Dblpbjxbgji}
+Spill Code Minimization Techniques for Optimizing Compilers | David Bernstein {David Bernstein Dblpcexgde}; Dina Q. Goldin {Dina Q. Goldin Dblpgxdinaqgoldin}; Martin Charles Golumbic {Martin Charles Golumbic Dblpgxmcgolumbic}; Hugo Krawczyk {Hugo Krawczyk Dblpegxghbf}; Yishay Mansour {Yishay Mansour Dblpmxyishaymansour}; Itai Nahshon {Itai Nahshon Dblpcfxfbai}; Ron Y. Pinter {Ron Y. Pinter Dblphjxcjjh}
+Register Allocation via Clique Separators | Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}; Mary Lou Soffa {Mary Lou Soffa Dblpsxmarylousoffa}; Tim Steele {Tim Steele Dblpcjxedia}
+Coloring Heuristics for Register Allocation | Preston Briggs {Preston Briggs Dblpbcxfdbc}; Keith D. Cooper {Keith D. Cooper Dblpcxkeithdcooper}; Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}; Linda Torczon {Linda Torczon Dblptxlindatorczon}
+On-The-Fly Detection of Access Anomalies | Edith Schonberg {Edith Schonberg Dblpcbxgbgb}
+Determining Average Program Execution Times and their Variance | Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}
+Generational Reference Counting: A Reduced-Communication Distributed Storage Reclamation Scheme | Benjamin Goldberg {Benjamin Goldberg Dblpfhxbfce}
+Experiences Creating a Portable Cedar | Russell R. Atkinson {Russell R. Atkinson Dblpgdxbbdh}; Alan J. Demers {Alan J. Demers Dblpadxfiga}; Carl Hauser {Carl Hauser Dblphxcarlhhauser}; Christian Jacobi {Christian Jacobi Dblpdfxchbi}; Peter Kessler {Peter Kessler Dblpgcxiji}; Mark D. Weiser {Mark D. Weiser Dblpwxmarkweiser}
+Demonic Memories for Process Histories | Paul R. Wilson {Paul R. Wilson Dblpedxbjabyb}; Thomas G. Moher {Thomas G. Moher Dblpcaxdcbe}
+Unified Management of Registers and Cache Using Liveness and Cache Bypass | Chi-Hung Chi {Chi-Hung Chi Dblpdbxbaaab}; Henry G. Dietz {Henry G. Dietz Dblpdxhenrygdietz}

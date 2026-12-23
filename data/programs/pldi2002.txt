@@ -1,0 +1,53 @@
+# PLDI 2002
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://engineering.upenn.edu/~sweirich/types/archive/1999-2003/msg01062.html (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 28 papers of the proceedings placed in their sessions, 8 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   The titles of the two invited talks were not announced; the second speaker was the winner of the SIGPLAN achievement award.
+@session Type Systems | Oege de Moor {Oege de Moor Dblpmxoegedemoor}
+Flow-Sensitive Type Qualifiers | Jeffrey S. Foster {Jeffrey S. Foster Dblpbixcafa}; Tachio Terauchi {Tachio Terauchi Dblpjgxiij}; Alex Aiken {Alex Aiken Dblpaxaaiken}
+Adoption and Focus: Practical Linear Types for Imperative Programming | Manuel Fähndrich {Manuel Fähndrich Dblpfxmanuelfahndrich}; Robert DeLine {Robert DeLine Dblpdxrobertdeline}
+@session Register Allocation and Value Numbering | Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}
+Fast Copy Coalescing and Live-Range Identification | Zoran Budimlic {Zoran Budimlic Dblpigxdeic}; Keith D. Cooper {Keith D. Cooper Dblpcxkeithdcooper}; Timothy J. Harvey {Timothy J. Harvey Dblpiaxbgfa}; Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}; Timothy S. Oberg {Timothy S. Oberg Dblpjcxbjbd}; Steven W. Reeves {Steven W. Reeves Dblpggxecac}
+Preference-Directed Graph Coloring | Akira Koseki {Akira Koseki Dblpigxcghg}; Hideaki Komatsu {Hideaki Komatsu Dblpcbxfcie}; Toshio Nakatani {Toshio Nakatani Dblpfhxggaj}
+A Sparse Algorithm for Predicated Global Value Numbering | Karthik Gargi {Karthik Gargi Dblphdxcfcf}
+@session Program Correctness | Rita Loogen {Rita Loogen Dblplxritaloogen}
+ESP: Path-Sensitive Program Verification in Polynomial Time | Manuvir Das {Manuvir Das Dblpdxmanuvirdas}; Sorin Lerner {Sorin Lerner Dblpbbxdgee}; Mark Seigle {Mark Seigle Dblpaexddfb}
+A System and Language for Building System-Specific, Static Analyses | Seth Hallem {Seth Hallem Dblpjhxgedh}; Benjamin Chelf {Benjamin Chelf Dblpcixcddd}; Yichen Xie {Yichen Xie Dblpxxyichenxie}; Dawson R. Engler {Dawson R. Engler Dblpexdrengler}
+Deriving Specialized Program Analyses for Certifying Component-Client Conformance | G. Ramalingam {G. Ramalingam Dblprxgramalingam}; Alex Varshavsky {Alex Varshavsky Dblpvxalexvarshavsky}; John Field {John Field Dblphcxeaed}; Deepak Goyal {Deepak Goyal Dblpgexbcba}; Shmuel Sagiv {Mooly Sagiv Dblpsxssagiv}
+@session Profiling and Speculation | Barbara Ryder {Barbara G. Ryder Dblprxbarbaragryder}
+Profile-Guided Code Compression | Saumya K. Debray {Saumya K. Debray Dblpdxskdebray}; William S. Evans {William S. Evans Dblpexwsevans}
+Profile-Directed Optimization of Event-Based Programs | Mohan Rajagopalan {Mohan Rajagopalan Dblphixgjfe}; Saumya K. Debray {Saumya K. Debray Dblpdxskdebray}; Matti A. Hiltunen {Matti A. Hiltunen Dblpdexbdag}; Richard D. Schlichting {Richard D. Schlichting Dblpsxricharddschlichting}
+Post-Pass Binary Adaptation for Software-Based Speculative Precomputation | Shih-Wei Liao {Shih-Wei Liao Dblplxshihweiliao}; Perry H. Wang {Perry H. Wang Dblpejxegid}; Hong Wang {Hong Wang Dblpwxhongwangd}; John Paul Shen {John Paul Shen Dblpjjxbehh}; Gerolf Hoflehner {Gerolf Hoflehner Dblpfaxiai}; Daniel M. Lavery {Daniel M. Lavery Dblphdxebga}
+@session Garbage Collection | David Detlefs {David Detlefs Dblpgbxhce}
+A Parallel, Incremental and Concurrent GC for Servers | Yoav Ossia {Yoav Ossia Dblpbfxbhf}; Ori Ben-Yitzhak {Ori Ben-Yitzhak Dblpebxfbfj}; Irit Goft {Irit Goft Dblpffxgafh}; Elliot K. Kolodner {Elliot K. Kolodner Dblpfixbfef}; Victor Leikehman {Victor Leikehman Dblpbfxcgeg}; Avi Owshanko {Avi Owshanko Dblpjjxbeej}
+Combining Region Inference and Garbage Collection | Niels Hallenberg {Niels Hallenberg Dblphcxgeci}; Martin Elsman {Martin Elsman Dblpjhxcagb}; Mads Tofte {Mads Tofte Dblpjbxgffc}
+Beltway: Getting Around Garbage Collection Gridlock | Stephen M. Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}; Richard E. Jones {Richard E. Jones Dblpjxrichardjones}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}; J. Eliot B. Moss {J. Eliot B. Moss Dblpmxjeliotbmoss}
+@session Hardware-Conscious Optimizations | Yanhong Annie Liu {Yanhong A. Liu Dblpabxdjic}
+A Compiler Approach to Fast Hardware Design Space Exploration in FPGA-based Systems | Byoungro So {Byoungro So Dblpgexcjhc}; Mary W. Hall {Mary W. Hall Dblphxmarywhall}; Pedro C. Diniz {Pedro C. Diniz Dblpdxpedrocdiniz}
+Space-Time Trade-Off Optimization for a Class of Electronic Structure Calculations | Daniel Cociorva {Daniel Cociorva Dblpgdxgbac}; Gerald Baumgartner {Gerald Baumgartner Dblpbaxbdaa}; Chi-Chung Lam {Chi-Chung Lam Dblpjaxdbhg}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}; J. Ramanujam {J. Ramanujam Dblprxjramanujam}; Marcel Nooijen {Marcel Nooijen Dblpcexgaci}; David E. Bernholdt {David E. Bernholdt Dblpahxfbhd}; Robert J. Harrison {Robert J. Harrison Dblphaxdgeg}
+Effective Sign Extension Elimination | Motohiro Kawahito {Motohiro Kawahito Dblphcxccdd}; Hideaki Komatsu {Hideaki Komatsu Dblpcbxfcie}; Toshio Nakatani {Toshio Nakatani Dblpfhxggaj}
+@session Dynamic Prefetching and Cache Optimizations | Michal Cierniak {Michal Cierniak Dblpdgxecea}
+Dynamic Hot Data Stream Prefetching for General-Purpose Programs | Trishul M. Chilimbi {Trishul M. Chilimbi Dblpjjxcjeb}; Martin Hirzel {Martin Hirzel Dblpdexgedb}
+Efficient Discovery of Regular Stride Patterns in Irregular Programs | Youfeng Wu {Youfeng Wu Dblpbexdbi}
+Static Load Classification for Improving the Value Predictability of Data-Cache Misses | Martin Burtscher {Martin Burtscher Dblpjdxjad}; Amer Diwan {Amer Diwan Dblpdxamerdiwan}; Matthias Hauswirth {Matthias Hauswirth Dblphxmatthiashauswirth}
+@session Analysis of Object-Oriented Programs | Jan Vitek {Jan Vitek Dblpvxjanvitek}
+Extended Static Checking for Java | Cormac Flanagan {Cormac Flanagan Dblpfxcormacflanagan}; K. Rustan M. Leino {K. Rustan M. Leino Dblplxkrmleino}; Mark Lillibridge {Mark Lillibridge Dblpjjxgaji}; Greg Nelson {Greg Nelson Dblpfexedfj}; James B. Saxe {James B. Saxe Dblpjfxbiaf}; Raymie Stata {Raymie Stata Dblpgaxfcei}
+Using Data Groups to Specify and Check Side Effects | K. Rustan M. Leino {K. Rustan M. Leino Dblplxkrmleino}; Arnd Poetzsch-Heffter {Arnd Poetzsch-Heffter Dblpgfxfjcd}; Yunhong Zhou {Yunhong Zhou Dblpifxefgh}
+Efficient and Precise Datarace Detection for Multithreaded Object-Oriented Programs | Jong-Deok Choi {Jong-Deok Choi Dblpihxbefj}; Keunwoo Lee {Keunwoo Lee Dblpdhxbhbc}; Alexey Loginov {Alexey Loginov Dblpbaxbfcj}; Robert O'Callahan {Robert O'Callahan Dblpfbxgcd}; Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}; Manu Sridharan {Manu Sridharan Dblpidxcffj}
+@session Language Design and Implementation Issues | Andrew C. Myers {Andrew C. Myers Dblpmxandrewcmyers}
+Maya: Multiple-Dispatch Syntax Extension in Java | Jason Baker {Jason Baker Dblpgjxcddf}; Wilson C. Hsieh {Wilson C. Hsieh Dblpdbxbhge}
+Region-Based Memory Management in Cyclone | Dan Grossman {Dan Grossman Dblpgxdangrossman}; J. Gregory Morrisett {Greg Morrisett Dblpmxjgmorrisett}; Trevor Jim {Trevor Jim Dblpcbxcgch}; Michael W. Hicks {Michael W. Hicks Dblphxmichaelwhicks}; Yanling Wang {Yanling Wang Dblpijxije}; James Cheney {James Cheney Dblpjgxdcfd}
+MaJIC: Compiling MATLAB for Speed and Responsiveness | George Almási {George Almási Dblpaxgeorgealmasi}; David A. Padua {David A. Padua Dblppxdavidapadua}
+@session High Performance and Real-Time Issues | Charles Consel {Charles Consel Dblpcxcconsel}
+Denali: A Goal-directed Superoptimizer | Rajeev Joshi {Rajeev Joshi Dblpfaxbdai}; Greg Nelson {Greg Nelson Dblpfexedfj}; Keith H. Randall {Keith H. Randall Dblpiaxcdjd}
+The Embedded Machine: Predictable, Portable Real-Time Code | Thomas A. Henzinger {Thomas A. Henzinger Dblphxthomasahenzinger}; Christoph M. Kirsch {Christoph M. Kirsch Dblpkxcmkirsch}
+@session Invited talks | Hans Boehm {Hans-Juergen Boehm Dblpedxcddj}; Norman Ramsey {Norman Ramsey Dblprxnormanramsey}
+@invited Invited talk of Robin Milner | Robin Milner {Robin Milner Dblpmxrobinmilner}
+@session Tutorials | 
+@talk Tutorial: Teaching Compiler Construction: A Balanced Approach | Keith D. Cooper {Keith D. Cooper Dblpcxkeithdcooper}
+@talk Tutorial: Teaching a Basic Course on Compilers | Thomas Gross {Thomas R. Gross Dblpgxthomasrgross}
+@talk Tutorial: The Four Compiler Courses at Purdue University | Jens Palsberg {Jens Palsberg Dblppxjpalsberg}
+@talk Tutorial: On the Run - Building Dynamic Program Modifiers for Optimization, Introspection and Security | Saman P. Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}; Evelyn Duesterwald {Evelyn Duesterwald Dblpbixfddf}
+@talk Tutorial: Building a Robust Retargetable Compiler Infrastructure: The Zephyr Experience | Jack Davidson {Jack W. Davidson Dblpdxjwdavidson}
+@talk Tutorial: The Design and Implementation of the Jikes RVM Optimizing Compiler | Stephen Fink {Stephen J. Fink Dblpfxstephenfink}; Michael Hind {Michael Hind Dblpeaxggfc}
+@talk Tutorial: Building Compilers for Embedded Systems: Issues and Tools | Rainer Leupers {Rainer Leupers Dblpbexgdag}

@@ -1,0 +1,52 @@
+# PLDI 1994
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://compilers.iecc.com/comparch/article/94-04-175 (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 30 papers of the proceedings placed in their sessions, 6 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Session 1 | Rishiyur Nikhil {Rishiyur S. Nikhil Dblpjbxdeg}
+Is Continuation-Passing Useful for Data Flow Analysis? | Amr Sabry {Amr Sabry Dblpgfxgjde}; Matthias Felleisen {Matthias Felleisen Dblpfxmfelleisen}
+Separate Compilation for Standard ML | Andrew W. Appel {Andrew W. Appel Dblpaxawappel}; David B. MacQueen {David B. MacQueen Dblpiexddid}
+Lazy Functional State Threads | John Launchbury {John Launchbury Dblplxjlaunchbury}; Simon L. Peyton Jones {Simon L. Peyton Jones Dblpjxsimonlpeytonjones}
+@session Session 2 | Peter Markstein {Peter W. Markstein Dblpjbxbegf}
+VLIW Compilation Techniques in a Superscalar Environment | Kemal Ebcioglu {Kemal Ebcioglu Dblpgfxgjad}; Randy D. Groves {Randy D. Groves Dblpghxfdi}; Ki-Chang Kim {Ki-Chang Kim Dblpaaxedci}; Gabriel M. Silberman {Gabriel M. Silberman Dblpejxfbjc}; Isaac Ziv {Isaac Ziv Dblpjhxfedi}
+Link-Time Optimization of Address Calculation on a 64-bit Architecture | Amitabh Srivastava {Amitabh Srivastava Dblpggxbdbb}; David W. Wall {David W. Wall Dblpjdxbhj}
+Division by Invariant Integers using Multiplication | Torbjörn Granlund {Torbjörn Granlund Dblphjxceij}; Peter L. Montgomery {Peter L. Montgomery Dblpidxccae}
+@session Session 3 | Tom Marlowe {Thomas J. Marlowe Dblpfixdddd}
+Precise Compile-Time Performance Prediction for Superscalar-Based Computers | Ko-Yang Wang {Ko-Yang Wang Dblpbdxghcc}
+Accurate Static Estimators for Program Optimization | Tim A. Wagner {Tim A. Wagner Dblpcgxehcd}; Vance Maverick {Vance Maverick Dblpfbxbe}; Susan L. Graham {Susan L. Graham Dblpdbxggeh}; Michael A. Harrison {Michael A. Harrison Dblphxmichaelaharrison}
+Improving Semi-static Branch Prediction by Code Replication | Andreas Krall {Andreas Krall Dblpkxandreaskrall}
+@session Session 4 | Michael Wolfe {Michael Wolfe Dblpacxbce}
+GIVE-N-TAKE - A Balanced Code Placement Framework | Reinhard von Hanxleden {Reinhard von Hanxleden Dblpbhxbigh}; Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}
+Counting Solutions to Presburger Formulas: How and Why | William W. Pugh {William W. Pugh Dblppxwilliampugh}
+Parallelizing Complex Scans and Reductions | Allan L. Fisher {Allan L. Fisher Dblpfixegif}; Anwar M. Ghuloum {Anwar M. Ghuloum Dblpfgxeafj}
+@session Session 5 | Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}
+Partial Dead Code Elimination | Jens Knoop {Jens Knoop Dblpkxjensknoop}; Oliver Rüthing {Oliver Rüthing Dblpaaxccj}; Bernhard Steffen {Bernhard Steffen Dblpsxbernhardsteffen}
+Effective Partial Redundancy Elimination | Preston Briggs {Preston Briggs Dblpbcxfdbc}; Keith D. Cooper {Keith D. Cooper Dblpcxkeithdcooper}
+The Program Structure Tree: Computing Control Regions in Linear Time | Richard Johnson {Richard Johnson Dblphaxcaae}; David Pearson {David Pearson Dblpcjxdedf}; Keshav Pingali {Keshav Pingali Dblphbxfhdf}
+@session Session 6 | Benjamin Zorn {Benjamin G. Zorn Dblpzxbgzorn}
+Memory Access Coalescing: A technique for Eliminating Redundant memory Accesses | Jack W. Davidson {Jack W. Davidson Dblpdxjwdavidson}; Sanjay Jinturkar {Sanjay Jinturkar Dblpbhxgcig}
+ATOM - A System for Building Customized Program Analysis Tools | Amitabh Srivastava {Amitabh Srivastava Dblpggxbdbb}; Alan Eustace {Alan Eustace Dblpagxdaje}
+Cache Performance of Garbage-Collected Programs | Mark B. Reinhold {Mark B. Reinhold Dblpdjxhjf}
+@session Session 7 | G. A. Venkatesh {G. A. Venkatesh Dblphbxdece}
+A General Data Dependence Test for Dynamic, Pointer-Based Data Structures | Joseph Hummel {Joseph Hummel Dblphexfef}; Laurie J. Hendren {Laurie J. Hendren Dblphxlauriejhendren}; Alexandru Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}
+Interprocedural May-Alias Analysis for Pointers: Beyond k-limiting | Alain Deutsch {Alain Deutsch Dblpebxdif}
+Context-Sensitive Interprocedural Points-to Analysis in the Presence of Function Pointers | Maryam Emami {Maryam Emami Dblpcaxcaga}; Rakesh Ghiya {Rakesh Ghiya Dblpaexdede}; Laurie J. Hendren {Laurie J. Hendren Dblphxlauriejhendren}
+@session Session 8 | Linda Torczon {Linda Torczon Dblptxlindatorczon}
+Zero-cost Range Splitting | Steven M. Kurlander {Steven M. Kurlander Dblpcaxbdea}; Charles N. Fischer {Charles N. Fischer Dblpfxcnfischer}
+register Allocation over the Program Dependence Graph | Cindy Norris {Cindy Norris Dblpnxcindynorris}; Lori L. Pollock {Lori L. Pollock Dblppxllpollock}
+@session Session 9 | Anne Rogers {Anne Rogers Dblpcgxfad}
+Debugging of Globally Optimized Programs Using Data Flow Analysis | Roland Wismüller {Roland Wismüller Dblphdxbdid}
+Efficient Detection of All Pointer and Array Access Errors | Todd M. Austin {Todd M. Austin Dblpaxtoddmaustin}; Scott E. Breach {Scott E. Breach Dblpfjxdia}; Gurindar S. Sohi {Gurindar S. Sohi Dblpsxgurindarssohi}
+On Slicing Programs with Jump Statements | Hiralal Agrawal {Hiralal Agrawal Dblpgcxfegc}
+Optimal Tracing and Incremental Reexecution for Debugging Long-Running Programs | Robert H. B. Netzer {Robert H. B. Netzer Dblpabxbaja}; Mark H. Weaver {Mark H. Weaver Dblpcdxgjdi}
+@session Session 10 | Craig Chambers {Craig Chambers Dblpcxcraigchambers}
+Optimizing Dynamically-Dispatched Calls with Run-Time Type Feedback | Urs Hölzle {Urs Hölzle Dblphxursholzle}; David M. Ungar {David M. Ungar Dblpiexfjdh}
+Type Analysis of Prolog Using Type Graphs | Pascal Van Hentenryck {Pascal Van Hentenryck Dblphxpvhentenryck}; Agostino Cortesi {Agostino Cortesi Dblpcxacortesi}; Baudouin Le Charlier {Baudouin Le Charlier Dblpahxecdd}
+Backtracking without Trailing in CLP(RLin) | Pascal Van Hentenryck {Pascal Van Hentenryck Dblphxpvhentenryck}; Viswanath Ramachandran {Viswanath Ramachandran Dblpaaxfceb}
+@session Invited talks | 
+@invited Principled Design of Programming Languages | Guy L. Steele Jr. {Guy L. Steele Jr. Dblpsxguylsteelejr}
+@invited A Perspective on Languages and Compilers | Frances Allen {Frances E. Allen Dblpaxfeallen}
+@session Tutorials | 
+@talk Tutorial: Functional Programming Languages | Benjamin Goldberg {Benjamin Goldberg Dblpfhxbfce}
+@talk Tutorial: Object Oriented Language Paradigm and C++ | Stan Lippman {Stanley B. Lippman Dblpijxbghh}
+@talk Tutorial: Compiler Construction | Ron Cytron {Ron Cytron Dblpcxrcytron}
+@talk Tutorial: Compiling for Parallelism | Guy L. Steele Jr. {Guy L. Steele Jr. Dblpsxguylsteelejr}

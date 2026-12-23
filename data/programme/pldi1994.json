@@ -1,0 +1,313 @@
+{
+ "year": 1994,
+ "source": "https://compilers.iecc.com/comparch/article/94-04-175",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Session 1",
+   "chairs": [
+    "Rishiyur Nikhil {Rishiyur S. Nikhil Dblpjbxdeg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Is Continuation-Passing Useful for Data Flow Analysis?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Separate Compilation for Standard ML",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lazy Functional State Threads",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2",
+   "chairs": [
+    "Peter Markstein {Peter W. Markstein Dblpjbxbegf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "VLIW Compilation Techniques in a Superscalar Environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Link-Time Optimization of Address Calculation on a 64-bit Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Division by Invariant Integers using Multiplication",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3",
+   "chairs": [
+    "Tom Marlowe {Thomas J. Marlowe Dblpfixdddd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Precise Compile-Time Performance Prediction for Superscalar-Based Computers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accurate Static Estimators for Program Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Semi-static Branch Prediction by Code Replication",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4",
+   "chairs": [
+    "Michael Wolfe {Michael Wolfe Dblpacxbce}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GIVE-N-TAKE - A Balanced Code Placement Framework",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Counting Solutions to Presburger Formulas: How and Why",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallelizing Complex Scans and Reductions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5",
+   "chairs": [
+    "Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Partial Dead Code Elimination",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Effective Partial Redundancy Elimination",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Program Structure Tree: Computing Control Regions in Linear Time",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6",
+   "chairs": [
+    "Benjamin Zorn {Benjamin G. Zorn Dblpzxbgzorn}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Memory Access Coalescing: A technique for Eliminating Redundant memory Accesses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ATOM - A System for Building Customized Program Analysis Tools",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cache Performance of Garbage-Collected Programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7",
+   "chairs": [
+    "G. A. Venkatesh {G. A. Venkatesh Dblphbxdece}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A General Data Dependence Test for Dynamic, Pointer-Based Data Structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interprocedural May-Alias Analysis for Pointers: Beyond k-limiting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Context-Sensitive Interprocedural Points-to Analysis in the Presence of Function Pointers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8",
+   "chairs": [
+    "Linda Torczon {Linda Torczon Dblptxlindatorczon}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Zero-cost Range Splitting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "register Allocation over the Program Dependence Graph",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9",
+   "chairs": [
+    "Anne Rogers {Anne Rogers Dblpcgxfad}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Debugging of Globally Optimized Programs Using Data Flow Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Detection of All Pointer and Array Access Errors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Slicing Programs with Jump Statements",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Tracing and Incremental Reexecution for Debugging Long-Running Programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10",
+   "chairs": [
+    "Craig Chambers {Craig Chambers Dblpcxcraigchambers}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimizing Dynamically-Dispatched Calls with Run-Time Type Feedback",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Type Analysis of Prolog Using Type Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Backtracking without Trailing in CLP(RLin)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Principled Design of Programming Languages",
+     "authors": [
+      "Guy L. Steele Jr. {Guy L. Steele Jr. Dblpsxguylsteelejr}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "A Perspective on Languages and Compilers",
+     "authors": [
+      "Frances Allen {Frances E. Allen Dblpaxfeallen}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Functional Programming Languages",
+     "authors": [
+      "Benjamin Goldberg {Benjamin Goldberg Dblpfhxbfce}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Object Oriented Language Paradigm and C++",
+     "authors": [
+      "Stan Lippman {Stanley B. Lippman Dblpijxbghh}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Compiler Construction",
+     "authors": [
+      "Ron Cytron {Ron Cytron Dblpcxrcytron}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Compiling for Parallelism",
+     "authors": [
+      "Guy L. Steele Jr. {Guy L. Steele Jr. Dblpsxguylsteelejr}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpjbxdeg": "91/346",
+  "Dblpjbxbegf": "91/1465",
+  "Dblpfixdddd": "58/3333",
+  "Dblpacxbce": "02/124",
+  "Dblpgxrajivgupta": "g/RajivGupta",
+  "Dblpzxbgzorn": "z/BGZorn",
+  "Dblphbxdece": "71/3424",
+  "Dblptxlindatorczon": "t/LindaTorczon",
+  "Dblpcgxfad": "26/503",
+  "Dblpcxcraigchambers": "c/CraigChambers",
+  "Dblpsxguylsteelejr": "s/GuyLSteeleJr",
+  "Dblpaxfeallen": "a/FEAllen",
+  "Dblpfhxbfce": "57/1524",
+  "Dblpijxbghh": "89/1677",
+  "Dblpcxrcytron": "c/RCytron"
+ }
+}

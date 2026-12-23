@@ -1,0 +1,506 @@
+{
+ "year": 2017,
+ "source": "https://pldi17.sigplan.org/track/pldi-2017-papers",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Compiler Optimizations",
+   "chairs": [
+    "Uday Bondhugula {Uday Bondhugula Dblpfjxdgce}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cache locality optimization for recursive programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fusing effectful comprehensions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generalizations of the theory and deployment of triangular inequality for compiler-based strength reduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Alive-Infer: data-driven precondition inference for peephole optimizations in LLVM",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning and Probabilistic",
+   "chairs": [
+    "Swarat Chaudhuri {Swarat Chaudhuri Dblpdhxgbaa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DemoMatch: API discovery from demonstrations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Similarity of binaries through re-optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesizing program input grammars",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compiling Markov chain Monte Carlo algorithms for probabilistic modeling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Concurrency Analysis",
+   "chairs": [
+    "Jeff Huang {Jeff Huang Dblpgixehagyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "BARRACUDA: binary-level analysis of runtime RAces in CUDA programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BigFoot: static check placement for dynamic race detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic race prediction in linear time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Systematic black-box analysis of collaborative web applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Language Implementation",
+   "chairs": [
+    "David F. Bacon {David F. Bacon Dblpbxdavidfbacon}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bringing the web up to speed with WebAssembly",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Miniphases: compilation using modular and efficient tree transformations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Proactive and adaptive energy-aware programming with mixed typechecking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simple, fast, and safe manual memory management",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Static Analysis",
+   "chairs": [
+    "Loris D'Antoni {Loris D'Antoni Dblpifxhha}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Compositional recurrence analysis revisited",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Context transformations for pointer analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient and precise points-to analysis: modeling the heap by merging equivalent automata",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Static deadlock detection for asynchronous C# programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Dynamic Analysis and Testing",
+   "chairs": [
+    "Michael Pradel {Michael Pradel Dblpcfxcbii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Achieving high coverage for floating-point code via unconstrained programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Instruction punning: lightweight instrumentation for x86-64",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low overhead dynamic binary translation on ARM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Skeletal program enumeration for rigorous compiler testing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Static Analysis and Security",
+   "chairs": [
+    "Mayur Naik {Mayur Naik Dblpjcxghje}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Decomposition instead of self-composition for proving the absence of timing channels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic program inversion using symbolic transducers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Control-flow recovery from partial failure reports",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rigorous analysis of software countermeasures against cache attacks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Synthesis",
+   "chairs": [
+    "Sasa Misailovic {Sasa Misailovic Dblpaaxehde}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Component-based synthesis of table consolidation and transformation tasks from examples",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Network configuration synthesis with abstract topologies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesizing highly expressive SQL queries from input-output examples",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesizing memory models from framework sketches and Litmus tests",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Functional Programming and Correctness",
+   "chairs": [
+    "Francesco Logozzo {Francesco Logozzo Dblpjcxd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Compiling without continuations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FunTAL: reasonably mixing a functional language with assembly",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HoTTSQL: proving query rewrites with univalent SQL semantics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Levity polymorphism",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallelization and Concurrency",
+   "chairs": [
+    "Milind Kulkarni {Milind Kulkarni Dblpehxbaad}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Synthesis of divide and conquer parallelism for loops",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Futhark: purely functional GPU-programming with nested parallelism and in-place array updates",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gradual synthesis for static parallelization of single-pass array-processing programs",
+     "authors": []
+    },
+    {
+     "kind": "journal",
+     "title": "Verifying Invariants of Lock-Free Data Structures with Rely-Guarantee and Refinement Types",
+     "authors": [
+      "Colin S. Gordon {Colin S. Gordon Dblphhxbbdgi}",
+      "Michael D. Ernst {Michael D. Ernst Dblpexmdernst}",
+      "Dan Grossman {Dan Grossman Dblpgxdangrossman}",
+      "Matthew J. Parkinson {Matthew J. Parkinson Dblpbjxfeed}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Verified Computation",
+   "chairs": [
+    "Alvin Cheung {Alvin Cheung Dblpbgxejbf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A formally verified compiler for Lustre",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flatten and conquer: a framework for efficient analysis of string constraints",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Correctness",
+   "chairs": [
+    "Joseph Devietti {Joseph Devietti Dblpidxdjie}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Repairing sequential consistency in C/C++11",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Taming undefined behavior in LLVM",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Systems and Performance",
+   "chairs": [
+    "Dan Grossman {Dan Grossman Dblpgxdangrossman}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Low-synchronization, mostly lock-free, elastic scheduling for streaming runtimes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Practical partial evaluation for high-performance dynamic language runtimes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Responsive parallel computation: bridging competitive and cooperative threading",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "StreamQRE: modular specification and efficient evaluation of quantitative queries over streaming data",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Bug detection in JavaScript web apps using the SAFE framework",
+     "authors": [
+      "Sukyoung Ryu {Sukyoung Ryu Dblpadxchga}",
+      "Alexander Jordan {Alexander Jordan Dblpbcbxcgda}",
+      "Dongsun Kim {Dongsun Kim Dblpbaxcfabyb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Building your own modular static analyzer with Facebook Infer",
+     "authors": [
+      "Dino Distefano {Dino Distefano Dblpjbxgjfb}",
+      "Peter O'Hearn {Peter W. O'Hearn Dblpoxpeterwohearn}",
+      "Sam Blackshear {Sam Blackshear Dblpigxiaai}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Engineering Static Analyzers with Soufflé",
+     "authors": [
+      "Bernhard Scholz {Bernhard Scholz Dblpdfxcide}",
+      "Herbert Jordan {Herbert Jordan Dblpfixecea}",
+      "Pavle Subotic {Pavle Subotic Dblpbcexijha}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Graal: High Performance Compilation for Managed Languages",
+     "authors": [
+      "Christian Wimmer {Christian Wimmer Dblpfjxfdjf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: P4: Programming the Network Data Plane",
+     "authors": [
+      "Nate Foster {Nate Foster Dblpbfxdcfd}",
+      "Cole Schlesinger {Cole Schlesinger Dblpdbxbaaci}",
+      "Calin Cascaval {Calin Cascaval Dblpcxcalincascaval}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Polyhedral Compilation",
+     "authors": [
+      "Tobias Grosser {Tobias Grosser Dblpjbxjcdb}",
+      "Oleksandr Zinenko {Oleksandr Zinenko Dblpbfhxciad}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Refinement Types for Program Verification and Synthesis",
+     "authors": [
+      "Niki Vazou {Niki Vazou Dblpafxbaecj}",
+      "Nadia Polikarpova {Nadia Polikarpova Dblpbdxheij}",
+      "Ranjit Jhala {Ranjit Jhala Dblpehxecee}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Scala, LMS and Delite for High-Performance DSLs and Program Generators",
+     "authors": [
+      "Tiark Rompf {Tiark Rompf Dblpbjxhdhd}",
+      "Kunle Olukotun {Kunle Olukotun Dblpoxkunleolukotun}",
+      "Markus Püschel {Markus Püschel Dblpdhxgdff}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: WALA Hack-A-Thon",
+     "authors": [
+      "Julian Dolby {Julian Dolby Dblpaixhaci}",
+      "Karim Ali {Karim Ali Dblpccxhchbyb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Writing Verified Programs in CakeML",
+     "authors": [
+      "Ramana Kumar {Ramana Kumar Dblpdaxidcb}",
+      "Michael Norrish {Michael Norrish Dblpbaxdefh}",
+      "Scott Owens {Scott Owens Dblpihxdbcb}",
+      "Magnus O. Myreen {Magnus O. Myreen Dblpjcxcjff}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpfjxdgce": "59/3624",
+  "Dblpdhxgbaa": "37/6100",
+  "Dblpgixehagyb": "68/4706-1",
+  "Dblpbxdavidfbacon": "b/DavidFBacon",
+  "Dblpifxhha": "85/770",
+  "Dblpcfxcbii": "25/2188",
+  "Dblpjcxghje": "92/6794",
+  "Dblpaaxehde": "00/4734",
+  "Dblpjcxd": "92/3",
+  "Dblphhxbbdgi": "77/11368",
+  "Dblpexmdernst": "e/MDErnst",
+  "Dblpgxdangrossman": "g/DanGrossman",
+  "Dblpbjxfeed": "19/5443",
+  "Dblpehxbaad": "47/1003",
+  "Dblpbgxejbf": "16/4915",
+  "Dblpidxdjie": "83/3984",
+  "Dblpadxchga": "03/2760",
+  "Dblpbcbxcgda": "121/2630",
+  "Dblpbaxcfabyb": "10/2501-1",
+  "Dblpjbxgjfb": "91/6951",
+  "Dblpoxpeterwohearn": "o/PeterWOHearn",
+  "Dblpigxiaai": "86/8008",
+  "Dblpdfxcide": "35/2834",
+  "Dblpfixecea": "58/4240",
+  "Dblpbcexijha": "124/8970",
+  "Dblpfjxfdjf": "59/5395",
+  "Dblpbfxdcfd": "15/3253",
+  "Dblpdbxbaaci": "31/10028",
+  "Dblpcxcalincascaval": "c/CalinCascaval",
+  "Dblpjbxjcdb": "91/9231",
+  "Dblpbfhxciad": "157/2803",
+  "Dblpafxbaecj": "05/10429",
+  "Dblpbdxheij": "13/7489",
+  "Dblpehxecee": "47/4244",
+  "Dblpbjxhdhd": "19/7373",
+  "Dblpoxkunleolukotun": "o/KunleOlukotun",
+  "Dblpdhxgdff": "37/6355",
+  "Dblpaixhaci": "08/7028",
+  "Dblpccxhchbyb": "22/7271-1",
+  "Dblpdaxidcb": "30/8321",
+  "Dblpbaxdefh": "10/3457",
+  "Dblpihxdbcb": "87/3121",
+  "Dblpjcxcjff": "92/2955"
+ }
+}

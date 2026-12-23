@@ -1,0 +1,34 @@
+# PLDI 1997
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Simple Translation of Goal-Directed Evaluation | Todd A. Proebsting {Todd A. Proebsting Dblppxtaproebsting}
+Automatic Inline Allocation of Objects | Julian Dolby {Julian Dolby Dblpaixhaci}
+A Member Lookup Algorithm for C++ | G. Ramalingam {G. Ramalingam Dblprxgramalingam}; Harini Srinivasan {Harini Srinivasan Dblpihxbfjf}
+Incremental Analysis of real Programming Languages | Tim A. Wagner {Tim A. Wagner Dblpcgxehcd}; Susan L. Graham {Susan L. Graham Dblpdbxggeh}
+Flick: A Flexible, Optimizing IDL Compiler | Eric Eide {Eric Eide Dblpexericeide}; Kevin Frei {Kevin Frei Dblpadxfcid}; Bryan Ford {Bryan Ford Dblpfxbryanford}; Jay Lepreau {Jay Lepreau Dblplxjaylepreau}; Gary Lindstrom {Gary Lindstrom Dblplxgarylindstrom}
+Reverse Interpretation + Mutation Analysis = Automatic Retargeting | Christian S. Collberg {Christian S. Collberg Dblpcxchristianscollberg}
+Dynamic Feedback: An Effective Technique for Adaptive Computing | Pedro C. Diniz {Pedro C. Diniz Dblpdxpedrocdiniz}; Martin C. Rinard {Martin C. Rinard Dblprxmartincrinard}
+Exploiting Hardware Performance Counters with Flow and Context Sensitive Profiling | Glenn Ammons {Glenn Ammons Dblpjcxdada}; Thomas Ball {Thomas Ball Dblpcjgxbfheyb}; James R. Larus {James R. Larus Dblplxjamesrlarus}
+Generational Garbage Collection and the Radioactive Decay Model | William D. Clinger {William D. Clinger Dblpcdxcfgj}; Lars Thomas Hansen {Lars Thomas Hansen Dblpiixfbbb}
+tcc: A System for Fast, Flexible, and High-level Dynamic Code Generation | Massimiliano Poletto {Massimiliano Poletto Dblpcexfbgc}; Dawson R. Engler {Dawson R. Engler Dblpexdrengler}; M. Frans Kaashoek {M. Frans Kaashoek Dblpkxmfranskaashoek}
+Interprocedural Dataflow Analysis in an Executable Optimizer | David W. Goodwin {David W. Goodwin Dblphbxfbff}
+Aggressive Inlining | Andrew Ayers {Andrew Ayers Dblphjxccb}; Robert Gottlieb {Robert Gottlieb Dblpibxgeaa}; Richard Schooler {Richard Schooler Dblpiaxfidd}
+Interprocedural Conditional Branch Elimination | Rastislav Bodík {Rastislav Bodík Dblpcaxbifi}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}; Mary Lou Soffa {Mary Lou Soffa Dblpsxmarylousoffa}
+Partial Dead Code Elimination using Slicing Transformations | Rastislav Bodík {Rastislav Bodík Dblpcaxbifi}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}
+Efficient Procedure Mapping Using Cache Line Coloring | Amir H. Hashemi {Amir H. Hashemi Dblpgfxchie}; David R. Kaeli {David R. Kaeli Dblpkxdavidrkaeli}; Brad Calder {Brad Calder Dblpcxbradcalder}
+Near-optimal Intraprocedural Branch Alignment | Cliff Young {Cliff Young Dblpgexbcei}; David S. Johnson {David S. Johnson Dblpjxdavidsjohnson}; David R. Karger {David R. Karger Dblpkxdavidrkarger}; Michael D. Smith {Michael D. Smith Dblpbgdxbhjayb}
+Efficient Formulation for Optimal Modulo Schedulers | Alexandre E. Eichenberger {Alexandre E. Eichenberger Dblpexalexandreeeichenberger}; Edward S. Davidson {Edward S. Davidson Dblpdxesdavidson}
+Module-Sensitive Program Specialisation | Dirk Dussart {Dirk Dussart Dblpbhxjih}; Rogardt Heldal {Rogardt Heldal Dblphaxccge}; John Hughes {John Hughes Dblphxjohnhughes}
+Two for the Price of One: Composing Partial Evaluation and Compilation | Michael Sperber {Michael Sperber Dblpsxmichaelsperber}; Peter Thiemann {Peter Thiemann Dblptxpeterthiemann}
+Automatic Verification of Pointer Programs using Monadic Second-Order Logic | Jakob L. Jensen {Jakob L. Jensen Dblpjgxgacd}; Michael E. Jørgensen {Michael E. Jørgensen Dblpejxdihf}; Nils Klarlund {Nils Klarlund Dblpkxnilsklarlund}; Michael I. Schwartzbach {Michael I. Schwartzbach Dblpsxmichaelischwartzbach}
+Componential Set-Based Analysis | Cormac Flanagan {Cormac Flanagan Dblpfxcormacflanagan}; Matthias Felleisen {Matthias Felleisen Dblpfxmfelleisen}
+Program Analysis Using Binary Relations | Adam Brooks Webber {Adam Brooks Webber Dblpjdxeijc}
+Linear-time Subtransitive Control Flow Analysis | Nevin Heintze {Nevin Heintze Dblphxnevinheintze}; David A. McAllester {David A. McAllester Dblpmxdavidamcallester}
+A New Algorithm for Partial Redundancy Elimination based on SSA Form | Fred C. Chow {Fred C. Chow Dblpegxcddi}; Sun Chan {Sun Chan Dblphjxdihc}; Robert Kennedy {Robert Kennedy Dblpijxeiac}; Shin-Ming Liu {Shin-Ming Liu Dblpffxbfj}; Raymond Lo {Raymond Lo Dblphjxdibb}; Peng Tu {Peng Tu Dblpedxdbc}
+Spill Code Minimization via Interference Region Spilling | Peter Bergner {Peter Bergner Dblpbhxdgah}; Peter Dahl {Peter Dahl Dblpdbxfbec}; David Engebretsen {David Engebretsen Dblpdfxdgii}; Matthew T. O'Keefe {Matthew T. O'Keefe Dblpcaxdfea}
+Call-Cost Directed Register Allocation | Guei-Yuan Lueh {Guei-Yuan Lueh Dblpbexggcj}; Thomas R. Gross {Thomas R. Gross Dblpgxthomasrgross}
+Register Promotion in C Programs | Keith D. Cooper {Keith D. Cooper Dblpcxkeithdcooper}; John Lu {John Lu Dblphjxfcfd}
+Fine-grain Multithreading with Minimal Compiler Support - A Cost Effective Approach to Implementing Efficient Multithreading Languages | Kenjiro Taura {Kenjiro Taura Dblpecxbhig}; Akinori Yonezawa {Akinori Yonezawa Dblpyxakinoriyonezawa}
+Data Distribution Support on Distributed Shared Memory Multiprocessors | Rohit Chandra {Rohit Chandra Dblpaexeege}; Ding-Kai Chen {Ding-Kai Chen Dblpihxeaig}; Robert Cox {Robert Cox Dblpggxgjhg}; Dror E. Maydan {Dror E. Maydan Dblpbgxgech}; Nenad Nedeljkovic {Nenad Nedeljkovic Dblpaaxfeii}; Jennifer-Ann M. Anderson {Jennifer-Ann M. Anderson Dblpaxjenniferannmanderson}
+Data-centric Multi-level Blocking | Induprakas Kodukula {Induprakas Kodukula Dblpedxeid}; Nawaaz Ahmed {Nawaaz Ahmed Dblpdjxcaff}; Keshav Pingali {Keshav Pingali Dblphbxfhdf}
+Code Compression | Jens Ernst {Jens Ernst Dblpfbxdc}; William S. Evans {William S. Evans Dblpexwsevans}; Christopher W. Fraser {Christopher W. Fraser Dblpfxcwfraser}; Steven Lucco {Steven Lucco Dblpfdxdag}; Todd A. Proebsting {Todd A. Proebsting Dblppxtaproebsting}

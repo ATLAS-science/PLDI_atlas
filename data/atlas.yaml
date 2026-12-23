@@ -1,0 +1,29 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: pldi                      # short id, lower case; ids of papers start with it ("pldi2025:004")
+short: "PLDI (SIGPLAN Compiler Construction)"
+name: ACM SIGPLAN Conference on Programming Language Design and Implementation
+edition_word: conference      # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/PLDI_atlas
+site: https://atlas-science.github.io/PLDI_atlas/
+intro: >-
+  Every circle is a person who took part in PLDI, the ACM SIGPLAN Conference on Programming Language Design and Implementation.
+  A programming language is the language in which people tell a computer what to do; a compiler is the program that
+  translates it into the steps of the machine. PLDI is about both: how to make languages clear and safe, and how to
+  make the translated programs fast and correct.
+  The first meeting was the SIGPLAN Symposium on Compiler Construction of 1979, held again in 1982, 1984 and 1986. In 1987
+  the meeting was about interpreters, and since 1988 it is called PLDI. ACM counts all of them as one series.
+  Since 2023 the papers appear in the journal Proceedings of the ACM on Programming Languages (PACMPL); they are shown here as before.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at PLDI, or who chaired a session or gave a talk there.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the sessions and chairs of 1979-1993, 1997-1999, 2001, 2007 and 2008; the chairs of 2021;
+  the last sessions of 2026.
+talks_note: >-
+  Student posters, journal papers presented at the conference (TOPLAS, the SIGPLAN Track), keynotes, invited talks, tutorials,
+  panels and session chairs are shown with a label and counted apart from the papers; choose what to see in the list “Show”.
