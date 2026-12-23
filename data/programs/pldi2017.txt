@@ -1,0 +1,76 @@
+# PLDI 2017
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://pldi17.sigplan.org/track/pldi-2017-papers (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 47 papers of the proceedings placed in their sessions, 11 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Compiler Optimizations | Uday Bondhugula {Uday Bondhugula Dblpfjxdgce}
+Cache locality optimization for recursive programs | Jonathan Lifflander {Jonathan Lifflander Dblpgaxbahgb}; Sriram Krishnamoorthy {Sriram Krishnamoorthy Dblpkxsriramkrishnamoorthy}
+Fusing effectful comprehensions | Olli Saarikivi {Olli Saarikivi Dblpbbhxjgbb}; Margus Veanes {Margus Veanes Dblpecxgieb}; Todd Mytkowicz {Todd Mytkowicz Dblpajxbchg}; Madan Musuvathi {Madanlal Musuvathi Dblpjfxgfhi}
+Generalizations of the theory and deployment of triangular inequality for compiler-based strength reduction | Yufei Ding {Yufei Ding Dblpbchxjfjb}; Lin Ning {Lin Ning Dblpdixdfcgyb}; Hui Guan {Hui Guan Dblphhxggefyb}; Xipeng Shen {Xipeng Shen Dblpdgxebhc}
+Alive-Infer: data-driven precondition inference for peephole optimizations in LLVM | David Menendez {David Menendez Dblpbcbxijcf}; Santosh Nagarakatte {Santosh Nagarakatte Dblpfhxbhdf}
+@session Learning and Probabilistic | Swarat Chaudhuri {Swarat Chaudhuri Dblpdhxgbaa}
+DemoMatch: API discovery from demonstrations | Kuat Yessenov {Kuat Yessenov Dblpggxggaj}; Ivan Kuraj {Ivan Kuraj Dblpbcjxbcic}; Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj}
+Similarity of binaries through re-optimization | Yaniv David {Yaniv David Dblpbefxbade}; Nimrod Partush {Nimrod Partush Dblpbdaxjjid}; Eran Yahav {Eran Yahav Dblpfexfbdd}
+Synthesizing program input grammars | Osbert Bastani {Osbert Bastani Dblpcbxbbchf}; Rahul Sharma {Rahul Sharma Dblpccxiegyb}; Alex Aiken {Alex Aiken Dblpaxaaiken}; Percy Liang {Percy Liang Dblpaexbhab}
+Compiling Markov chain Monte Carlo algorithms for probabilistic modeling | Daniel Huang {Daniel Huang Dblpcbxcffeyb}; Jean-Baptiste Tristan {Jean-Baptiste Tristan Dblpeaxdcde}; Greg Morrisett {Greg Morrisett Dblpmxjgmorrisett}
+@session Concurrency Analysis | Jeff Huang {Jeff Huang Dblpgixehagyb}
+BARRACUDA: binary-level analysis of runtime RAces in CUDA programs | Ariel Eizenberg {Ariel Eizenberg Dblpbiaxibjb}; Yuanfeng Peng {Yuanfeng Peng Dblpbjxichh}; Toma Pigli {Toma Pigli Dblpcabxeibd}; William Mansky {William Mansky Dblpcjxidcb}; Joseph Devietti {Joseph Devietti Dblpidxdjie}
+BigFoot: static check placement for dynamic race detection | Dustin Rhodes {Dustin Rhodes Dblpbdbxjcgh}; Cormac Flanagan {Cormac Flanagan Dblpfxcormacflanagan}; Stephen N. Freund {Stephen N. Freund Dblpjdxcagf}
+Dynamic race prediction in linear time | Dileep Kini {Dileep Kini Dblphgxbaced}; Umang Mathur {Umang Mathur Dblpbdhxhidf}; Mahesh Viswanathan {Mahesh Viswanathan Dblpcdxchfjyb}
+Systematic black-box analysis of collaborative web applications | Marina Billes {Marina Billes Dblpcabxehjg}; Anders Møller {Anders Møller Dblpffxghdj}; Michael Pradel {Michael Pradel Dblpcfxcbii}
+@session Language Implementation | David F. Bacon {David F. Bacon Dblpbxdavidfbacon}
+Bringing the web up to speed with WebAssembly | Andreas Haas {Andreas Haas Dblpihxehe}; Andreas Rossberg {Andreas Rossberg Dblpjaxdecf}; Derek L. Schuff {Derek L. Schuff Dblpifxfhfb}; Ben L. Titzer {Ben L. Titzer Dblptxbentitzer}; Michael Holman {Michael Holman Dblpbdixcajb}; Dan Gohman {Dan Gohman Dblpbhhxejje}; Luke Wagner {Luke Wagner Dblpcabxeifd}; Alon Zakai {Alon Zakai Dblpggxchai}; J. F. Bastien {J. F. Bastien Dblpbjixcejc}
+Miniphases: compilation using modular and efficient tree transformations | Dmitry Petrashko {Dmitry Petrashko Dblpbgbxiadf}; Ondrej Lhoták {Ondrej Lhoták Dblpafxegj}; Martin Odersky {Martin Odersky Dblpoxmartinodersky}
+Proactive and adaptive energy-aware programming with mixed typechecking | Anthony Canino {Anthony Canino Dblphixbaiba}; Yu David Liu {Yu David Liu Dblpdaxdefg}
+Simple, fast, and safe manual memory management | Piyus Kedia {Piyus Kedia Dblpcabxeihb}; Manuel Costa {Manuel Costa Dblpdfxghha}; Matthew J. Parkinson {Matthew J. Parkinson Dblpbjxfeed}; Kapil Vaswani {Kapil Vaswani Dblpeixbhie}; Dimitrios Vytiniotis {Dimitrios Vytiniotis Dblpaaxgdgc}; Aaron Blankstein {Aaron Blankstein Dblpbcdxihbc}
+@session Static Analysis | Loris D'Antoni {Loris D'Antoni Dblpifxhha}
+Compositional recurrence analysis revisited | Zachary Kincaid {Zachary Kincaid Dblpgbxgfhi}; Jason Breck {Jason Breck Dblpbeixbdah}; Ashkan Forouhi Boroujeni {Ashkan Forouhi Boroujeni Dblpcabxeieh}; Thomas W. Reps {Thomas W. Reps Dblprxtwreps}
+Context transformations for pointer analysis | Rei Thiessen {Rei Thiessen Dblpcabxeiff}; Ondrej Lhoták {Ondrej Lhoták Dblpafxegj}
+Efficient and precise points-to analysis: modeling the heap by merging equivalent automata | Tian Tan {Tian Tan Dblpbchxjbaayb}; Yue Li {Yue Li Dblpgbxfaayg}; Jingling Xue {Jingling Xue Dblpxxjinglingxue}
+Static deadlock detection for asynchronous C# programs | Anirudh Santhiar {Anirudh Santhiar Dblpbcfxihae}; Aditya Kanade {Aditya Kanade Dblpgbxcgdgyb}
+@session Dynamic Analysis and Testing | Michael Pradel {Michael Pradel Dblpcfxcbii}
+Achieving high coverage for floating-point code via unconstrained programming | Zhoulai Fu {Zhoulai Fu Dblpbdjxfeeh}; Zhendong Su {Zhendong Su Dblpsxzhendongsu}
+Instruction punning: lightweight instrumentation for x86-64 | Buddhika Chamith {Buddhika Chamith Dblpbhgxbccc}; Bo Joel Svensson {Bo Joel Svensson Dblpbdexjadj}; Luke Dalessandro {Luke Dalessandro Dblpdfxcjce}; Ryan R. Newton {Ryan R. Newton Dblpdexdjic}
+Low overhead dynamic binary translation on ARM | Amanieu D'Antras {Amanieu D'Antras Dblpbhixbcib}; Cosmin Gorgovan {Cosmin Gorgovan Dblpbgixigfa}; Jim D. Garside {Jim D. Garside Dblpgaxegga}; Mikel Luján {Mikel Luján Dblpdcxdbac}
+Skeletal program enumeration for rigorous compiler testing | Qirun Zhang {Qirun Zhang Dblpbixifcd}; Chengnian Sun {Chengnian Sun Dblpaexhbca}; Zhendong Su {Zhendong Su Dblpsxzhendongsu}
+@session Static Analysis and Security | Mayur Naik {Mayur Naik Dblpjcxghje}
+Decomposition instead of self-composition for proving the absence of timing channels | Timos Antonopoulos {Timos Antonopoulos Dblpgcxghgb}; Paul Gazzillo {Paul Gazzillo Dblpbbxbbfbf}; Michael Hicks {Michael W. Hicks Dblphxmichaelwhicks}; Eric Koskinen {Eric Koskinen Dblpdixfjac}; Tachio Terauchi {Tachio Terauchi Dblpjgxiij}; Shiyi Wei {Shiyi Wei Dblpbcaxabbh}
+Automatic program inversion using symbolic transducers | Qinheping Hu {Qinheping Hu Dblpcabxeicc}; Loris D'Antoni {Loris D'Antoni Dblpifxhha}
+Control-flow recovery from partial failure reports | Peter Ohmann {Peter Ohmann Dblpbdgxbbei}; Alexander Brooks {Alexander Brooks Dblpcabxeihd}; Loris D'Antoni {Loris D'Antoni Dblpifxhha}; Ben Liblit {Ben Liblit Dblplxbenliblit}
+Rigorous analysis of software countermeasures against cache attacks | Goran Doychev {Goran Doychev Dblpfixiebc}; Boris Köpf {Boris Köpf Dblpbaxdjai}
+@session Synthesis | Sasa Misailovic {Sasa Misailovic Dblpaaxehde}
+Component-based synthesis of table consolidation and transformation tasks from examples | Yu Feng {Yu Feng Dblpdaxeffayb}; Ruben Martins {Ruben Martins Dblpbexicjg}; Jacob Van Geffen {Jacob Van Geffen Dblpbjaxhadh}; Isil Dillig {Isil Dillig Dblpifxdgii}; Swarat Chaudhuri {Swarat Chaudhuri Dblpdhxgbaa}
+Network configuration synthesis with abstract topologies | Ryan Beckett {Ryan Beckett Dblpbgbxgaeb}; Ratul Mahajan {Ratul Mahajan Dblpibxgdch}; Todd D. Millstein {Todd D. Millstein Dblpjdxeghj}; Jitendra Padhye {Jitendra Padhye Dblppxjpadhye}; David Walker {David Walker Dblpfdxfhbeyb}
+Synthesizing highly expressive SQL queries from input-output examples | Chenglong Wang {Chenglong Wang Dblpjexjibhyf}; Alvin Cheung {Alvin Cheung Dblpbgxejbf}; Rastislav Bodík {Rastislav Bodík Dblpcaxbifi}
+Synthesizing memory models from framework sketches and Litmus tests | James Bornholt {James Bornholt Dblpbecxdcai}; Emina Torlak {Emina Torlak Dblpffxbefh}
+@session Functional Programming and Correctness | Francesco Logozzo {Francesco Logozzo Dblpjcxd}
+Compiling without continuations | Luke Maurer {Luke Maurer Dblpbgbxdhga}; Paul Downen {Paul Downen Dblpjaxbbbaj}; Zena M. Ariola {Zena M. Ariola Dblphgxccah}; Simon L. Peyton Jones {Simon L. Peyton Jones Dblpjxsimonlpeytonjones}
+FunTAL: reasonably mixing a functional language with assembly | Daniel Patterson {Daniel Patterson Dblpggxgcdhyb}; Jamie Perconti {Jamie Perconti Dblpbdjxchbb}; Christos Dimoulas {Christos Dimoulas Dblpadxccjd}; Amal Ahmed {Amal Ahmed Dblpaxamalahmed}
+HoTTSQL: proving query rewrites with univalent SQL semantics | Shumo Chu {Shumo Chu Dblpcjxjfic}; Konstantin Weitz {Konstantin Weitz Dblpbdcxigid}; Alvin Cheung {Alvin Cheung Dblpbgxejbf}; Dan Suciu {Dan Suciu Dblpsxdansuciu}
+Levity polymorphism | Richard A. Eisenberg {Richard A. Eisenberg Dblpbbjxhbdi}; Simon Peyton Jones {Simon L. Peyton Jones Dblpjxsimonlpeytonjones}
+@session Parallelization and Concurrency | Milind Kulkarni {Milind Kulkarni Dblpehxbaad}
+Synthesis of divide and conquer parallelism for loops | Azadeh Farzan {Azadeh Farzan Dblpijxbei}; Victor Nicolet {Victor Nicolet Dblpbjexcdgb}
+Futhark: purely functional GPU-programming with nested parallelism and in-place array updates | Troels Henriksen {Troels Henriksen Dblpbejxjchi}; Niels G. W. Serup {Niels G. W. Serup Dblpcabxeiib}; Martin Elsman {Martin Elsman Dblpjhxcagb}; Fritz Henglein {Fritz Henglein Dblphxfritzhenglein}; Cosmin E. Oancea {Cosmin E. Oancea Dblpgjxcajc}
+Gradual synthesis for static parallelization of single-pass array-processing programs | Grigory Fedyukovich {Grigory Fedyukovich Dblpedxiiba}; Maaz Bin Safeer Ahmad {Maaz Bin Safeer Ahmad Dblpbjaxhfjg}; Rastislav Bodík {Rastislav Bodík Dblpcaxbifi}
+@journal Verifying Invariants of Lock-Free Data Structures with Rely-Guarantee and Refinement Types | Colin S. Gordon {Colin S. Gordon Dblphhxbbdgi}; Michael D. Ernst {Michael D. Ernst Dblpexmdernst}; Dan Grossman {Dan Grossman Dblpgxdangrossman}; Matthew J. Parkinson {Matthew J. Parkinson Dblpbjxfeed}
+@session Verified Computation | Alvin Cheung {Alvin Cheung Dblpbgxejbf}
+A formally verified compiler for Lustre | Timothy Bourke {Timothy Bourke Dblphcxgefa}; Lélio Brun {Lélio Brun Dblpcabxeiag}; Pierre-Évariste Dagand {Pierre-Évariste Dagand Dblpfaxdjhi}; Xavier Leroy {Xavier Leroy Dblpadxdfc}; Marc Pouzet {Marc Pouzet Dblpjgxdbbe}; Lionel Rieg {Lionel Rieg Dblpddxbhdg}
+Flatten and conquer: a framework for efficient analysis of string constraints | Parosh Aziz Abdulla {Parosh Aziz Abdulla Dblpaxpaabdulla}; Mohamed Faouzi Atig {Mohamed Faouzi Atig Dblpecxeaci}; Yu-Fang Chen {Yu-Fang Chen Dblphgxbiif}; Bui Phi Diep {Bui Phi Diep Dblpbijxbajb}; Lukás Holík {Lukás Holík Dblpgexgbhh}; Ahmed Rezine {Ahmed Rezine Dblpagxa}; Philipp Rümmer {Philipp Rümmer Dblphjxfgbb}
+@session Correctness | Joseph Devietti {Joseph Devietti Dblpidxdjie}
+Repairing sequential consistency in C/C++11 | Ori Lahav {Ori Lahav Dblpiexhefi}; Viktor Vafeiadis {Viktor Vafeiadis Dblpgjxbfej}; Jeehoon Kang {Jeehoon Kang Dblpbdaxjagf}; Chung-Kil Hur {Chung-Kil Hur Dblphfxdcih}; Derek Dreyer {Derek Dreyer Dblpdxderekdreyer}
+Taming undefined behavior in LLVM | Juneyoung Lee {Juneyoung Lee Dblpbibxfifc}; Yoonseung Kim {Yoonseung Kim Dblpbhdxjefd}; Youngju Song {Youngju Song Dblpcabxeidh}; Chung-Kil Hur {Chung-Kil Hur Dblphfxdcih}; Sanjoy Das {Sanjoy Das Dblpifxfjec}; David Majnemer {David Majnemer Dblpcabxeiaj}; John Regehr {John Regehr Dblprxjohnregehr}; Nuno P. Lopes {Nuno P. Lopes Dblphhxcbej}
+@session Systems and Performance | Dan Grossman {Dan Grossman Dblpgxdangrossman}
+Low-synchronization, mostly lock-free, elastic scheduling for streaming runtimes | Scott Schneider {Scott Schneider Dblpefxeage}; Kun-Lung Wu {Kun-Lung Wu Dblpifxdfgg}
+Practical partial evaluation for high-performance dynamic language runtimes | Thomas Würthinger {Thomas Würthinger Dblpgdxfgec}; Christian Wimmer {Christian Wimmer Dblpfjxfdjf}; Christian Humer {Christian Humer Dblpbdgxajbc}; Andreas Wöß {Andreas Wöß Dblpbcaxfbbf}; Lukas Stadler {Lukas Stadler Dblpdgxiacg}; Chris Seaton {Chris Seaton Dblpbfaxjjdh}; Gilles Duboscq {Gilles Duboscq Dblpbcaxfbbj}; Doug Simon {Doug Simon Dblpjbxdhbh}; Matthias Grimmer {Matthias Grimmer Dblpbddxihej}
+Responsive parallel computation: bridging competitive and cooperative threading | Stefan K. Muller {Stefan K. Muller Dblpbgcxaefa}; Umut A. Acar {Umut A. Acar Dblpeexdecb}; Robert Harper {Robert Harper Dblphxrobertharper}
+StreamQRE: modular specification and efficient evaluation of quantitative queries over streaming data | Konstantinos Mamouras {Konstantinos Mamouras Dblpeixgieg}; Mukund Raghothaman {Mukund Raghothaman Dblpadxbafei}; Rajeev Alur {Rajeev Alur Dblpaxralur}; Zachary G. Ives {Zachary G. Ives Dblpixzacharygives}; Sanjeev Khanna {Sanjeev Khanna Dblpkxsanjeevkhanna}
+@session Tutorials | 
+@talk Tutorial: Bug detection in JavaScript web apps using the SAFE framework | Sukyoung Ryu {Sukyoung Ryu Dblpadxchga}; Alexander Jordan {Alexander Jordan Dblpbcbxcgda}; Dongsun Kim {Dongsun Kim Dblpbaxcfabyb}
+@talk Tutorial: Building your own modular static analyzer with Facebook Infer | Dino Distefano {Dino Distefano Dblpjbxgjfb}; Peter O'Hearn {Peter W. O'Hearn Dblpoxpeterwohearn}; Sam Blackshear {Sam Blackshear Dblpigxiaai}
+@talk Tutorial: Engineering Static Analyzers with Soufflé | Bernhard Scholz {Bernhard Scholz Dblpdfxcide}; Herbert Jordan {Herbert Jordan Dblpfixecea}; Pavle Subotic {Pavle Subotic Dblpbcexijha}
+@talk Tutorial: Graal: High Performance Compilation for Managed Languages | Christian Wimmer {Christian Wimmer Dblpfjxfdjf}
+@talk Tutorial: P4: Programming the Network Data Plane | Nate Foster {Nate Foster Dblpbfxdcfd}; Cole Schlesinger {Cole Schlesinger Dblpdbxbaaci}; Calin Cascaval {Calin Cascaval Dblpcxcalincascaval}
+@talk Tutorial: Polyhedral Compilation | Tobias Grosser {Tobias Grosser Dblpjbxjcdb}; Oleksandr Zinenko {Oleksandr Zinenko Dblpbfhxciad}
+@talk Tutorial: Refinement Types for Program Verification and Synthesis | Niki Vazou {Niki Vazou Dblpafxbaecj}; Nadia Polikarpova {Nadia Polikarpova Dblpbdxheij}; Ranjit Jhala {Ranjit Jhala Dblpehxecee}
+@talk Tutorial: Scala, LMS and Delite for High-Performance DSLs and Program Generators | Tiark Rompf {Tiark Rompf Dblpbjxhdhd}; Kunle Olukotun {Kunle Olukotun Dblpoxkunleolukotun}; Markus Püschel {Markus Püschel Dblpdhxgdff}
+@talk Tutorial: WALA Hack-A-Thon | Julian Dolby {Julian Dolby Dblpaixhaci}; Karim Ali {Karim Ali Dblpccxhchbyb}
+@talk Tutorial: Writing Verified Programs in CakeML | Ramana Kumar {Ramana Kumar Dblpdaxidcb}; Michael Norrish {Michael Norrish Dblpbaxdefh}; Scott Owens {Scott Owens Dblpihxdbcb}; Magnus O. Myreen {Magnus O. Myreen Dblpjcxcjff}

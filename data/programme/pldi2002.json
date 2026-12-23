@@ -1,0 +1,332 @@
+{
+ "year": 2002,
+ "source": "https://engineering.upenn.edu/~sweirich/types/archive/1999-2003/msg01062.html",
+ "read": "2026-12-23",
+ "note": "The titles of the two invited talks were not announced; the second speaker was the winner of the SIGPLAN achievement award.",
+ "sessions": [
+  {
+   "title": "Type Systems",
+   "chairs": [
+    "Oege de Moor {Oege de Moor Dblpmxoegedemoor}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Flow-Sensitive Type Qualifiers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adoption and Focus: Practical Linear Types for Imperative Programming",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Register Allocation and Value Numbering",
+   "chairs": [
+    "Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast Copy Coalescing and Live-Range Identification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Preference-Directed Graph Coloring",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Sparse Algorithm for Predicated Global Value Numbering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Program Correctness",
+   "chairs": [
+    "Rita Loogen {Rita Loogen Dblplxritaloogen}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ESP: Path-Sensitive Program Verification in Polynomial Time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A System and Language for Building System-Specific, Static Analyses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deriving Specialized Program Analyses for Certifying Component-Client Conformance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Profiling and Speculation",
+   "chairs": [
+    "Barbara Ryder {Barbara G. Ryder Dblprxbarbaragryder}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Profile-Guided Code Compression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Profile-Directed Optimization of Event-Based Programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Post-Pass Binary Adaptation for Software-Based Speculative Precomputation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Garbage Collection",
+   "chairs": [
+    "David Detlefs {David Detlefs Dblpgbxhce}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Parallel, Incremental and Concurrent GC for Servers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combining Region Inference and Garbage Collection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Beltway: Getting Around Garbage Collection Gridlock",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Hardware-Conscious Optimizations",
+   "chairs": [
+    "Yanhong Annie Liu {Yanhong A. Liu Dblpabxdjic}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Compiler Approach to Fast Hardware Design Space Exploration in FPGA-based Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Space-Time Trade-Off Optimization for a Class of Electronic Structure Calculations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Effective Sign Extension Elimination",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Dynamic Prefetching and Cache Optimizations",
+   "chairs": [
+    "Michal Cierniak {Michal Cierniak Dblpdgxecea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamic Hot Data Stream Prefetching for General-Purpose Programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Discovery of Regular Stride Patterns in Irregular Programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Static Load Classification for Improving the Value Predictability of Data-Cache Misses",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Analysis of Object-Oriented Programs",
+   "chairs": [
+    "Jan Vitek {Jan Vitek Dblpvxjanvitek}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Extended Static Checking for Java",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Data Groups to Specify and Check Side Effects",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient and Precise Datarace Detection for Multithreaded Object-Oriented Programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Language Design and Implementation Issues",
+   "chairs": [
+    "Andrew C. Myers {Andrew C. Myers Dblpmxandrewcmyers}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Maya: Multiple-Dispatch Syntax Extension in Java",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Region-Based Memory Management in Cyclone",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MaJIC: Compiling MATLAB for Speed and Responsiveness",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "High Performance and Real-Time Issues",
+   "chairs": [
+    "Charles Consel {Charles Consel Dblpcxcconsel}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Denali: A Goal-directed Superoptimizer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Embedded Machine: Predictable, Portable Real-Time Code",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited talks",
+   "chairs": [
+    "Hans Boehm {Hans-Juergen Boehm Dblpedxcddj}",
+    "Norman Ramsey {Norman Ramsey Dblprxnormanramsey}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Invited talk of Robin Milner",
+     "authors": [
+      "Robin Milner {Robin Milner Dblpmxrobinmilner}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Teaching Compiler Construction: A Balanced Approach",
+     "authors": [
+      "Keith D. Cooper {Keith D. Cooper Dblpcxkeithdcooper}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Teaching a Basic Course on Compilers",
+     "authors": [
+      "Thomas Gross {Thomas R. Gross Dblpgxthomasrgross}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: The Four Compiler Courses at Purdue University",
+     "authors": [
+      "Jens Palsberg {Jens Palsberg Dblppxjpalsberg}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: On the Run - Building Dynamic Program Modifiers for Optimization, Introspection and Security",
+     "authors": [
+      "Saman P. Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}",
+      "Evelyn Duesterwald {Evelyn Duesterwald Dblpbixfddf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Building a Robust Retargetable Compiler Infrastructure: The Zephyr Experience",
+     "authors": [
+      "Jack Davidson {Jack W. Davidson Dblpdxjwdavidson}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: The Design and Implementation of the Jikes RVM Optimizing Compiler",
+     "authors": [
+      "Stephen Fink {Stephen J. Fink Dblpfxstephenfink}",
+      "Michael Hind {Michael Hind Dblpeaxggfc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Building Compilers for Embedded Systems: Issues and Tools",
+     "authors": [
+      "Rainer Leupers {Rainer Leupers Dblpbexgdag}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpmxoegedemoor": "m/OegedeMoor",
+  "Dblpgxrajivgupta": "g/RajivGupta",
+  "Dblplxritaloogen": "l/RitaLoogen",
+  "Dblprxbarbaragryder": "r/BarbaraGRyder",
+  "Dblpgbxhce": "61/724",
+  "Dblpabxdjic": "01/3982",
+  "Dblpdgxecea": "36/4240",
+  "Dblpvxjanvitek": "v/JanVitek",
+  "Dblpmxandrewcmyers": "m/AndrewCMyers",
+  "Dblpcxcconsel": "c/CConsel",
+  "Dblpmxrobinmilner": "m/RobinMilner",
+  "Dblpedxcddj": "43/2339",
+  "Dblprxnormanramsey": "r/NormanRamsey",
+  "Dblpcxkeithdcooper": "c/KeithDCooper",
+  "Dblpgxthomasrgross": "g/ThomasRGross",
+  "Dblppxjpalsberg": "p/JPalsberg",
+  "Dblpaxspamarasinghe": "a/SPAmarasinghe",
+  "Dblpbixfddf": "18/5335",
+  "Dblpdxjwdavidson": "d/JWDavidson",
+  "Dblpfxstephenfink": "f/StephenFink",
+  "Dblpeaxggfc": "40/6652",
+  "Dblpbexgdag": "14/6306"
+ }
+}

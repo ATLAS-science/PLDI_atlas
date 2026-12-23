@@ -1,0 +1,32 @@
+# PLDI 1993
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Practical Data Breakpoints: Design and Implementation | Robert Wahbe {Robert Wahbe Dblphfxfbfb}; Steven Lucco {Steven Lucco Dblpfdxdag}; Susan L. Graham {Susan L. Graham Dblpdbxggeh}
+Detection and Recovery of Endangered Variables Caused by Instruction Scheduling | Ali-Reza Adl-Tabatabai {Ali-Reza Adl-Tabatabai Dblpaxaradltabatabai}; Thomas R. Gross {Thomas R. Gross Dblpgxthomasrgross}
+Isolation and Analysis of Optimization Errors | Mickey R. Boyd {Mickey R. Boyd Dblpcdxeiei}; David B. Whalley {David B. Whalley Dblpidxgjcc}
+Efficient Accomodation of May-Alias Information in SSA Form | Ron Cytron {Ron Cytron Dblpcxrcytron}; Reid Gershbein {Reid Gershbein Dblpibxbfjb}
+Abstract Debugging of Higher-Order Imperative Languages | François Bourdoncle {François Bourdoncle Dblpbxfbourdoncle}
+Interprocedural Side Effect Analysis With Pointer Aliasing | William Landi {William Landi Dblpjcxbhab}; Barbara G. Ryder {Barbara G. Ryder Dblprxbarbaragryder}; Sean Zhang {Sean Zhang Dblphfxbff}
+A Practical Data Flow Framework for Array Reference Analysis and its Use in Optimizations | Evelyn Duesterwald {Evelyn Duesterwald Dblpbixfddf}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}; Mary Lou Soffa {Mary Lou Soffa Dblpsxmarylousoffa}
+Dependence-Based Program Analysis | Richard Johnson {Richard Johnson Dblphaxcaae}; Keshav Pingali {Keshav Pingali Dblphbxfhdf}
+Interprocedural Constant Propagation: A Study of Jump Function Implementations | Dan Grove {Dan Grove Dblphdxjif}; Linda Torczon {Linda Torczon Dblptxlindatorczon}
+Orchestrating Interactions Among Parallel Computations | Susan L. Graham {Susan L. Graham Dblpdbxggeh}; Steven Lucco {Steven Lucco Dblpfdxdag}; Oliver Sharp {Oliver Sharp Dblpjdxeabf}
+Global Optimizations for Parallelism and Locality on Scalable Parallel Machines | Jennifer-Ann M. Anderson {Jennifer-Ann M. Anderson Dblpaxjenniferannmanderson}; Monica S. Lam {Monica S. Lam Dblplxmonicaslam}
+Communication Optimization and Code Generation for Distributed Memory Machines | Saman P. Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}; Monica S. Lam {Monica S. Lam Dblplxmonicaslam}
+First-Class Data-Type Representations in SchemeXerox | Norman Adams {Norman Adams Dblpdbxggge}; Pavel Curtis {Pavel Curtis Dblpdfxgdad}; Mike Spreitzer {Mike Spreitzer Dblpjexfdi}
+Handling Control | Dorai Sitaram {Dorai Sitaram Dblpcdxcddf}
+Programmable Syntax Macros | Daniel Weise {Daniel Weise Dblpwxdanielweise}; Roger F. Crew {Roger F. Crew Dblpgaxcjea}
+Compiling Real-Time Programs into Schedulable Code | Seongsoo Hong {Seongsoo Hong Dblphdxfcie}; Richard Gerber {Richard Gerber Dblpchxfebe}
+Improving the Cache Locality of Memory Allocation | Dirk Grunwald {Dirk Grunwald Dblpgxdirkgrunwald}; Benjamin G. Zorn {Benjamin G. Zorn Dblpzxbgzorn}; Robert Henderson {Robert Henderson Dblpigxdddb}
+Using Lifetime Predictors to Improve Memory Allocation Performance | David A. Barrett {David A. Barrett Dblpgixcbij}; Benjamin G. Zorn {Benjamin G. Zorn Dblpzxbgzorn}
+Space Efficient Conservative Garbage Collection | Hans-Juergen Boehm {Hans-Juergen Boehm Dblpedxcddj}
+Guardians in a Generation-Based Garbage Collector | R. Kent Dybvig {R. Kent Dybvig Dblpdxrkentdybvig}; Carl Bruggeman {Carl Bruggeman Dblpehxcejf}; David Eby {David Eby Dblphgxghha}
+Real-Time Replication Garbage Collection | Scott Nettles {Scott Nettles Dblphbxdacj}; James W. O'Toole Jr. {James W. O'Toole Jr. Dblpiixghad}
+Implementing Type Classes | John Peterson {John Peterson Dblpebxdcga}; Mark P. Jones {Mark P. Jones Dblpjxmarkpjones}
+The Essence of Compiling with Continuations | Cormac Flanagan {Cormac Flanagan Dblpfxcormacflanagan}; Amr Sabry {Amr Sabry Dblpgfxgjde}; Bruce F. Duba {Bruce F. Duba Dblpagxbjje}; Matthias Felleisen {Matthias Felleisen Dblpfxmfelleisen}
+Register Allocation with Instruction Scheduling: A New Approach | Shlomit S. Pinter {Shlomit S. Pinter Dblppxshlomitspinter}
+Lifetime-Sensitive Modulo Scheduling | Richard A. Huff {Richard A. Huff Dblpgjxefee}
+Load/Store Range Analysis for Global Register Allocation | Priyadarshan Kolte {Priyadarshan Kolte Dblpdfxehca}; Mary Jean Harrold {Mary Jean Harrold Dblphxmaryjeanharrold}
+Balanced Scheduling: Instruction Scheduling When Memory Latency is Uncertain | Daniel R. Kerns {Daniel R. Kerns Dblpihxeefe}; Susan J. Eggers {Susan J. Eggers Dblpexsjeggers}
+Reverse If-Conversion | Nancy J. Warter {Nancy J. Warter Dblpcixdbhd}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}; B. Ramakrishna Rau {B. Ramakrishna Rau Dblpidxfjjg}
+Branch Prediction For Free | Thomas Ball {Thomas Ball Dblpcjgxbfheyb}; James R. Larus {James R. Larus Dblplxjamesrlarus}

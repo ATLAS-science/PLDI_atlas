@@ -1,0 +1,457 @@
+{
+ "year": 2016,
+ "source": "https://pldi16.sigplan.org/track/pldi-2016-papers",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Programming Languages and Technical Disruption",
+     "authors": [
+      "Benjamin Zorn {Benjamin G. Zorn Dblpzxbgzorn}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Programming a Warehouse-scale Computer",
+     "authors": [
+      "Luiz André Barroso {Luiz André Barroso Dblpbxluizandrebarroso}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Down to the Metal I",
+   "chairs": [
+    "Stephen McCamant {Stephen McCamant Dblpcjxeijj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Into the depths of C: elaborating the de facto standards",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Living on the edge: rapid-toggling probes with cross-modification on x86",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Polymorphic type inference for machine code",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Verification I",
+   "chairs": [
+    "Işıl Dillig {Isil Dillig Dblpifxdgii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Data-driven precondition inference with learned features",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cartesian hoare logic for verifying k-safety properties",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Verifying bit-manipulations of floating-point",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Testing & Debugging",
+   "chairs": [
+    "Benjamin Zorn {Benjamin G. Zorn Dblpzxbgzorn}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Coverage-directed differential testing of JVM implementations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exposing errors related to weak memory in GPU applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lightweight computation tree tracing for lazy functional languages",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Energy & Performance",
+   "chairs": [
+    "Manuel Hermenegildo {Manuel V. Hermenegildo Dblphxmanuelvhermenegildo}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Effective padding of multidimensional arrays to avoid cache conflict misses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GreenWeb: language extensions for energy-efficient mobile web computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Input responsiveness: using canary inputs to dynamically steer approximation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "New Languages",
+   "chairs": [
+    "Michael Carbin {Michael Carbin Dblpahxdbbj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Configuration synthesis for programmable analog devices with Arco",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "From Datalog to flix: a declarative language for fixed points on lattices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Latte: a language, compiler, and runtime for elegant and efficient deep neural networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parsing & Compilation",
+   "chairs": [
+    "Michelle Strout {Michelle Mills Strout Dblpagxcj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the complexity and performance of parsing with derivatives",
+     "authors": []
+    },
+    {
+     "kind": "journal",
+     "title": "Automatic Storage Optimization for Arrays",
+     "authors": [
+      "Somashekaracharya G. Bhaskaracharya {Somashekaracharya G. Bhaskaracharya Dblpbcfxihdg}",
+      "Uday Bondhugula {Uday Bondhugula Dblpfjxdgce}",
+      "Albert Cohen {Albert Cohen Dblpibxifiyb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Polyhedral AST Generation Is More Than Scanning Polyhedra",
+     "authors": [
+      "Tobias Grosser {Tobias Grosser Dblpjbxjcdb}",
+      "Sven Verdoolaege {Sven Verdoolaege Dblpihxbdci}",
+      "Albert Cohen {Albert Cohen Dblpibxifiyb}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Down to the Metal II",
+   "chairs": [
+    "Hans-J. Boehm {Hans-Juergen Boehm Dblpedxcddj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Stratified synthesis: automatically learning the x86-64 instruction set",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Remix: online detection and repair of cache contention for the JVM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Statistical similarity of binaries",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Types I",
+   "chairs": [
+    "David Walker {David Walker Dblpfdxfhbeyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Accepting blame for safe tunneled exceptions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Occurrence typing modulo theories",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Refinement types for TypeScript",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Synthesis I",
+   "chairs": [
+    "Eran Yahav {Eran Yahav Dblpfexfbdd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "MapReduce program synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Programmatic and direct manipulation, together at last",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast synthesis of fast collections",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Software-Defined Networking",
+   "chairs": [
+    "Todd Millstein {Todd D. Millstein Dblpjdxeghj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Event-driven network programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Temporal NetKAT",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SDNRacer: concurrency analysis for software-defined networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Verifying Systems",
+   "chairs": [
+    "Santosh Nagarakatte {Santosh Nagarakatte Dblpfhxbhdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Rehearsal: a configuration verification tool for puppet",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Toward compositional verification of interruptible OS kernels and device drivers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Verified peephole optimizations for CompCert",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Types II",
+   "chairs": [
+    "Jean Yang {Jean Yang Dblpcjxbjjayb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Just-in-time static type checking for dynamic languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Types from data: making structured data first-class citizens in F#",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatically learning shape specifications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Synthesis II",
+   "chairs": [
+    "Martin Vechev {Martin T. Vechev Dblpjdxcbij}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Synthesizing transformations on hierarchically structured data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Program synthesis from polymorphic refinement types",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallelism I",
+   "chairs": [
+    "Tony Hosking {Antony L. Hosking Dblphxantonylhosking}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Higher-order and tuple-based massively-parallel prefix sums",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A distributed OpenCL framework using redundant computation and data replication",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory Management",
+   "chairs": [
+    "Sam Guyer {Samuel Z. Guyer Dblpedxcci}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Idle time garbage collection scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Assessing the limits of program-specific garbage collection performance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Verification II",
+   "chairs": [
+    "Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cardinalities and universal quantifiers for verifying parameterized systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ivy: safety verification by interactive generalization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Security",
+   "chairs": [
+    "Andrew Myers {Andrew C. Myers Dblpmxandrewcmyers}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Precise, dynamic information flow for database-backed applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "End-to-end verification of information-flow security for C and assembly programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A design and verification methodology for secure isolated regions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallelism II",
+   "chairs": [
+    "Albert Cohen {Albert Cohen Dblpibxifiyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Transactional data structure libraries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FlexVec: auto-vectorization for irregular loops",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Verified lifting of stencil computations",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpzxbgzorn": "z/BGZorn",
+  "Dblpbxluizandrebarroso": "b/LuizAndreBarroso",
+  "Dblpcjxeijj": "29/4899",
+  "Dblpifxdgii": "85/3688",
+  "Dblphxmanuelvhermenegildo": "h/ManuelVHermenegildo",
+  "Dblpahxdbbj": "07/3119",
+  "Dblpbcfxihdg": "125/8736",
+  "Dblpfjxdgce": "59/3624",
+  "Dblpibxifiyb": "81/858-1",
+  "Dblpjbxjcdb": "91/9231",
+  "Dblpihxbdci": "87/1328",
+  "Dblpagxcj": "06/29",
+  "Dblpedxcddj": "43/2339",
+  "Dblpfdxfhbeyb": "53/5714-1",
+  "Dblpfexfbdd": "54/5133",
+  "Dblpjdxeghj": "93/4679",
+  "Dblpfhxbhdf": "57/1735",
+  "Dblpcjxbjjayb": "29/1990-1",
+  "Dblpjdxcbij": "93/2189",
+  "Dblphxantonylhosking": "h/AntonyLHosking",
+  "Dblpedxcci": "43/228",
+  "Dblpjfxgjbj": "95/6919",
+  "Dblpmxandrewcmyers": "m/AndrewCMyers"
+ }
+}

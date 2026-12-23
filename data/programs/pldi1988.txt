@@ -1,0 +1,36 @@
+# PLDI 1988
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Safety Considerations for Storage Allocation Optimizations | David R. Chase {David R. Chase Dblpdjxcfif}
+Real-Time Concurrent Collection on Stock Multiprocessors | Andrew W. Appel {Andrew W. Appel Dblpaxawappel}; John R. Ellis {John R. Ellis Dblpghxcfgf}; Kai Li {Kai Li Dblplxkailib}
+Detecting Conflicts Between Structure Accesses | James R. Larus {James R. Larus Dblplxjamesrlarus}; Paul N. Hilfinger {Paul N. Hilfinger Dblpegxfefh}
+Interprocedural Slicing Using Dependence Graphs | Susan Horwitz {Susan Horwitz Dblphxsusanhorwitz}; Thomas W. Reps {Thomas W. Reps Dblprxtwreps}; David W. Binkley {David W. Binkley Dblpbxdavidbinkley}
+The Program Summary Graph and Flow-Sensitive InterproceduralData Flow Analysis | David Callahan {David Callahan Dblpeaxcife}
+Interprocedural Side-Effect Analysis in Linear Time | Keith D. Cooper {Keith D. Cooper Dblpcxkeithdcooper}; Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}
+Register Windows versus Register Allocation | David W. Wall {David W. Wall Dblpjdxbhj}
+Automatic Generation of Fast Optimizing Code Generators | Christopher W. Fraser {Christopher W. Fraser Dblpfxcwfraser}; Alan L. Wendt {Alan L. Wendt Dblpjgxgbbe}
+Minimizing Register Usage Penalty at Procedure Calls | Fred C. Chow {Fred C. Chow Dblpegxcddi}
+Anatomy of a Hardware Compiler | Kurt Keutzer {Kurt Keutzer Dblpkxkurtkeutzer}; Wayne H. Wolf {Wayne H. Wolf Dblpdhgxgfgg}
+Design and Implementation of the UW Illustrated Compiler | Kristy Andrews {Kristy Andrews Dblpeexbaaf}; Robert R. Henry {Robert R. Henry Dblpchxbhba}; Wayne K. Yamamoto {Wayne K. Yamamoto Dblpebxcaac}
+INC: A Language for Incremental Computations | Daniel M. Yellin {Daniel M. Yellin Dblpfdxdccd}; Robert E. Strom {Robert E. Strom Dblpecxegba}
+DOC: A Practical Approach to Source-Level Debugging of Globally Optimized Code | Deborah S. Coutant {Deborah S. Coutant Dblpjgxfigd}; Sue Meloy {Sue Meloy Dblpeixdfhe}; Michelle Ruscetta {Michelle Ruscetta Dblpddxciff}
+A Mechanism for Efficient Debugging of Parallel Programs | Barton P. Miller {Barton P. Miller Dblpmxbartonpmiller}; Jong-Deok Choi {Jong-Deok Choi Dblpihxbefj}
+Debugging Concurrent Processes: A Case Study | Janice M. Stone {Janice M. Stone Dblpebxdagd}
+An Efficient Approach to Data Flow Analysis in a Multi Pass Global Optimizer | Suneel Jain {Suneel Jain Dblpbgxhadd}; Carol L. Thompson {Carol L. Thompson Dblpdbxefef}
+Control-Flow Analysis in Scheme | Olin Shivers {Olin Shivers Dblpsxolinshivers}
+An Optimizer for Ada - Design, Experiences and Results | Birgit Schwarz {Birgit Schwarz Dblpdjxeicc}; Walter Kirchgässner {Walter Kirchgässner Dblpeaxggf}; Rudolf Landwehr {Rudolf Landwehr Dblpbixfhcc}
+Grammatical Abstraction and Incremental Syntax Analysis in a Language-Based Editor | Robert A. Ballance {Robert A. Ballance Dblpcixfjej}; Jacob Butcher {Jacob Butcher Dblpdaxdibh}; Susan L. Graham {Susan L. Graham Dblpdbxggeh}
+Higher-Order Abstract Syntax | Frank Pfenning {Frank Pfenning Dblppxfpfenning}; Conal Elliott {Conal Elliott Dblpexconalelliott}
+Incremental Evaluation for a General Class of Circular Attribute Grammars | Janet A. Walz {Janet A. Walz Dblpijxgbci}; Gregory F. Johnson {Gregory F. Johnson Dblpacxdjji}
+An Automatically Generated, Realistic Compiler for an Imperative Programming Language | Uwe F. Pleban {Uwe F. Pleban Dblpefxbcf}; Peter Lee {Peter Lee Dblplxpeterleeb}
+Semantic Analysis in a Concurrent Compiler | V. Seshadri {V. Seshadri Dblpfexdbjd}; David B. Wortman {David B. Wortman Dblpwxdavidbwortman}; Michael D. Junkin {Michael D. Junkin Dblpihxdfdb}; S. Weber {S. Weber Dblpcexfjgd}; C. P. Yu {C. P. Yu Dblpfgxgbcf}; I. Small {I. Small Dblpfbxejdg}
+Compiling C for Vectorization, Parallelization, and Inline Expansion | Randy Allen {Randy Allen Dblpgbxfadc}; Steve Johnson {Steve Johnson Dblpehxfbbf}
+Synchronous Operations as First-Class Values | John H. Reppy {John H. Reppy Dblprxjohnhreppy}
+Promises: Linguistic Support for Efficient Asynchronous Procedure Calls in Distributed Systems | Barbara Liskov {Barbara Liskov Dblplxbarbaraliskov}; Liuba Shrira {Liuba Shrira Dblpsxliubashrira}
+Multiprocessor Smalltalk: A Case Study of a Multiprocessor-Based Programming Environment | Joseph Pallas {Joseph Pallas Dblpfaxbbfi}; David M. Ungar {David M. Ungar Dblpiexfjdh}
+Refined Types: Highly Differentiated Type Systems and Their Use in the Design of Intermediate Langages | John R. Rose {John R. Rose Dblpbcxdeea}
+A Piggy-back Compiler For Prolog | J. L. Weiner {J. L. Weiner Dblpjixfcjb}; S. Ramakrishnan {S. Ramakrishnan Dblpjixbjci}
+Unfold/Fold Transformations and Loop Optimization of Logic Programs | Saumya K. Debray {Saumya K. Debray Dblpdxskdebray}
+Optimal Loop Parallelization | Alexander Aiken {Alex Aiken Dblpaxaaiken}; Alexandru Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}
+Software Pipelining: An Effective Scheduling Technique for VLIW Machines | Monica Lam {Monica S. Lam Dblplxmonicaslam}
+A Portable Global Optimizer and Linker | Manuel E. Benitez {Manuel E. Benitez Dblpbgxgd}; Jack W. Davidson {Jack W. Davidson Dblpdxjwdavidson}

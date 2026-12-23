@@ -1,0 +1,34 @@
+# PLDI 1998
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Complete Removal of Redundant Computations | Rastislav Bodík {Rastislav Bodík Dblpcaxbifi}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}; Mary Lou Soffa {Mary Lou Soffa Dblpsxmarylousoffa}
+A New Algorithm for Scalar Register Promotion based on SSA Form | A. V. S. Sastry {A. V. S. Sastry Dblpdgxbjfd}; Roy Dz-Ching Ju {Roy Dz-Ching Ju Dblpjxroydzchingju}
+Register Promotion by Partial Redundancy Elimination of Loads and Stores | Fred C. Chow {Fred C. Chow Dblpegxcddi}; Robert Kennedy {Robert Kennedy Dblpijxeiac}; Shin-Ming Liu {Shin-Ming Liu Dblpffxbfj}; Raymond Lo {Raymond Lo Dblphjxdibb}; Peng Tu {Peng Tu Dblpedxdbc}
+Data Transformations for Eliminating Conflict Misses | Gabriel Rivera {Gabriel Rivera Dblphhxdgih}; Chau-Wen Tseng {Chau-Wen Tseng Dblptxchauwentseng}
+The Implementation and Evaluation of Fusion and Contraction in Array Languages | E. Christopher Lewis {E. Christopher Lewis Dblpfixfcjf}; Calvin Lin {Calvin Lin Dblpgfxbacg}; Lawrence Snyder {Lawrence Snyder Dblpdgjxidfiyb}
+Simplification of Array Access Patterns for Compiler Optimizations | Yunheung Paek {Yunheung Paek Dblpgfxdhfb}; Jay P. Hoeflinger {Jay P. Hoeflinger Dblpajxfhd}; David A. Padua {David A. Padua Dblppxdavidapadua}
+Improving Data-flow Analysis with Path Profiles | Glenn Ammons {Glenn Ammons Dblpjcxdada}; James R. Larus {James R. Larus Dblplxjamesrlarus}
+Partial Online Cycle Elimination in Inclusion Constraint Graphs | Manuel Fähndrich {Manuel Fähndrich Dblpfxmanuelfahndrich}; Jeffrey S. Foster {Jeffrey S. Foster Dblpbixcafa}; Zhendong Su {Zhendong Su Dblpsxzhendongsu}; Alexander Aiken {Alex Aiken Dblpaxaaiken}
+Using Static Single Assignment Form to Improve Flow-Insensitive Pointer Analysis | Rebecca Hasti {Rebecca Hasti Dblpeaxjbi}; Susan Horwitz {Susan Horwitz Dblphxsusanhorwitz}
+Type-Based Alias Analysis | Amer Diwan {Amer Diwan Dblpdxamerdiwan}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}; J. Eliot B. Moss {J. Eliot B. Moss Dblpmxjeliotbmoss}
+Exploiting Idle Floating-Point Resources for Integer Execution | S. Subramanya Sastry {S. Subramanya Sastry Dblpaexcjae}; Subbarao Palacharla {Subbarao Palacharla Dblpbgxfcfi}; James E. Smith {James E. Smith Dblpbhxbjihyb}
+Improving Performance by Branch Reordering | Minghui Yang {Minghui Yang Dblpgdxgbee}; Gang-Ryung Uh {Gang-Ryung Uh Dblpcgxcggf}; David B. Whalley {David B. Whalley Dblpidxgjcc}
+Quality and Speed in Linear-scan Register Allocation | Omri Traub {Omri Traub Dblpgaxbahh}; Glenn H. Holloway {Glenn H. Holloway Dblphcxgigd}; Michael D. Smith {Michael D. Smith Dblpbgdxbhjayb}
+An Implementation for Complete, Asynchronous, Distributed Garbage Collection | Fabrice Le Fessant {Fabrice Le Fessant Dblpcaxeffc}; Ian Piumarta {Ian Piumarta Dblpefxbcjj}; Marc Shapiro {Marc Shapiro Dblpsxmarcshapiro}
+Generational Stack Collection and Profile-Driven Pretenuring | Perry Cheng {Perry Cheng Dblphixdfd}; Robert Harper {Robert Harper Dblphxrobertharper}; Peter Lee {Peter Lee Dblplxpeterleeb}
+Proper Tail Recursion and Space Efficiency | William D. Clinger {William D. Clinger Dblpcdxcfgj}
+Using Integer Sets for Data-Parallel Program Analysis and Optimization | Vikram S. Adve {Vikram S. Adve Dblphixeedi}; John M. Mellor-Crummey {John M. Mellor-Crummey Dblpmxjmmellorcrummey}
+Communication Optimizations for Parallel C Programs | Yingchun Zhu {Yingchun Zhu Dblpddxcgif}; Laurie J. Hendren {Laurie J. Hendren Dblphxlauriejhendren}
+The Implementation of the Cilk-5 Multithreaded Language | Matteo Frigo {Matteo Frigo Dblpebxgafc}; Charles E. Leiserson {Charles E. Leiserson Dblplxceleiserson}; Keith H. Randall {Keith H. Randall Dblpiaxcdjd}
+Run-time Code Generation and Modal-ML | Philip Wickline {Philip Wickline Dblpcaxfgie}; Peter Lee {Peter Lee Dblplxpeterleeb}; Frank Pfenning {Frank Pfenning Dblppxfpfenning}
+Units: Cool Modules for HOT Languages | Matthew Flatt {Matthew Flatt Dblpfxmatthewflatt}; Matthias Felleisen {Matthias Felleisen Dblpfxmfelleisen}
+Eliminating Array Bound Checking Through Dependent Types | Hongwei Xi {Hongwei Xi Dblpxxhongweixi}; Frank Pfenning {Frank Pfenning Dblppxfpfenning}
+Thin Locks: Featherweight Synchronization for Java | David F. Bacon {David F. Bacon Dblpbxdavidfbacon}; Ravi B. Konuru {Ravi B. Konuru Dblpkxravibkonuru}; Chet Murthy {Chet Murthy Dblpecxdaa}; Mauricio J. Serrano {Mauricio J. Serrano Dblpcbxbgae}
+Garbage Collection and Local Variable Type-Precision and Liveness in Java Virtual Machines | Ole Agesen {Ole Agesen Dblphdxghch}; David Detlefs {David Detlefs Dblpgbxhce}; J. Eliot B. Moss {J. Eliot B. Moss Dblpmxjeliotbmoss}
+Fast, Effective Code Generation in a Just-In-Time Java Compiler | Ali-Reza Adl-Tabatabai {Ali-Reza Adl-Tabatabai Dblpaxaradltabatabai}; Michal Cierniak {Michal Cierniak Dblpdgxecea}; Guei-Yuan Lueh {Guei-Yuan Lueh Dblpbexggcj}; Vishesh M. Parikh {Vishesh M. Parikh Dblpecxeigi}; James M. Stichnoth {James M. Stichnoth Dblpedxgfih}
+Optimizing Direct-threaded Code by Selective Inlining | Ian Piumarta {Ian Piumarta Dblpefxbcjj}; Fabio Riccardi {Fabio Riccardi Dblpebxfd}
+Scalable Cross-Module Optimization | Andrew Ayers {Andrew Ayers Dblphjxccb}; Stuart de Jong {Stuart de Jong Dblpeexghea}; John Peyton {John Peyton Dblpbcxbgeh}; Richard Schooler {Richard Schooler Dblpiaxfidd}
+Memory Management with Explicit Regions | David Gay {David Gay Dblpjixdjib}; Alex Aiken {Alex Aiken Dblpaxaaiken}
+A Study of Dead Data Members in C++ Applications | Peter F. Sweeney {Peter F. Sweeney Dblpijxbdfd}; Frank Tip {Frank Tip Dblpdcxfce}
+The Design and Implementation of a Certifying Compiler | George C. Necula {George C. Necula Dblpnxgeorgecnecula}; Peter Lee {Peter Lee Dblplxpeterleeb}
+Automatically Closing Open Reactive Programs | Christopher Colby {Christopher Colby Dblpgexcae}; Patrice Godefroid {Patrice Godefroid Dblpcaxbgdj}; Lalita Jategaonkar Jagadeesan {Lalita Jategaonkar Jagadeesan Dblpjxljjagadeesan}

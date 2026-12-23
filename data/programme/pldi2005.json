@@ -1,0 +1,236 @@
+{
+ "year": 2005,
+ "source": "https://doi.org/10.1145/1065010",
+ "read": "2026-12-23",
+ "note": "The names and chairs of the sessions, in their order, come from the session records of the ACM proceedings. Where one session ends and the next begins was worked out from the titles of the papers.",
+ "sessions": [
+  {
+   "title": "Bug detection and verification",
+   "chairs": [
+    "Joxan Jaffar {Joxan Jaffar Dblpjxjoxanjaffar}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A serializability violation detector for shared-memory server programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable statistical bug isolation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "VYRD: verifYing concurrent programs by runtime refinement-violation detection",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Function interfaces",
+   "chairs": [
+    "Radu Rugina {Radu Rugina Dblprxradurugina}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Path slicing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Jungloid mining: helping to navigate the API jungle",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Checking type safety of foreign function calls",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Types",
+   "chairs": [
+    "Cormac Flanagan {Cormac Flanagan Dblpfxcormacflanagan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Essential language support for generic programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semantic type qualifiers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Permission-based ownership: encapsulating state in higher-order typed languages",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimization",
+   "chairs": [
+    "Michael Hind {Michael Hind Dblpeaxggfc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Code placement for improving dynamic branch prediction accuracy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimising aspectJ",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic pool allocation: improving performance by controlling data structure layout in the heap",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Garbage collection without paging",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Register allocation",
+   "chairs": [
+    "David Chase {David R. Chase Dblpdjxcfif}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Register allocation for software pipelined multi-dimensional loops",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Differential register allocation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Demystifying on-the-fly spill code",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Instrumentation and testing",
+   "chairs": [
+    "Chen Ding {Chen Ding Dblpidxciccyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Pin: building customized program analysis tools with dynamic instrumentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TraceBack: first fault diagnosis by reconstruction of distributed control flow",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DART: directed automated random testing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network processing",
+   "chairs": [
+    "Ali-Reza Adl-Tabatabai {Ali-Reza Adl-Tabatabai Dblpaxaradltabatabai}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Shangri-La: achieving high performance from compiled network applications while enabling ease of programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatically partitioning packet processing applications for pipelined architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Programming ad-hoc networks of mobile and resource-constrained devices",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Threads",
+   "chairs": [
+    "Steve Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Threads cannot be implemented as a library",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mitosis compiler: an infrastructure for speculative threading based on pre-computation slices",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "The transactional manifesto: software engineering and non-blocking synchronization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Domain-specific tools",
+   "chairs": [
+    "Manuel Fähndrich {Manuel Fähndrich Dblpfxmanuelfahndrich}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Programming by sketching for bit-streaming programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PADS: a domain-specific language for processing ad hoc data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Composing security policies with polymer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Formal loop merging for signal transforms",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpjxjoxanjaffar": "j/JoxanJaffar",
+  "Dblprxradurugina": "r/RaduRugina",
+  "Dblpfxcormacflanagan": "f/CormacFlanagan",
+  "Dblpeaxggfc": "40/6652",
+  "Dblpdjxcfif": "39/2585",
+  "Dblpidxciccyb": "83/2822-1",
+  "Dblpaxaradltabatabai": "a/ARAdlTabatabai",
+  "Dblpbxstephenmblackburn": "b/StephenMBlackburn",
+  "Dblpfxmanuelfahndrich": "f/ManuelFahndrich"
+ }
+}

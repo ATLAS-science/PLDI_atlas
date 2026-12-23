@@ -1,0 +1,34 @@
+# PLDI 1984
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Code generation by coagulation | Michael Karr {Michael Karr Dblpdjxejeb}
+Experience with a Graham-Glanville style code generator | Philippe Aigrain {Philippe Aigrain Dblpcexgebj}; Susan L. Graham {Susan L. Graham Dblpdbxggeh}; Robert R. Henry {Robert R. Henry Dblpchxbhba}; Marshall K. McKusick {Marshall K. McKusick Dblpmxmkmckusick}; Eduardo Pelegrí-Llopart {Eduardo Pelegrí-Llopart Dblpgexhhc}
+Using dynamic programming to generate optimized code in a Graham-Glanville style code generator | Thomas W. Christopher {Thomas W. Christopher Dblpcfxhjh}; Philip J. Hatcher {Philip J. Hatcher Dblphxphilipjhatcher}; Ronald C. Kukuk {Ronald C. Kukuk Dblpjgxgihd}
+Parallel processing: a smart compiler and a dumb machine | Joseph A. Fisher {Joseph A. Fisher Dblpjcxbhba}; John R. Ellis {John R. Ellis Dblpghxcfgf}; John C. Ruttenberg {John C. Ruttenberg Dblpbfxfaei}; Alexandru Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}
+A Fortran compiler for the FPS-164 scientific computer | Roy F. Touzeau {Roy F. Touzeau Dblpcgxbdej}
+Efficient compilation of lazy evaluation | Thomas Johnsson {Thomas Johnsson Dblpibxdedi}
+Sub-protocol-evaluators for attribute grammars | Rodney Farrow {Rodney Farrow Dblpehxced}
+Strongly non-circular attribute grammars and their recursive evaluation | Martin Jourdan {Martin Jourdan Dblpadxffij}
+Compiler prototyping using formal semantics | Uwe F. Pleban {Uwe F. Pleban Dblpefxbcf}
+Peep: an architectural description driven peephole optimizer | Robert R. Kessler {Robert R. Kessler Dblpkxrobertrkessler}
+Automatic generation of peephole optimizations | Jack W. Davidson {Jack W. Davidson Dblpdxjwdavidson}; Christopher W. Fraser {Christopher W. Fraser Dblpfxcwfraser}
+Analyzing and compressing assembly code | Christopher W. Fraser {Christopher W. Fraser Dblpfxcwfraser}; Eugene W. Myers {Eugene W. Myers Dblpmxeugenewmyers}; Alan L. Wendt {Alan L. Wendt Dblpjgxgbbe}
+Incremental compilation in Magpie | Mayer D. Schwartz {Mayer D. Schwartz Dblpbdxefdf}; Norman M. Delisle {Norman M. Delisle Dblpjjxffa}; Vimal S. Begwani {Vimal S. Begwani Dblpebxeice}
+Incremental data flow analysis in a structured program editor | F. Kenneth Zadeck {F. Kenneth Zadeck Dblphdxegii}
+An approach to incremental compilation | Steven P. Reiss {Steven P. Reiss Dblprxstevenpreiss}
+Attribute coupled grammars | Harald Ganzinger {Harald Ganzinger Dblpgxharaldganzinger}; Robert Giegerich {Robert Giegerich Dblpgxrobertgiegerich}
+Regular right-part attribute grammars | Richard Jüllig {Richard Jüllig Dblpfhxcbca}; Frank DeRemer {Frank DeRemer Dblpbaxefag}
+A specification language for one-pass semantic analysis | Kai Koskimies {Kai Koskimies Dblpgaxdbfj}
+Tree transformation techniques and experiences | Steven E. Keller {Steven E. Keller Dblpdgxecig}; John A. Perkins {John A. Perkins Dblpgixfgaf}; Teri F. Payton {Teri F. Payton Dblphcxbahj}; S. P. Mardinly {S. P. Mardinly Dblpdfxfajd}
+A multi-language compiler system with automatically generated codegenerators | Uwe Schmidt {Uwe Schmidt Dblpaixcabayc}; Reinhard Völler {Reinhard Völler Dblpgbxjcj}
+A semantic prototyping system | Mitchell Wand {Mitchell Wand Dblpwxmitchellwand}
+Register allocation by priority-based coloring | Fred C. Chow {Fred C. Chow Dblpegxcddi}; John L. Hennessy {John L. Hennessy Dblphxjohnlhennessy}
+Automatic loop interchange | John R. Allen {John R. Allen Dblpdexdjei}; Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}
+Efficient computation of flow insensitive interprocedural summary information | Keith D. Cooper {Keith D. Cooper Dblpcxkeithdcooper}; Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}
+An efficient implementation of visibility in Ada | M. I. Blower {M. I. Blower Dblpejxgabb}
+Inline routines in VAXELN Pascal | M. Donald MacLaren {M. Donald MacLaren Dblpjaxbcjd}
+Sharing code among instances of Ada generics | Gary Bray {Gary Bray Dblpeexcdce}
+Type checking, separate compilation and reusability | Michael R. Levy {Michael R. Levy Dblphhxch}
+Static checking of interprocess communication in ECSP | Fabrizio Baiardi {Fabrizio Baiardi Dblpjdxcged}; Laura Ricci {Laura Ricci Dblpiexbe}; Marco Vanneschi {Marco Vanneschi Dblpeaxebfh}
+Engineering a high-capacity Pascal compiler for high performance | David C. Robbins {David C. Robbins Dblpfgxedge}
+A portable optimizing compiler for Modula-2 | Michael L. Powell {Michael L. Powell Dblpabxfhaa}

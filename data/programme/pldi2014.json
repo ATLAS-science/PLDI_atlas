@@ -1,0 +1,494 @@
+{
+ "year": 2014,
+ "source": "https://www.sigplan.org/OpenTOC/pldi14.html",
+ "read": "2026-12-23",
+ "note": "Chairs: session records of the ACM proceedings.",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [
+    "David Padua {David A. Padua Dblppxdavidapadua}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "What exactly is inexact computation good for?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallelism 1",
+   "chairs": [
+    "Lawrence Rauchwerger {Lawrence Rauchwerger Dblprxlawrencerauchwerger}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Taming the parallel effect zoo: extensible deterministic parallelism with LVish",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Test-driven repair of data races in structured parallel programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Æminium: a permission based concurrent-by-default programming language approach",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Atomicity and memory models",
+   "chairs": [
+    "Michael Scott {Michael L. Scott Dblpsxmichaellscott}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Atomicity refinement for verified compilation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DoubleChecker: efficient sound and precise atomicity checking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Herding cats: modelling, simulation, testing, and data-mining for weak memory",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compiler optimizations",
+   "chairs": [
+    "Olivier Tardieu {Olivier Tardieu Dblpjdxfhdc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Surgical precision JIT compilers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic optimization of floating-point programs with tunable precision",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A framework for enhancing data reuse via associative reordering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Types",
+   "chairs": [
+    "Shriram Krishnamurthi {Shriram Krishnamurthi Dblpkxskrishnamurthi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "First-class runtime generation of high-performance types using exotypes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Getting F-bounded polymorphism into shape",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal inference of fields in row-polymorphic records",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Probabilistic programming",
+   "chairs": [
+    "Ben Zorn {Benjamin G. Zorn Dblpzxbgzorn}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Expressing and verifying probabilistic assertions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compositional solution space quantification for probabilistic software analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Slicing probabilistic programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Incremental computation and slicing",
+   "chairs": [
+    "Emery Berger {Emery D. Berger Dblpjixeeih}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A theory of changes for higher-order languages: incrementalizing λ-calculi by static differentiation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adapton: composable, demand-driven incremental computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Specialization slicing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Keshav Pingali {Keshav Pingali Dblphbxfhdf}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Laws of concurrent programming",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallelism 2",
+   "chairs": [
+    "Albert Cohen {Albert Cohen Dblpibxifiyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adaptive, efficient, parallel execution of parallel programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Globally precise-restartable execution of parallel programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accurate application progress analysis for large-scale parallel debugging",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Bugs",
+   "chairs": [
+    "Eric Bodden {Eric Bodden Dblpjexfhee}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Compiler-assisted detection of transient memory errors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compiler validation via equivalence modulo inputs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic runtime error repair and containment via recovery shepherding",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Static analysis 1",
+   "chairs": [
+    "Yannis Smaragdakis {Yannis Smaragdakis Dblpsxysmaragdakis}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On abstraction refinement for program analyses in Datalog",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hybrid top-down and bottom-up interprocedural analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FlowDroid: precise context, flow, field, object-sensitive and lifecycle-aware taint analysis for Android apps",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Verification 1",
+   "chairs": [
+    "David Walker {David Walker Dblpfdxfhbeyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "End-to-end verification of stack-space bounds for C programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "VeriCon: towards verifying controller programs in software-defined networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Verification modulo versions: towards usable verification",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Races",
+   "chairs": [
+    "Milind Kulkarni {Milind Kulkarni Dblpehxbaad}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Commutativity race detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Race detection for Android applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Race detection for event-driven mobile applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Maximal sound predictive race detection with control flow abstraction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Olio",
+   "chairs": [
+    "Jeff Foster {Jeffrey S. Foster Dblpbixcafa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tracelet-based code search in executables",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resugaring: lifting evaluation sequences through syntactic sugar",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SCCharts: sequentially constructive statecharts for safety-critical applications: HW/SW-synthesis for a conservative extension of synchronous statecharts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast: a transducer-based language for tree manipulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Tony Hoare {C. A. R. Hoare Dblphxcarhoare}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "A personal perspective on concurrency",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Synthesis",
+   "chairs": [
+    "Vijay Nagarajan {Vijay Nagarajan Dblpcexbjhc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Chlorophyll: synthesis-aided compiler for low-power spatial architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Test-driven synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Code completion with statistical language models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Verification 2",
+   "chairs": [
+    "Madhusudan Parthasarathy {Madhusudan Parthasarathy Dblpdifxgigh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Don't sweat the small stuff: formal verification of C code without the pain",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Natural proofs for data structure manipulation in C using separation logic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automating formal proofs for reactive systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Static analysis 2",
+   "chairs": [
+    "Jade Alglave {Jade Alglave Dblpijxgdha}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Persistent pointer information",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Selective context-sensitivity guided by impact pre-analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Introspective analysis: context-sensitivity, across the board",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scripting languages",
+   "chairs": [
+    "Ras Bodik {Rastislav Bodík Dblpcaxbifi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improving JavaScript performance by deconstructing the type system",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Doppio: breaking the browser language barrier",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic enforcement of determinism in a parallel scripting language",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Program generation",
+   "chairs": [
+    "Harry Xu {Guoqing Harry Xu Dblpjaxihaf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A lightweight symbolic virtual machine for solver-aided host languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FlashExtract: a framework for data extraction by examples",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Consolidation of queries with user-defined functions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Security-correctness",
+   "chairs": [
+    "Isil Dillig {Isil Dillig Dblpifxdgii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A model counter for constraints over unbounded strings",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modular control-flow integrity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic space limits for Haskell",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblppxdavidapadua": "p/DavidAPadua",
+  "Dblprxlawrencerauchwerger": "r/LawrenceRauchwerger",
+  "Dblpsxmichaellscott": "s/MichaelLScott",
+  "Dblpjdxfhdc": "93/5732",
+  "Dblpkxskrishnamurthi": "k/SKrishnamurthi",
+  "Dblpzxbgzorn": "z/BGZorn",
+  "Dblpjixeeih": "98/4487",
+  "Dblphbxfhdf": "71/5735",
+  "Dblpibxifiyb": "81/858-1",
+  "Dblpjexfhee": "94/5744",
+  "Dblpsxysmaragdakis": "s/YSmaragdakis",
+  "Dblpfdxfhbeyb": "53/5714-1",
+  "Dblpehxbaad": "47/1003",
+  "Dblpbixcafa": "18/2050",
+  "Dblphxcarhoare": "h/CARHoare",
+  "Dblpcexbjhc": "24/1972",
+  "Dblpdifxgigh": "385/6867",
+  "Dblpijxgdha": "89/6370",
+  "Dblpcaxbifi": "20/1858",
+  "Dblpjaxihaf": "90/8705",
+  "Dblpifxdgii": "85/3688"
+ }
+}

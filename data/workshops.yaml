@@ -1,0 +1,49 @@
+# All PLDI meetings. n = the number of the meeting in this list. ACM uses other numbers: year - 1979 (PLDI 2006 was the 27th, 2013 the 34th, 2022 the 43rd),
+# because it counts from the SIGPLAN Symposium on Compiler Construction of 1979 and also counts years without a meeting of this series (1980, 1981, 1983, 1985).
+# The symposium met in 1979, 1982, 1984 and 1986; in 1987 it was the Symposium on Interpreters and Interpretive Techniques; since 1988 it is PLDI.
+# Dates and places: the titles of the proceedings in dblp, and the sites of PLDI 2023-2026.
+# Since 2023 the papers are printed in the journal Proceedings of the ACM on Programming Languages (PACMPL), issue PLDI.
+- {n: 1, year: 1979, dates: "August 6-10, 1979", place: "Denver, CO, USA", web: "https://doi.org/10.1145/800229", program: "pldi1979.txt", checked: true}
+- {n: 2, year: 1982, dates: "June 23-25, 1982", place: "Boston, MA, USA", web: "https://doi.org/10.1145/800230", program: "pldi1982.txt", checked: true}
+- {n: 3, year: 1984, dates: "June 17-22, 1984", place: "Montreal, Canada", web: "https://doi.org/10.1145/502874", program: "pldi1984.txt", checked: true}
+- {n: 4, year: 1986, dates: "June 25-27, 1986", place: "Palo Alto, CA, USA", web: "https://doi.org/10.1145/12276", program: "pldi1986.txt", checked: true}
+- {n: 5, year: 1987, dates: "June 24-26, 1987", place: "St. Paul, MN, USA", web: "https://doi.org/10.1145/29650", program: "pldi1987.txt", checked: true}
+- {n: 6, year: 1988, dates: "June 22-24, 1988", place: "Atlanta, GA, USA", web: "https://doi.org/10.1145/53990", program: "pldi1988.txt", checked: true}
+- {n: 7, year: 1989, dates: "June 21-23, 1989", place: "Portland, OR, USA", web: "https://doi.org/10.1145/73141", program: "pldi1989.txt", checked: true}
+- {n: 8, year: 1990, dates: "June 20-22, 1990", place: "White Plains, NY, USA", web: "https://doi.org/10.1145/93542", program: "pldi1990.txt", checked: true}
+- {n: 9, year: 1991, dates: "June 26-28, 1991", place: "Toronto, Canada", web: "https://doi.org/10.1145/113445", program: "pldi1991.txt", checked: true}
+- {n: 10, year: 1992, dates: "June 17-19, 1992", place: "San Francisco, CA, USA", web: "https://doi.org/10.1145/143095", program: "pldi1992.txt", checked: true}
+- {n: 11, year: 1993, dates: "June 23-25, 1993", place: "Albuquerque, NM, USA", web: "https://doi.org/10.1145/155090", program: "pldi1993.txt", checked: true}
+- {n: 12, year: 1994, dates: "June 20-24, 1994", place: "Orlando, FL, USA", web: "https://doi.org/10.1145/178243", program: "pldi1994.txt", checked: true}
+- {n: 13, year: 1995, dates: "June 18-21, 1995", place: "La Jolla, CA, USA", web: "https://doi.org/10.1145/207110", program: "pldi1995.txt", checked: true}
+- {n: 14, year: 1996, dates: "May 21-24, 1996", place: "Philadelphia, PA, USA", web: "https://doi.org/10.1145/231379", program: "pldi1996.txt", checked: true}
+- {n: 15, year: 1997, dates: "June 15-18, 1997", place: "Las Vegas, NV, USA", web: "https://doi.org/10.1145/258915", program: "pldi1997.txt", checked: true}
+- {n: 16, year: 1998, dates: "June 17-19, 1998", place: "Montreal, Canada", web: "https://doi.org/10.1145/277650", program: "pldi1998.txt", checked: true}
+- {n: 17, year: 1999, dates: "May 1-4, 1999", place: "Atlanta, GA, USA", web: "https://doi.org/10.1145/301618", program: "pldi1999.txt", checked: true}
+- {n: 18, year: 2000, dates: "June 18-21, 2000", place: "Vancouver, Canada", web: "https://doi.org/10.1145/349299", program: "pldi2000.txt", checked: true}
+- {n: 19, year: 2001, dates: "June 20-22, 2001", place: "Snowbird, UT, USA", web: "https://doi.org/10.1145/378795", program: "pldi2001.txt", checked: true}
+- {n: 20, year: 2002, dates: "June 17-19, 2002", place: "Berlin, Germany", web: "https://doi.org/10.1145/512529", program: "pldi2002.txt", checked: true}
+- {n: 21, year: 2003, dates: "June 9-11, 2003", place: "San Diego, CA, USA", web: "https://doi.org/10.1145/781131", program: "pldi2003.txt", checked: true}
+- {n: 22, year: 2004, dates: "June 9-11, 2004", place: "Washington, DC, USA", web: "https://doi.org/10.1145/996841", program: "pldi2004.txt", checked: true}
+- {n: 23, year: 2005, dates: "June 12-15, 2005", place: "Chicago, IL, USA", web: "https://doi.org/10.1145/1065010", program: "pldi2005.txt", checked: true}
+- {n: 24, year: 2006, dates: "June 11-14, 2006", place: "Ottawa, Canada", web: "https://doi.org/10.1145/1133981", program: "pldi2006.txt", checked: true}
+- {n: 25, year: 2007, dates: "June 10-13, 2007", place: "San Diego, CA, USA", web: "https://doi.org/10.1145/1250734", program: "pldi2007.txt", checked: true}
+- {n: 26, year: 2008, dates: "June 7-13, 2008", place: "Tucson, AZ, USA", web: "https://doi.org/10.1145/1375581", program: "pldi2008.txt", checked: true}
+- {n: 27, year: 2009, dates: "June 15-21, 2009", place: "Dublin, Ireland", web: "https://doi.org/10.1145/1542476", program: "pldi2009.txt", checked: true}
+- {n: 28, year: 2010, dates: "June 5-10, 2010", place: "Toronto, Canada", web: "https://doi.org/10.1145/1806596", program: "pldi2010.txt", checked: true}
+- {n: 29, year: 2011, dates: "June 4-8, 2011", place: "San Jose, CA, USA", web: "https://doi.org/10.1145/1993498", program: "pldi2011.txt", checked: true}
+- {n: 30, year: 2012, dates: "June 11-16, 2012", place: "Beijing, China", web: "https://doi.org/10.1145/2254064", program: "pldi2012.txt", checked: true}
+- {n: 31, year: 2013, dates: "June 16-19, 2013", place: "Seattle, WA, USA", web: "https://doi.org/10.1145/2491956", program: "pldi2013.txt", checked: true}
+- {n: 32, year: 2014, dates: "June 9-11, 2014", place: "Edinburgh, UK", web: "https://doi.org/10.1145/2594291", program: "pldi2014.txt", checked: true}
+- {n: 33, year: 2015, dates: "June 15-17, 2015", place: "Portland, OR, USA", web: "https://doi.org/10.1145/2737924", program: "pldi2015.txt", checked: true}
+- {n: 34, year: 2016, dates: "June 13-17, 2016", place: "Santa Barbara, CA, USA", web: "https://doi.org/10.1145/2908080", program: "pldi2016.txt", checked: true}
+- {n: 35, year: 2017, dates: "June 18-23, 2017", place: "Barcelona, Spain", web: "https://doi.org/10.1145/3062341", program: "pldi2017.txt", checked: true}
+- {n: 36, year: 2018, dates: "June 18-22, 2018", place: "Philadelphia, PA, USA", web: "https://doi.org/10.1145/3192366", program: "pldi2018.txt", checked: true}
+- {n: 37, year: 2019, dates: "June 22-26, 2019", place: "Phoenix, AZ, USA", web: "https://doi.org/10.1145/3314221", program: "pldi2019.txt", checked: true}
+- {n: 38, year: 2020, dates: "June 15-20, 2020", place: "London, UK (held online)", web: "https://doi.org/10.1145/3385412", program: "pldi2020.txt", checked: true}
+- {n: 39, year: 2021, dates: "June 20-25, 2021", place: "Montreal, Canada (held online)", web: "https://doi.org/10.1145/3453483", program: "pldi2021.txt", checked: true}
+- {n: 40, year: 2022, dates: "June 13-17, 2022", place: "San Diego, CA, USA", web: "https://doi.org/10.1145/3519939", program: "pldi2022.txt", checked: true}
+- {n: 41, year: 2023, dates: "June 17-21, 2023", place: "Orlando, FL, USA", web: "https://pldi23.sigplan.org/", program: "pldi2023.txt", checked: true}
+- {n: 42, year: 2024, dates: "June 24-28, 2024", place: "Copenhagen, Denmark", web: "https://pldi24.sigplan.org/", program: "pldi2024.txt", checked: true}
+- {n: 43, year: 2025, dates: "June 16-20, 2025", place: "Seoul, South Korea", web: "https://pldi25.sigplan.org/", program: "pldi2025.txt", checked: true}
+- {n: 44, year: 2026, dates: "June 15-19, 2026", place: "Boulder, CO, USA", web: "https://pldi26.sigplan.org/", program: "pldi2026.txt", checked: true}

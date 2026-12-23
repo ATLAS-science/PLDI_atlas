@@ -1,0 +1,30 @@
+# PLDI 1979
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Data abstraction: A static implementation strategy | James B. Morris {James B. Morris Dblpejxdcci}
+A model for implementing Euclid modules and type templates | Richard C. Holt {Richard C. Holt Dblphxrichardcholt}; David B. Wortman {David B. Wortman Dblpwxdavidbwortman}
+Program checking | Graeme Williams {Graeme Williams Dblpfexegeg}
+Dynamic allocation of space for attribute instances in multi-pass evaluators of attribute grammars | Kari-Jouko Räihä {Kari-Jouko Räihä Dblpjhxbbja}
+Semantic charts: A diagrammatic approach to semantic processing | James R. Cordy {James R. Cordy Dblpcxjamesrcordy}; Richard C. Holt {Richard C. Holt Dblphxrichardcholt}; David B. Wortman {David B. Wortman Dblpwxdavidbwortman}
+Hashed symbol tables for languages with explicit scope control | Susan L. Graham {Susan L. Graham Dblpdbxggeh}; William N. Joy {William N. Joy Dblpfcxgibj}; Olivier Roubine {Olivier Roubine Dblpbixcgda}
+A code generator generator language | Michael K. Donegan {Michael K. Donegan Dblpfhxfbhf}; Robert E. Noonan {Robert E. Noonan Dblpchxggdi}; Stefan Feyock {Stefan Feyock Dblpjexfdae}
+Code generation in a machine-independent compiler | R. G. G. Cattell {R. G. G. Cattell Dblpghxcjdc}; Joseph M. Newcomer {Joseph M. Newcomer Dblpibxggaj}; Bruce W. Leverett {Bruce W. Leverett Dblpghxggdd}
+Implementation of an Interactive Programming System | Mark Kahrs {Mark Kahrs Dblpgfxbafj}
+Automatic storage optimization | Janet Fabri {Janet Fabri Dblpfhxida}
+Porting the Zed compiler | G. B. Bonkowski {G. B. Bonkowski Dblpdexghbf}; W. Morven Gentleman {W. Morven Gentleman Dblpijxeife}; M. A. Malcolm {M. A. Malcolm Dblpdixdfgg}
+Implementation of a portable Fortran 77 compiler using modern tools | Stuart I. Feldman {Stuart I. Feldman Dblpfxstuartifeldman}
+The CIMS PL/I compiler | Paul W. Abrahams {Paul W. Abrahams Dblpccxejea}
+Construction of a transportable, multi-pass compiler for extended Pascal | Gilbert J. Hansen {Gilbert J. Hansen Dblpaexfecf}; G. A. Shoults {G. A. Shoults Dblpfixfiej}; J. D. Cointment {J. D. Cointment Dblpfjxfejc}
+Compiler design for efficient code generation and program optimization | Andres Rudmik {Andres Rudmik Dblpafxjjd}; E. S. Lee {E. S. Lee Dblpbixhb}
+On implementing separate compilation in block-structured languages | Richard J. LeBlanc {Richard J. LeBlanc Dblplxrjleblanc}; Charles N. Fischer {Charles N. Fischer Dblpfxcnfischer}
+The use of transition matrices in a recursive-descent compiler | Uwe F. Pleban {Uwe F. Pleban Dblpefxbcf}
+An all(1) compiler generator | D. R. Milton {D. R. Milton Dblpgbxchfd}; L. W. Kirchhoff {L. W. Kirchhoff Dblpjaxdecb}; B. R. Rowland {B. R. Rowland Dblpddxdejb}
+Global context recovery: A new strategy for parser recovery from syntax errors | Ajit B. Pai {Ajit B. Pai Dblpggxbjea}; Richard B. Kieburtz {Richard B. Kieburtz Dblpkxrbkieburtz}
+Practical LR error recovery | Susan L. Graham {Susan L. Graham Dblpdbxggeh}; Charles B. Haley {Charles B. Haley Dblpbbxgfjf}; William N. Joy {William N. Joy Dblpfcxgibj}
+Efficient computation of LALR(1) look-ahead sets | Frank DeRemer {Frank DeRemer Dblpbaxefag}; Thomas J. Pennello {Thomas J. Pennello Dblpecxfbbj}
+An intermediate language for source and target independent code optimization | Dennis J. Frailey {Dennis J. Frailey Dblphbxbi}
+Machine-independent PASCAL code optimization | Daniel R. Perkins {Daniel R. Perkins Dblpiixgfda}; Richard L. Sites {Richard L. Sites Dblpcgxegjc}
+A comparison of PASCAL intermediate languages | Philip A. Nelson {Philip A. Nelson Dblphbxffgj}
+Predicting the effects of optimization on a procedure body | J. Eugene Ball {J. Eugene Ball Dblpdhxdaid}
+Machine-independent register allocation | Richard L. Sites {Richard L. Sites Dblpcgxegjc}
+The design of a global optimizer | Ronald J. Mintz {Ronald J. Mintz Dblpgcxbibe}; Gerald A. Fisher {Gerald A. Fisher Dblpeexeebe}; Micha Sharir {Micha Sharir Dblpsxmichasharir}

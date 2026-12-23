@@ -1,0 +1,586 @@
+{
+ "year": 2021,
+ "source": "https://pldi21.sigplan.org/track/pldi-2021-papers",
+ "read": "2026-12-23",
+ "note": "The site names no session chairs. Plenary talks: https://www.pldi21.org/plenary.html",
+ "sessions": [
+  {
+   "title": "Plenary talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Programming Tomorrow's Machines",
+     "authors": [
+      "Alex Aiken {Alex Aiken Dblpaxaaiken}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Concerns We Are Not Separating: It's Time for New Programming Stacks",
+     "authors": [
+      "Michelle Strout {Michelle Mills Strout Dblpagxcj}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Solver-Aided Programming for All",
+     "authors": [
+      "Emina Torlak {Emina Torlak Dblpffxbefh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "1A Concurrent and Distributed Programming",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Abstraction for conflict-free replicated data types",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modular data-race-freedom guarantees in the promising semantics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Viaduct: an extensible, optimizing compiler for secure distributed programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Canary: practical static detection of inter-thread value-flow bugs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Practical smart contract sharding with ownership and commutativity analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Snapshot-free, transparent, and robust memory reclamation for lock-free data structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Concurrent deferred reference counting with constant-time overhead",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "1B Verification",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Proof repair across type equivalences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Zooid: a DSL for certified multiparty computation: from mechanised metatheory to certified multiparty processes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Beyond the elementary representations of program invariants over algebraic data types",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CoStar: a verified ALL(*) parser",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Symbolic Boolean derivatives for efficiently solving extended regular expression constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Integration verification across software and hardware for a simple embedded system",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Satisfiability modulo ordering consistency theory for multi-threaded program verification",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "2A Machine Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning to find naming issues with big code and small supervision",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast and precise certification of transformers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Web question answering with neurosymbolic program synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robustness certification with generative models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DNNFusion: accelerating deep neural networks execution with advanced operator fusion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Vectorized secure evaluation of decision forests",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AKG: automatic kernel generation for neural processing units using polyhedral transformations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "2B Language Design and Programming Models",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Wire sorts: a language abstraction for safe hardware composition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scooter & Sidecar: a domain-specific approach to writing secure database migrations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unqomp: synthesizing uncomputation in Quantum circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gleipnir: toward practical error analysis for Quantum programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantum abstract interpretation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Task parallel assembly language for uncompromising parallelism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DIY assistant: a multi-modal end-user programmable virtual assistant",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "3A Analysis and Synthesis",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Trace-based control-flow analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Demanded abstract interpretation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unleashing the hidden power of compiler optimization on binary code difference: an empirical study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Chianina: an evolving graph system for flow- and context-sensitive analyses of million lines of C code",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Termination analysis without the tears",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reverse engineering for reduction parallelization via semiring polynomials",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RbSyn: type- and effect-guided program synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Central moment analysis for cost accumulators in probabilistic programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "3B Architectures and Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reticle: a virtual machine for programming modern FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Revamping hardware persistency models: view-based and axiomatic persistency models for Intel-x86 and Armv8",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Developer and user-transparent compiler optimization for interactive applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Perceus: garbage free reference counting with reuse",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Filling typed holes with live GUIs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Boosting SMT solver performance on mixed-bitwise-arithmetic expressions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatically enforcing fresh and consistent inputs in intermittent systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bliss: auto-tuning complex applications using a pool of diverse lightweight learning models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "4A Analysis and Synthesis",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Phased synthesis of divide and conquer programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesizing data structure refinements from integrity constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cyclic program synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive restarts for stochastic synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "JPortal: precise and efficient control-flow tracing for JVM programs with Intel processor trace",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "IOOpt: automatic derivation of I/O complexity bounds for affine programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Proving non-termination by program reversal",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "4B Concurrency, Compilation, and Debugging",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Mirror: making lock-free data structures persistent",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fluid: a framework for approximate concurrency via controlled dependency relaxation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Frequent background polling on a shared thread, using light-weight compiler interrupts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Alive2: bounded translation validation for LLVM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Incremental whole-program analysis in Datalog with lattices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Logical bytecode reduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RefinedC: automating the foundational verification of C code with refined ownership types",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "5A Machine Learning and Probabilistic Programming",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DeepCuts: a deep learning optimization framework for versatile GPU workloads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Provable repair of deep neural networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DreamCoder: bootstrapping inductive program synthesis with wake-sleep library learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Specification synthesis with constrained Horn clauses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compiling Stan to generative probabilistic languages and extension to deep probabilistic programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sound probabilistic inference via guide types",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SPPL: probabilistic programming with fast exact symbolic inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantitative analysis of assertion violations in probabilistic programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "5B Defect Detection and Repair",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Test-case reduction and deduplication almost for free with transformation-based compiler testing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Execution reconstruction: harnessing failure reoccurrences for failure reproduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Concolic program repair",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automated conformance testing for JavaScript engines via deep compiler fuzzing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Path-sensitive sparse analysis without path conditions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Repairing serializability bugs in distributed database programs via automated schema refactoring",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SyRust: automatic testing of Rust libraries with semantic-aware program synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "When threads meet events: efficient and precise static race detection with origins",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "6A Language Implementation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hashing modulo alpha-equivalence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An efficient interpreter for Datalog by de-specializing relations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distance-in-time versus distance-in-space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High performance correctly rounded math libraries for 32-bit floating point representations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Retrofitting effect handlers onto OCaml",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compiler-assisted object inlining with value fields",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Concise, type-safe, and efficient structural diffing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "6B Applied Logics and Semantics",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Transfinite Iris: resolving an existential dilemma of step-indexed separation logic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Example-guided synthesis of relational queries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CompCertO: compiling certified open C components",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On probabilistic termination of functional programs with continuous distributions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Porcupine: a synthesizing compiler for vectorized homomorphic encryption",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Polynomial reachability witnesses via Stellensätze",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Beyond Weak Memory Consistency: The Challenges of Memory Persistency",
+     "authors": [
+      "Viktor Vafeiadis {Viktor Vafeiadis Dblpgjxbfej}",
+      "Azalea Raad {Azalea Raad Dblpiexjfci}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: IMOP: A Self-Stabilizing Source-to-Source Compiler Framework for OpenMP C",
+     "authors": [
+      "Aman Nougrahiya {Aman Nougrahiya Dblpcjexejhg}",
+      "V. Krishna Nandivada {V. Krishna Nandivada Dblpcaxddbf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Implementing smart contract security analyses using the MadMax/Gigahorse framework",
+     "authors": [
+      "Yannis Smaragdakis {Yannis Smaragdakis Dblpsxysmaragdakis}",
+      "Neville Grech {Neville Grech Dblpgcxjbbg}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaxaaiken": "a/AAiken",
+  "Dblpagxcj": "06/29",
+  "Dblpffxbefh": "55/1457",
+  "Dblpgjxbfej": "69/1549",
+  "Dblpiexjfci": "84/9528",
+  "Dblpcjexejhg": "294/4976",
+  "Dblpcaxddbf": "20/3315",
+  "Dblpsxysmaragdakis": "s/YSmaragdakis",
+  "Dblpgcxjbbg": "62/9116"
+ }
+}

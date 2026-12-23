@@ -1,0 +1,299 @@
+{
+ "year": 1995,
+ "source": "https://compilers.iecc.com/comparch/article/95-03-065",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Session 1",
+   "chairs": [
+    "Laurie Hendren {Laurie J. Hendren Dblphxlauriejhendren}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Context-Sensitive Pointer Analysis for C Programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Context-Insensitive Alias Analysis Reconsidered",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flow-Sensitive Interprocedural Constant Propagation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2",
+   "chairs": [
+    "Michael Burke {Michael G. Burke Dblpdhxbgai}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "APT: A Data Structure for Optimal Control Dependence Computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Building and Placing of Gating Functions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3",
+   "chairs": [
+    "John Ellis {John R. Ellis Dblpghxcfgf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Avoiding Conditional Branches by Code Replication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accurate Static Branch Prediction by Value Range Propagation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Corpus-Based Static Branch Prediction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4",
+   "chairs": [
+    "Mark Linton {Mark A. Linton Dblpdgxcdjd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Selective Specialization for Object-Oriented Languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simple and Effective Link-Time Optimization of Modula-3 Programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Type-Based Compiler for Standard ML",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5",
+   "chairs": [
+    "David Wall {David W. Wall Dblpjdxbhj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Register Allocation Using Lazy Saves, Eager Restores, and Greedy Shuffling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling and Mapping: Software Pipelining in the Presence of Structural Hazards",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Balanced Scheduling with Compiler Optimizations that Increase Instruction-Level Parallelism",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6",
+   "chairs": [
+    "John Reppy {John H. Reppy Dblprxjohnhreppy}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Implementation of the Data-Flow Synchronous Language SIGNAL",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Better Static Memory Management: Improving Region-Based Analysis of Higher-Order Languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Storage Assignment to Decrease Code Size",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7",
+   "chairs": [
+    "Steven Lucco {Steven Lucco Dblpfdxdag}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimizing Parallel Programs with Explicit Synchronization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unifying Data and Control Transformations for Distributed Shared Memory Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The LRPD Test: Speculative Run-Time Parallelization of Loops with Privatization and Reduction Parallelization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8",
+   "chairs": [
+    "David Chase {David R. Chase Dblpdjxcfif}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Power of Assignment Motion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Global Code Motion / Global Value Mumbering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interprocedural Partial Redundancy Elimination and its Application to Distributed Memory Compilation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9",
+   "chairs": [
+    "David Hanson {David R. Hanson Dblphxdavidrhanson}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Elimination of Redundant Array Subscript Range Checks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tile Size Selection Using Cache Organization and Data Layout",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10",
+   "chairs": [
+    "Todd Proebsting {Todd A. Proebsting Dblppxtaproebsting}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "EEL: Machine-Independent Executable Editing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Garbage Collection Using a Dynamic Threatening Boundary",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stack Caching for Interpreters",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Q & A Panel Session",
+     "authors": [
+      "Anne Rogers {Anne Rogers Dblpcgxfad} [moderator]",
+      "Tim Budd {Timothy A. Budd Dblpcgxdaii}",
+      "Luca Cardelli {Luca Cardelli Dblpcxlucacardelli}",
+      "John R. Ellis {John R. Ellis Dblpghxcfgf}",
+      "Mads Tofte {Mads Tofte Dblpjbxgffc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Type-Driven Language Design",
+     "authors": [
+      "Luca Cardelli {Luca Cardelli Dblpcxlucacardelli}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: A View on Standard ML",
+     "authors": [
+      "Mads Tofte {Mads Tofte Dblpjbxgffc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Multiparadigm Programming in Leda",
+     "authors": [
+      "Tim Budd {Timothy A. Budd Dblpcgxdaii}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Is Safe C++ an Oxymoron?",
+     "authors": [
+      "John R. Ellis {John R. Ellis Dblpghxcfgf}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblphxlauriejhendren": "h/LaurieJHendren",
+  "Dblpdhxbgai": "37/1608",
+  "Dblpghxcfgf": "67/2565",
+  "Dblpdgxcdjd": "36/2393",
+  "Dblpjdxbhj": "93/179",
+  "Dblprxjohnhreppy": "r/JohnHReppy",
+  "Dblpfdxdag": "53/306",
+  "Dblpdjxcfif": "39/2585",
+  "Dblphxdavidrhanson": "h/DavidRHanson",
+  "Dblppxtaproebsting": "p/TAProebsting",
+  "Dblpcgxfad": "26/503",
+  "Dblpcgxdaii": "26/3088",
+  "Dblpcxlucacardelli": "c/LucaCardelli",
+  "Dblpjbxgffc": "91/6552"
+ }
+}

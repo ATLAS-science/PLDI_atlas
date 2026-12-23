@@ -1,0 +1,43 @@
+# PLDI 2005
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://doi.org/10.1145/1065010 (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 29 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   The names and chairs of the sessions, in their order, come from the session records of the ACM proceedings. Where one session ends and the next begins was worked out from the titles of the papers.
+@session Bug detection and verification | Joxan Jaffar {Joxan Jaffar Dblpjxjoxanjaffar}
+A serializability violation detector for shared-memory server programs | Min Xu {Min Xu Dblpajxa}; Rastislav Bodík {Rastislav Bodík Dblpcaxbifi}; Mark D. Hill {Mark D. Hill Dblphxmarkdhill}
+Scalable statistical bug isolation | Ben Liblit {Ben Liblit Dblplxbenliblit}; Mayur Naik {Mayur Naik Dblpjcxghje}; Alice X. Zheng {Alice X. Zheng Dblphjxdcah}; Alex Aiken {Alex Aiken Dblpaxaaiken}; Michael I. Jordan {Michael I. Jordan Dblpjxmichaelijordan}
+VYRD: verifYing concurrent programs by runtime refinement-violation detection | Tayfun Elmas {Tayfun Elmas Dblpgcxgfhd}; Serdar Tasiran {Serdar Tasiran Dblpiixbeee}; Shaz Qadeer {Shaz Qadeer Dblpqxshazqadeer}
+@session Function interfaces | Radu Rugina {Radu Rugina Dblprxradurugina}
+Path slicing | Ranjit Jhala {Ranjit Jhala Dblpehxecee}; Rupak Majumdar {Rupak Majumdar Dblphbxbjib}
+Jungloid mining: helping to navigate the API jungle | David Mandelin {David Mandelin Dblpjexgbf}; Lin Xu {Lin Xu Dblpeaxbagi}; Rastislav Bodík {Rastislav Bodík Dblpcaxbifi}; Doug Kimelman {Doug Kimelman Dblpjcxgfbe}
+Checking type safety of foreign function calls | Michael Furr {Michael Furr Dblpjbxddh}; Jeffrey S. Foster {Jeffrey S. Foster Dblpbixcafa}
+@session Types | Cormac Flanagan {Cormac Flanagan Dblpfxcormacflanagan}
+Essential language support for generic programming | Jeremy G. Siek {Jeremy G. Siek Dblphixgcbc}; Andrew Lumsdaine {Andrew Lumsdaine Dblpbdxfgg}
+Semantic type qualifiers | Brian Chin {Brian Chin Dblpdaxgdgd}; Shane Markstrum {Shane Markstrum Dblpiexbijj}; Todd D. Millstein {Todd D. Millstein Dblpjdxeghj}
+Permission-based ownership: encapsulating state in higher-order typed languages | Neelakantan R. Krishnaswami {Neel Krishnaswami Dblpjcxbjad}; Jonathan Aldrich {Jonathan Aldrich Dblpghxgidh}
+@session Optimization | Michael Hind {Michael Hind Dblpeaxggfc}
+Code placement for improving dynamic branch prediction accuracy | Daniel A. Jiménez {Daniel A. Jiménez Dblpjgxcbfb}
+Optimising aspectJ | Pavel Avgustinov {Pavel Avgustinov Dblpjexdhaj}; Aske Simon Christensen {Aske Simon Christensen Dblpeexbaej}; Laurie J. Hendren {Laurie J. Hendren Dblphxlauriejhendren}; Sascha Kuzins {Sascha Kuzins Dblpdbxcdjd}; Jennifer Lhoták {Jennifer Lhoták Dblpcixbdhf}; Ondrej Lhoták {Ondrej Lhoták Dblpafxegj}; Oege de Moor {Oege de Moor Dblpmxoegedemoor}; Damien Sereni {Damien Sereni Dblpahxcfif}; Ganesh Sittampalam {Ganesh Sittampalam Dblpbaxfgjj}; Julian Tibble {Julian Tibble Dblpbexfcfh}
+Automatic pool allocation: improving performance by controlling data structure layout in the heap | Chris Lattner {Chris Lattner Dblpiixfghg}; Vikram S. Adve {Vikram S. Adve Dblphixeedi}
+Garbage collection without paging | Matthew Hertz {Matthew Hertz Dblpacxgajf}; Yi Feng {Yi Feng Dblpdjxghfi}; Emery D. Berger {Emery D. Berger Dblpjixeeih}
+@session Register allocation | David Chase {David R. Chase Dblpdjxcfif}
+Register allocation for software pipelined multi-dimensional loops | Hongbo Rong {Hongbo Rong Dblpccxdbeb}; Alban Douillet {Alban Douillet Dblpiaxcdej}; Guang R. Gao {Guang R. Gao Dblpgxguangrgao}
+Differential register allocation | Xiaotong Zhuang {Xiaotong Zhuang Dblphbxbdbi}; Santosh Pande {Santosh Pande Dblpaixgice}
+Demystifying on-the-fly spill code | Alex Aletà {Alex Aletà Dblpffxcdif}; Josep M. Codina {Josep M. Codina Dblpdixcbie}; Antonio González {Antonio González Dblpgxantoniogonzalezb}; David R. Kaeli {David R. Kaeli Dblpkxdavidrkaeli}
+@session Instrumentation and testing | Chen Ding {Chen Ding Dblpidxciccyb}
+Pin: building customized program analysis tools with dynamic instrumentation | Chi-Keung Luk {Chi-Keung Luk Dblpjaxhhi}; Robert S. Cohn {Robert S. Cohn Dblpcxrobertscohn}; Robert Muth {Robert Muth Dblpjdxddda}; Harish Patil {Harish Patil Dblppxharishpatil}; Artur Klauser {Artur Klauser Dblpfbxgcbc}; P. Geoffrey Lowney {P. Geoffrey Lowney Dblpahxdabb}; Steven Wallace {Steven Wallace Dblphhxfhce}; Vijay Janapa Reddi {Vijay Janapa Reddi Dblpiixcgba}; Kim M. Hazelwood {Kim M. Hazelwood Dblphhxbbbh}
+TraceBack: first fault diagnosis by reconstruction of distributed control flow | Andrew Ayers {Andrew Ayers Dblphjxccb}; Richard Schooler {Richard Schooler Dblpiaxfidd}; Chris Metcalf {Chris Metcalf Dblpabxgedj}; Anant Agarwal {Anant Agarwal Dblpaxaagarwal}; Junghwan Rhee {Junghwan Rhee Dblpchxfjdc}; Emmett Witchel {Emmett Witchel Dblphgxgaic}
+DART: directed automated random testing | Patrice Godefroid {Patrice Godefroid Dblpcaxbgdj}; Nils Klarlund {Nils Klarlund Dblpkxnilsklarlund}; Koushik Sen {Koushik Sen Dblpaexebi}
+@session Network processing | Ali-Reza Adl-Tabatabai {Ali-Reza Adl-Tabatabai Dblpaxaradltabatabai}
+Shangri-La: achieving high performance from compiled network applications while enabling ease of programming | Michael K. Chen {Michael K. Chen Dblpdgdxchjfyb}; Xiao-Feng Li {Xiao-Feng Li Dblpibxdgdh}; Ruiqi Lian {Ruiqi Lian Dblpiaxegcf}; Jason H. Lin {Jason H. Lin Dblpjdxdc}; Lixia Liu {Lixia Liu Dblpccxegjd}; Tao Liu {Tao Liu Dblpedxgfg}; Roy Ju {Roy Dz-Ching Ju Dblpjxroydzchingju}
+Automatically partitioning packet processing applications for pipelined architectures | Jinquan Dai {Jinquan Dai Dblpifxeddg}; Bo Huang {Bo Huang Dblpjfxgccjyc}; Long Li {Long Li Dblpfgxedia}; Luddy Harrison {Luddy Harrison Dblpfexecdj}
+Programming ad-hoc networks of mobile and resource-constrained devices | Yang Ni {Yang Ni Dblphaxhhg}; Ulrich Kremer {Ulrich Kremer Dblpbjxgcgg}; Adrian Stere {Adrian Stere Dblphexghbf}; Liviu Iftode {Liviu Iftode Dblpcfxfebb}
+@session Threads | Steve Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}
+Threads cannot be implemented as a library | Hans-Juergen Boehm {Hans-Juergen Boehm Dblpedxcddj}
+Mitosis compiler: an infrastructure for speculative threading based on pre-computation slices | Carlos García Quiñones {Carlos García Quiñones Dblpjjxebgh}; Carlos Madriles {Carlos Madriles Dblpbjxccha}; F. Jesús Sánchez {F. Jesús Sánchez Dblpedxggdf}; Pedro Marcuello {Pedro Marcuello Dblpifxbceh}; Antonio González {Antonio González Dblpgxantoniogonzalezb}; Dean M. Tullsen {Dean M. Tullsen Dblptxdeanmtullsen}
+@invited The transactional manifesto: software engineering and non-blocking synchronization | Maurice Herlihy {Maurice Herlihy Dblphxmauriceherlihy}
+@session Domain-specific tools | Manuel Fähndrich {Manuel Fähndrich Dblpfxmanuelfahndrich}
+Programming by sketching for bit-streaming programs | Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj}; Rodric M. Rabbah {Rodric M. Rabbah Dblpihxdje}; Rastislav Bodík {Rastislav Bodík Dblpcaxbifi}; Kemal Ebcioglu {Kemal Ebcioglu Dblpgfxgjad}
+PADS: a domain-specific language for processing ad hoc data | Kathleen Fisher {Kathleen Fisher Dblpidxfjig}; Robert Gruber {Robert Gruber Dblpgxrobertgruber}
+Composing security policies with polymer | Lujo Bauer {Lujo Bauer Dblpdcxdeea}; Jay Ligatti {Jay Ligatti Dblplxjayligatti}; David Walker {David Walker Dblpfdxfhbeyb}
+Formal loop merging for signal transforms | Franz Franchetti {Franz Franchetti Dblpfdxgeff}; Yevgen Voronenko {Yevgen Voronenko Dblphexgbca}; Markus Püschel {Markus Püschel Dblpdhxgdff}

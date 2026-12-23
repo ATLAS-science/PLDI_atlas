@@ -1,0 +1,37 @@
+# PLDI 2008
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Checking race freedom via linear programming | Tachio Terauchi {Tachio Terauchi Dblpjgxiij}
+Race directed random testing of concurrent programs | Koushik Sen {Koushik Sen Dblpaexebi}
+Immix: a mark-region garbage collector with space efficiency, fast collection, and mutator performance | Stephen M. Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}
+A study of concurrent real-time garbage collectors | Filip Pizlo {Filip Pizlo Dblphixgcib}; Erez Petrank {Erez Petrank Dblpcjxdcih}; Bjarne Steensgaard {Bjarne Steensgaard Dblpsxbjarnesteensgaard}
+Conditional correlation analysis for safe region-based memory management | Xi Wang {Xi Wang Dblpaixfhgayf}; Zhilei Xu {Zhilei Xu Dblpdexchjj}; Xuezheng Liu {Xuezheng Liu Dblpifxggaa}; Zhenyu Guo {Zhenyu Guo Dblpfdxbifa}; Xiaoge Wang {Xiaoge Wang Dblpehxdfbe}; Zheng Zhang {Zheng Zhang Dblpzxzhengzhang}
+Automatic volume management for programmable microfluidics | Ahmed M. Amin {Ahmed M. Amin Dblpbfxbgbf}; Mithuna Thottethodi {Mithuna Thottethodi Dblpgixbbdi}; T. N. Vijaykumar {T. N. Vijaykumar Dblpcfxecgg}; Steven Wereley {Steven Wereley Dblpagxgeaa}; Stephen C. Jacobson {Stephen C. Jacobson Dblpadxcbci}
+Foundations of the C++ concurrency memory model | Hans-Juergen Boehm {Hans-Juergen Boehm Dblpedxcddj}; Sarita V. Adve {Sarita V. Adve Dblpjhxebib}
+Expressive and safe static reflection with MorphJ | Shan Shan Huang {Shan Shan Huang Dblpeaxdafg}; Yannis Smaragdakis {Yannis Smaragdakis Dblpsxysmaragdakis}
+Iterative optimization in the polyhedral model: part ii, multidimensional time | Louis-Noël Pouchet {Louis-Noël Pouchet Dblpebxfbcj}; Cédric Bastoul {Cédric Bastoul Dblphaxdcgg}; Albert Cohen {Albert Cohen Dblpibxifiyb}; John Cavazos {John Cavazos Dblphbxffdi}
+A practical automatic polyhedral parallelizer and locality optimizer | Uday Bondhugula {Uday Bondhugula Dblpfjxdgce}; Albert Hartono {Albert Hartono Dblpcexcedb}; J. Ramanujam {J. Ramanujam Dblprxjramanujam}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}
+Orchestrating the execution of stream programs on multicore platforms | Manjunath Kudlur {Manjunath Kudlur Dblpejxbfbd}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}
+Deriving linearizable fine-grained concurrent objects | Martin T. Vechev {Martin T. Vechev Dblpjdxcbij}; Eran Yahav {Eran Yahav Dblpfexfbdd}
+Sketching concurrent data structures | Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj}; Christopher Grant Jones {Christopher Grant Jones Dblpbexgghc}; Rastislav Bodík {Rastislav Bodík Dblpcaxbifi}
+SharC: checking data sharing strategies for multithreaded C | Zachary R. Anderson {Zachary R. Anderson Dblpiixdcde}; David Gay {David Gay Dblpjixdjib}; Robert Ennals {Robert Ennals Dblpexrobertennals}; Eric A. Brewer {Eric A. Brewer Dblpbxericabrewer}
+Liquid types | Patrick Maxim Rondon {Patrick Maxim Rondon Dblpifxfbhe}; Ming Kawaguchi {Ming Kawaguchi Dblpjcxcbif}; Ranjit Jhala {Ranjit Jhala Dblpehxecee}
+Certifying low-level programs with hardware interrupts and preemptive threads | Xinyu Feng {Xinyu Feng Dblpagxdejeyb}; Zhong Shao {Zhong Shao Dblpdjjxajefyb}; Yuan Dong {Yuan Dong Dblpggxihf}; Yu Guo {Yu Guo Dblpfdxdic}
+Type-preserving compilation for large-scale optimizing object-oriented compilers | Juan Chen {Juan Chen Dblpfexchbh}; Chris Hawblitzel {Chris Hawblitzel Dblpccxdafd}; Frances Perry {Frances Perry Dblpicxgbhh}; Michael Emmi {Michael Emmi Dblphgxfibj}; Jeremy Condit {Jeremy Condit Dblpdcxehe}; Derrick Coetzee {Derrick Coetzee Dblpicxeaha}; Polyvios Pratikakis {Polyvios Pratikakis Dblpidxdadb}
+Quantitative information flow as network flow capacity | Stephen McCamant {Stephen McCamant Dblpcjxeijj}; Michael D. Ernst {Michael D. Ernst Dblpexmdernst}
+Grammar-based whitebox fuzzing | Patrice Godefroid {Patrice Godefroid Dblpcaxbgdj}; Adam Kiezun {Adam Kiezun Dblpifxghdf}; Michael Y. Levin {Michael Y. Levin Dblpbhxgajc}
+Register allocation by puzzle solving | Fernando Magno Quintão Pereira {Fernando Magno Quintão Pereira Dblppxfmqpereira}; Jens Palsberg {Jens Palsberg Dblppxjpalsberg}
+Copy coalescing by graph recoloring | Sebastian Hack {Sebastian Hack Dblpjgxjc}; Gerhard Goos {Gerhard Goos Dblpgxgerhardgoos}
+Efficient program execution indexing | Bin Xin {Bin Xin Dblpaaxdcyb}; William N. Sumner {Nick Sumner Dblpcfxgjjc}; Xiangyu Zhang {Xiangyu Zhang Dblpjfxdhgayb}
+Bootstrapping: a technique for scalable flow and context-sensitive pointer alias analysis | Vineet Kahlon {Vineet Kahlon Dblpgexdcge}
+Explaining failures of program analyses | Daniel von Dincklage {Daniel von Dincklage Dblpiexghch}; Amer Diwan {Amer Diwan Dblpdxamerdiwan}
+Sound, complete and scalable path-sensitive analysis | Isil Dillig {Isil Dillig Dblpifxdgii}; Thomas Dillig {Thomas Dillig Dblpcgxgggb}; Alex Aiken {Alex Aiken Dblpaxaaiken}
+Program analysis as constraint solving | Sumit Gulwani {Sumit Gulwani Dblpgxsumitgulwani}; Saurabh Srivastava {Saurabh Srivastava Dblpsxsaurabhsrivastava}; Ramarathnam Venkatesan {Ramarathnam Venkatesan Dblpvxramarathnamvenkatesan}
+Velodrome: a sound and complete dynamic atomicity checker for multithreaded programs | Cormac Flanagan {Cormac Flanagan Dblpfxcormacflanagan}; Stephen N. Freund {Stephen N. Freund Dblpjdxcagf}; Jaeheon Yi {Jaeheon Yi Dblpebxgeaf}
+Inferring locks for atomic sections | Sigmund Cherem {Sigmund Cherem Dblpafxbcjc}; Trishul M. Chilimbi {Trishul M. Chilimbi Dblpjjxcjeb}; Sumit Gulwani {Sumit Gulwani Dblpgxsumitgulwani}
+Dataflow analysis for concurrent programs using datarace detection | Ravi Chugh {Ravi Chugh Dblpfexebie}; Jan Wen Voung {Jan Wen Voung Dblpfdxebgh}; Ranjit Jhala {Ranjit Jhala Dblpehxecee}; Sorin Lerner {Sorin Lerner Dblpbbxdgee}
+XMem: type-safe, transparent, shared memory for cross-runtime communication and coordination | Michal Wegiel {Michal Wegiel Dblpjdxegii}; Chandra Krintz {Chandra Krintz Dblpihxbdbb}
+Discovering properties about arrays in simple programs | Nicolas Halbwachs {Nicolas Halbwachs Dblpabxgia}; Mathias Péron {Mathias Péron Dblpjfxbdgj}
+Full functional verification of linked data structures | Karen Zee {Karen Zee Dblphexdibh}; Viktor Kuncak {Viktor Kuncak Dblpkxviktorkuncak}; Martin C. Rinard {Martin C. Rinard Dblprxmartincrinard}
+Fair stateless model checking | Madanlal Musuvathi {Madanlal Musuvathi Dblpjfxgfhi}; Shaz Qadeer {Shaz Qadeer Dblpqxshazqadeer}
+Model checking transactional memories | Rachid Guerraoui {Rachid Guerraoui Dblpgxrachidguerraoui}; Thomas A. Henzinger {Thomas A. Henzinger Dblphxthomasahenzinger}; Barbara Jobstmann {Barbara Jobstmann Dblpffxfagc}; Vasu Singh {Vasu Singh Dblpjhxedcc}

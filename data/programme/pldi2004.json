@@ -1,0 +1,230 @@
+{
+ "year": 2004,
+ "source": "https://www.cs.umd.edu/~pugh/pldi04/TechnicalProgram.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Safety Checking",
+   "chairs": [
+    "Stephanie Weirich {Stephanie Weirich Dblpwxstephanieweirich}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Race checking by context inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "KISS: keep it simple and sequential",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Verifying safety properties using separation and heterogeneous abstractions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Threads",
+   "chairs": [
+    "Dan Grossman {Dan Grossman Dblpgxdangrossman}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scalable lock-free dynamic memory allocation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Kill-safe synchronization abstractions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallelization",
+   "chairs": [
+    "Ulrich Kremer {Ulrich Kremer Dblpbjxgcgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Min-cut program decomposition for thread-level speculation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A cost-driven compilation framework for speculative parallelization of sequential programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Vectorization for SIMD architectures with alignment constraints",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Potpourri",
+   "chairs": [
+    "Trishul Chilimbi {Trishul M. Chilimbi Dblpjjxcjeb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cost effective dynamic program slicing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic path-based software watermarking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parametric analysis for adaptive computation offloading",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Pointer Analysis and BDDs",
+   "chairs": [
+    "Jeff Foster {Jeffrey S. Foster Dblpbixcafa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cloning-based context-sensitive pointer alias analysis using binary decision diagrams",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Symbolic pointer analysis revisited",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Jedd: a BDD-based relational extension of Java",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited Talk",
+   "chairs": [
+    "Craig Chambers {Craig Chambers Dblpcxcraigchambers}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Social processes and proofs of theorems and programs, revisited",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compiler and Simulator Construction",
+   "chairs": [
+    "Saman Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast searches for effective optimization phase sequences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inducing heuristics to decide whether to schedule",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The liberty structural specification language: a high-level modeling language for component reuse",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Program Analysis",
+   "chairs": [
+    "Jakob Rehof {Jakob Rehof Dblprxjakobrehof}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The set constraint/CFL reachability connection in practice",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parametric regular path queries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Precise and efficient static array bound checking for large embedded C programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory Management",
+   "chairs": [
+    "Emery Berger {Emery D. Berger Dblpjixeeih}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Region inference for an object-oriented language",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Array regrouping and structure splitting using whole-program reference affinity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Prefetch inection based on hardware monitoring and object metadata",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Register Allocation",
+   "chairs": [
+    "Chandrasekhar Boyapati {Chandrasekhar Boyapati Dblpbexeiaf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A generalized algorithm for graph-coloring register allocation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Balancing register allocation across threads for a multithreaded network processor",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpwxstephanieweirich": "w/StephanieWeirich",
+  "Dblpgxdangrossman": "g/DanGrossman",
+  "Dblpbjxgcgg": "19/6266",
+  "Dblpjjxcjeb": "99/2941",
+  "Dblpbixcafa": "18/2050",
+  "Dblpcxcraigchambers": "c/CraigChambers",
+  "Dblpaxspamarasinghe": "a/SPAmarasinghe",
+  "Dblprxjakobrehof": "r/JakobRehof",
+  "Dblpjixeeih": "98/4487",
+  "Dblpbexeiaf": "14/4805"
+ }
+}

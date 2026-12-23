@@ -1,0 +1,33 @@
+# PLDI 1990
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+On the Structure of Verifiable Code Generator Specifications | Robert Giegerich {Robert Giegerich Dblpgxrobertgiegerich}
+Fast Code Generation Using Automatically-Generated Decision Trees | Alan L. Wendt {Alan L. Wendt Dblpjgxgbbe}
+Profile Guided Code Positioning | Karl Pettis {Karl Pettis Dblpehxchga}; Robert C. Hansen {Robert C. Hansen Dblpaaxfgdg}
+Register Allocation Across Procedure and Module Boundaries | Vatsa Santhanam {Vatsa Santhanam Dblpagxfggf}; Daryl Odnert {Daryl Odnert Dblpigxfdhg}
+Graph Coloring Register Allocation for Processors with Multi-Register Operands | Brian R. Nickerson {Brian R. Nickerson Dblpefxgidf}
+Improving Register Allocation for Subscripted Variables | David Callahan {David Callahan Dblpeaxcife}; Steve Carr {Steve Carr Dblpgexeeai}; Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}
+Representing Control in the Presence of First-Class Continuations | Robert Hieb {Robert Hieb Dblpfdxdibf}; R. Kent Dybvig {R. Kent Dybvig Dblpdxrkentdybvig}; Carl Bruggeman {Carl Bruggeman Dblpehxcejf}
+Fast Breakpoints: Design and Implementation | Peter B. Kessler {Peter B. Kessler Dblpbcxebfd}
+Two-Directional Record Layout for Multiple Inheritance | William W. Pugh {William W. Pugh Dblppxwilliampugh}; Grant E. Weddell {Grant E. Weddell Dblpibxfeeh}
+How to Read Floating-Point Numbers Accurately | William D. Clinger {William D. Clinger Dblpcdxcfgj}
+Optimizing Programs over the Constructive Reals | Vernon A. Lee Jr. {Vernon A. Lee Jr. Dblpjjxeijh}; Hans-Juergen Boehm {Hans-Juergen Boehm Dblpedxcddj}
+How to Print Floating-Point Numbers Accurately | Guy L. Steele Jr. {Guy L. Steele Jr. Dblpsxguylsteelejr}; Jon L. White {Jon L. White Dblphixfdca}
+Type-Dependent Parameter Inference | Gordon V. Cormack {Gordon V. Cormack Dblpcxgvcormack}; Andrew K. Wright {Andrew K. Wright Dblpiexffcc}
+Compilation of Haskell Array Comprehensions for Scientific Computing | Steven Anderson {Steven Anderson Dblphexghjg}; Paul Hudak {Paul Hudak Dblphxpaulhudak}
+Iterative Type Analysis and Extended Message Splitting: Optimizing Dynamically-Typed Object-Oriented Programs | Craig Chambers {Craig Chambers Dblpcxcraigchambers}; David M. Ungar {David M. Ungar Dblpiexfjdh}
+Type Declarations as Subtype Constraints in Logic Programming | Dean Jacobs {Dean Jacobs Dblpjgxcjab}
+Task Granularity Analysis in Logic Programs | Saumya K. Debray {Saumya K. Debray Dblpdxskdebray}; Nai-Wei Lin {Nai-Wei Lin Dblpiaxcdhh}; Manuel V. Hermenegildo {Manuel V. Hermenegildo Dblphxmanuelvhermenegildo}
+Generators and the Replicator Control Structures in the Parallel Environment of ALLOY | Thanasis Mitsolides {Thanasis Mitsolides Dblpfbxfegh}; Malcolm Harrison {Malcolm Harrison Dblpijxccjj}
+Higher-Order Attribute Grammars and Editing Environments | Tim Teitelbaum {Tim Teitelbaum Dblptxtimteitelbaum}; Richard Chapman {Richard Chapman Dblpcxrichardchapman}
+Design, Implementation and Evaluation of the FNC-2 Attribute Grammar System | Martin Jourdan {Martin Jourdan Dblpadxffij}; Didier Parigot {Didier Parigot Dblppxdparigot}; Catherine Julié {Catherine Julié Dblphixjgh}; Olivier Durin {Olivier Durin Dblpiexedeh}; Carole Le Bellec {Carole Le Bellec Dblpaexbbca}
+The University of Washington Illustrating Compiler | Robert R. Henry {Robert R. Henry Dblpchxbhba}; Kenneth M. Whaley {Kenneth M. Whaley Dblpjbxgiid}; Bruce Forstall {Bruce Forstall Dblpgdxdgib}
+Identifying the Semantic and Textual Differences Between Two Versions of a Program | Susan Horwitz {Susan Horwitz Dblphxsusanhorwitz}
+Dynamic Program Slicing | Hiralal Agrawal {Hiralal Agrawal Dblpgcxfegc}; Joseph Robert Horgan {Joseph Robert Horgan Dblphxjosephroberthorgan}
+The Program Dependence Web: A Representation Supporting Control, Data, and Demand-Driven Interpretation of Imperative Languages | Robert A. Ballance {Robert A. Ballance Dblpcixfjej}; Arthur B. Maccabe {Arthur B. Maccabe Dblpmxarthurbmaccabe}; Karl J. Ottenstein {Karl J. Ottenstein Dblpahxddcb}
+A Fresh Look at Optimizing Array Bound Checking | Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}
+Automatic Recognition of Induction Variables and Recurrence Relations by Abstract Interpretation | Zahira Ammarguellat {Zahira Ammarguellat Dblpgdxgcbd}; Williams Ludwell Harrison III {Williams Ludwell Harrison III Dblphgxbfa}
+Analysis of Pointers and Structures | David R. Chase {David R. Chase Dblpdjxcfif}; Mark N. Wegman {Mark N. Wegman Dblpjjxjf}; F. Kenneth Zadeck {F. Kenneth Zadeck Dblphdxegii}
+Compiling Programs for a Linear Systolic Array | Ping-Sheng Tseng {Ping-Sheng Tseng Dblpiexgjii}
+Instruction Reordering for Fork-Join Parallelism | Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}
+Compact Representations for Control Dependence | Ron Cytron {Ron Cytron Dblpcxrcytron}; Jeanne Ferrante {Jeanne Ferrante Dblpfxjeanneferrante}; Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}

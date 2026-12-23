@@ -1,0 +1,678 @@
+{
+ "year": 2019,
+ "source": "https://pldi19.sigplan.org/track/pldi-2019-papers",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Concurrency I",
+   "chairs": [
+    "Alastair F. Donaldson {Alastair F. Donaldson Dblpbbxfjdd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Promising-ARM/RISC-V: a simpler and faster operational concurrency model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating sequential consistency for Java with speculative compilation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Renaissance: benchmarking suite for parallel applications on the JVM",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Language Design I",
+   "chairs": [
+    "Benjamin Zorn {Benjamin G. Zorn Dblpzxbgzorn}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "LoCal: a language for programs operating on serialized data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scenic: a language for scenario specification and scene generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compiling KB-sized machine learning models to tiny IoT devices",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Concurrency II",
+   "chairs": [
+    "Dan Grossman {Dan Grossman Dblpgxdangrossman}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Model checking for weakly consistent libraries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards certified separate compilation for concurrent programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robustness against release/acquire semantics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Language Design II",
+   "chairs": [
+    "Santosh Nagarakatte {Santosh Nagarakatte Dblpfhxbhdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CHET: an optimizing compiler for fully-homomorphic neural-network inferencing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Usuba: high-throughput and constant-time ciphers, by construction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FaCT: a DSL for timing-sensitive computation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Probabilistic Programming",
+   "chairs": [
+    "Martin Hirzel {Martin Hirzel Dblpdexgedb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scalable verification of probabilistic networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cost analysis of nondeterministic probabilistic programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gen: a general-purpose probabilistic programming system with programmable inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Incremental precision-preserving symbolic inference for probabilistic programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Synthesis",
+   "chairs": [
+    "Nuno P. Lopes {Nuno P. Lopes Dblphhxcbej}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Resource-guided program synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using active learning to synthesize models of applications that access databases",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesizing database programs for schema refactoring",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesis and machine learning for heterogeneous extraction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory Management",
+   "chairs": [
+    "Erez Petrank {Erez Petrank Dblpcjxdcih}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "AutoPersist: an easy-to-use Java NVM framework based on reachability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mesh: compacting memory management for C/C++ applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Panthera: holistic memory management for big data processing over hybrid memories",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parsing",
+   "chairs": [
+    "Qirun Zhang {Qirun Zhang Dblpbixifcd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Lightweight multi-language syntax transformation with parser parser combinators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A typed, algebraic approach to parsing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Genie: a generator of natural language semantic parsers for virtual assistant commands",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Bug Finding & Testing I",
+   "chairs": [
+    "Cindy Rubio-González {Cindy Rubio-González Dblpgjxejf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Lazy counterfactual symbolic execution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sound regular expression semantics for dynamic symbolic execution of JavaScript",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Effective floating-point analysis via weak-distance minimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallelism and Super Computing I",
+   "chairs": [
+    "Veselin Raychev {Veselin Raychev Dblpcixiebc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Huron: hybrid false sharing detection and repair",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Model-driven transformations for multi- and many-core CPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallelism-centric what-if and differential analyses",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Type Systems I",
+   "chairs": [
+    "Ranjit Jhala {Ranjit Jhala Dblpehxecee}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Verifying message-passing programs with dependent behavioural types",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Toward efficient gradual typing for structural types via coercions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bidirectional type checking for relational properties",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Bug Finding & Testing II",
+   "chairs": [
+    "Jens Palsberg {Jens Palsberg Dblppxjpalsberg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parser-directed fuzzing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Continuously reasoning about programs using differential Bayesian inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sparse record and replay with controlled scheduling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallelism and Super Computing II",
+   "chairs": [
+    "Sreepathi Pai {Sreepathi Pai Dblpbbixijhf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Sparse computation data dependence simplification for efficient compiler-generated inspectors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modular divide-and-conquer parallelization of nested loops",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generating piecewise-regular code from irregular structures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Type Systems II",
+   "chairs": [
+    "Jeffrey S. Foster {Jeffrey S. Foster Dblpbixcafa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ILC: a calculus for composable, computational cryptography",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Proving differential privacy with shadow execution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data-trace types for distributed stream processing systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reasoning and Optimizing ML Models",
+   "chairs": [
+    "Martin Maas {Martin Maas Dblpagxgbehyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An inductive synthesis framework for verifiable reinforcement learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Programming support for autonomizing software",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Wootz: a compiler-based framework for fast CNN pruning via composability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimization and abstraction: a synergistic approach for analyzing neural network robustness",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning Specifications",
+   "chairs": [
+    "Michael Pradel {Michael Pradel Dblpcfxcbii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Unsupervised learning of API aliasing specifications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable taint specification inference with big code",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning stateful preconditions modulo a test generator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SLING: using dynamic analysis to infer program invariants in separation logic",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Static Analysis",
+   "chairs": [
+    "Martin C. Rinard {Martin C. Rinard Dblprxmartincrinard}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Abstract interpretation under speculative execution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A fast analytical model of fully associative caches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sound, fine-grained traversal fusion for heterogeneous trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Size-change termination as a contract: dynamically and statically enforcing termination for higher-order programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Dynamics: Analysis and Compilation",
+   "chairs": [
+    "Nadia Polikarpova {Nadia Polikarpova Dblpbdxheij}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SemCluster: clustering of imperative programming assignments based on quantitative semantic features",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computing summaries of string loops in C for better testing and refactoring",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reusable inline caching for JavaScript performance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance",
+   "chairs": [
+    "Ting Cao {Ting Cao Dblpadxiddeyd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Composable, sound transformations of nested recursion and loops",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-latency graph streaming using compressed purely-functional trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Co-optimizing memory-level parallelism and cache-level parallelism",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Type Systems III",
+   "chairs": [
+    "Satish Chandra {Satish Chandra Dblpcxsatishchandra}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Characterising renaming within OCaml's module system: theory and implementation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Type-level computations for Ruby libraries",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Systems I",
+   "chairs": [
+    "Xinyu Feng {Xinyu Feng Dblpagxdejeyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Replication-aware linearizability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DFix: automatically fixing timing bugs in distributed systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ignis: scaling distribution-oblivious systems with light-touch distribution",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Verification I",
+   "chairs": [
+    "Chung-Kil Hur {Chung-Kil Hur Dblphfxdcih}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Semantic program alignment for equivalence checking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Verified compilation on a verified processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Argosy: verifying layered storage systems with recovery refinement",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Systems II",
+   "chairs": [
+    "James Larus {James R. Larus Dblplxjamesrlarus}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Simple and precise static analysis of untrusted Linux kernel extensions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transactional concurrency control for intermittent, energy-harvesting computing systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Supporting peripherals in intermittent systems with just-in-time checkpoints",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Verification II",
+   "chairs": [
+    "Michael Norrish {Michael Norrish Dblpbaxdefh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Verification of programs under the release-acquire semantics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A complete formal semantics of x86-64 user-level instruction set architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An applied quantum Hoare logic",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Safe Asynchronous Programming: Methodology, Language, and Tools",
+     "authors": [
+      "Pantazis Deligiannis {Pantazis Deligiannis Dblpbehxedic}",
+      "Ankush Desai {Ankush Desai Dblpbjxjigc}",
+      "Akash Lal {Akash Lal Dblpchxbaai}",
+      "Shaz Qadeer {Shaz Qadeer Dblpqxshazqadeer}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Dynamically Analyzing WebAssembly with Wasabi",
+     "authors": [
+      "Michael Pradel {Michael Pradel Dblpcfxcbii}",
+      "Daniel Lehmann {Daniel Lehmann Dblpccxbiccyc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Using the V8 JavaScript Virtual Machine as a Research Platform",
+     "authors": [
+      "Steve Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}",
+      "Ulan Degenbaev {Ulan Degenbaev Dblpgdxhcge}",
+      "Hannes Payer {Hannes Payer Dblpeexfijb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Declarative Program Analysis with QL",
+     "authors": [
+      "Max Schaefer {Max Schaefer Dblpibxjbh}",
+      "Aditya Sharad {Aditya Sharad Dblpcaexdehh}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Probabilistic Programming using Edward/TensorFlow",
+     "authors": [
+      "Amita Kapoor {Amita Kapoor Dblpbgixhbje}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Deep Reinforcement Learning using TensorFlow",
+     "authors": [
+      "Amita Kapoor {Amita Kapoor Dblpbgixhbje}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbbxfjdd": "11/5933",
+  "Dblpzxbgzorn": "z/BGZorn",
+  "Dblpgxdangrossman": "g/DanGrossman",
+  "Dblpfhxbhdf": "57/1735",
+  "Dblpdexgedb": "34/6431",
+  "Dblphhxcbej": "77/2149",
+  "Dblpcjxdcih": "29/3287",
+  "Dblpbixifcd": "18/8523",
+  "Dblpgjxejf": "69/495",
+  "Dblpcixiebc": "28/8412",
+  "Dblpehxecee": "47/4244",
+  "Dblppxjpalsberg": "p/JPalsberg",
+  "Dblpbbixijhf": "118/8975",
+  "Dblpbixcafa": "18/2050",
+  "Dblpagxgbehyb": "06/6147-1",
+  "Dblpcfxcbii": "25/2188",
+  "Dblprxmartincrinard": "r/MartinCRinard",
+  "Dblpbdxheij": "13/7489",
+  "Dblpadxiddeyd": "03/8334-3",
+  "Dblpcxsatishchandra": "c/SatishChandra",
+  "Dblpagxdejeyb": "06/3494-1",
+  "Dblphfxdcih": "75/3287",
+  "Dblplxjamesrlarus": "l/JamesRLarus",
+  "Dblpbaxdefh": "10/3457",
+  "Dblpbehxedic": "147/4382",
+  "Dblpbjxjigc": "19/9862",
+  "Dblpchxbaai": "27/1008",
+  "Dblpqxshazqadeer": "q/ShazQadeer",
+  "Dblpccxbiccyc": "22/1822-2",
+  "Dblpbxstephenmblackburn": "b/StephenMBlackburn",
+  "Dblpgdxhcge": "63/7264",
+  "Dblpeexfijb": "44/5891",
+  "Dblpibxjbh": "81/917",
+  "Dblpcaexdehh": "204/3477",
+  "Dblpbgixhbje": "168/7194"
+ }
+}

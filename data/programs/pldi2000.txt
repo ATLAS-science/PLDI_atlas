@@ -1,0 +1,44 @@
+# PLDI 2000
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://suif.stanford.edu/~lam/pldi00/ (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 30 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Runtime Techniques | Michael D. Smith {Michael D. Smith Dblpbgdxbhjayb}
+Dynamo: a transparent dynamic optimization system | Vasanth Bala {Vasanth Bala Dblpfdxbefg}; Evelyn Duesterwald {Evelyn Duesterwald Dblpbixfddf}; Sanjeev Banerjia {Sanjeev Banerjia Dblpcaxbehi}
+Practicing JUDO: Java under dynamic optimizations | Michal Cierniak {Michal Cierniak Dblpdgxecea}; Guei-Yuan Lueh {Guei-Yuan Lueh Dblpbexggcj}; James M. Stichnoth {James M. Stichnoth Dblpedxgfih}
+Split-stream dictionary program compression | Steven Lucco {Steven Lucco Dblpfdxdag}
+@session Pointer Analysis | Laurie Hendren {Laurie J. Hendren Dblphxlauriejhendren}
+Unification-based pointer analysis with directional assignments | Manuvir Das {Manuvir Das Dblpdxmanuvirdas}
+Off-line variable substitution for scaling points-to analysis | Atanas Rountev {Atanas Rountev Dblpidxbebc}; Satish Chandra {Satish Chandra Dblpcxsatishchandra}
+Modular interprocedural pointer analysis using access paths: design, implementation, and evaluation | Ben-Chung Cheng {Ben-Chung Cheng Dblpahxebdh}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}
+@session Program Correctness | Jens Knoop {Jens Knoop Dblpkxjensknoop}
+Safety checking of machine code | Zhichen Xu {Zhichen Xu Dblpehxbjc}; Barton P. Miller {Barton P. Miller Dblpmxbartonpmiller}; Thomas W. Reps {Thomas W. Reps Dblprxtwreps}
+Translation validation for an optimizing compiler | George C. Necula {George C. Necula Dblpnxgeorgecnecula}
+A certifying compiler for Java | Christopher Colby {Christopher Colby Dblpgexcae}; Peter Lee {Peter Lee Dblplxpeterleeb}; George C. Necula {George C. Necula Dblpnxgeorgecnecula}; Fred Blau {Fred Blau Dblpghxbecg}; Mark Plesko {Mark Plesko Dblpfjxbgga}; Kenneth Cline {Kenneth Cline Dblpjaxghfj}
+@session Compilation for Parallel Hardware | Linda Torczon {Linda Torczon Dblptxlindatorczon}
+Bitwidth analysis with application to silicon compilation | Mark Stephenson {Mark Stephenson Dblpehxdfaj}; Jonathan Babb {Jonathan Babb Dblpiaxffhd}; Saman P. Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}
+Optimal instruction scheduling using integer programming | Kent D. Wilken {Kent D. Wilken Dblpgjxchig}; Jack Liu {Jack Liu Dblpgaxdhgj}; Mark Heffernan {Mark Heffernan Dblpfjxbgg}
+Improved spill code generation for software pipelined loops | Javier Zalamea {Javier Zalamea Dblpdexbgfi}; Josep Llosa {Josep Llosa Dblpjcxbgbb}; Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}; Mateo Valero {Mateo Valero Dblpvxmateovalero}
+Exploiting superword level parallelism with multimedia instruction sets | Samuel Larsen {Samuel Larsen Dblpaixegab}; Saman P. Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}
+@session High-Level Transforms | Saman Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}
+Compiler analysis of irregular memory accesses | Yuan Lin {Yuan Lin Dblpahxdeid}; David A. Padua {David A. Padua Dblppxdavidapadua}
+Transforming loops to recursion for multi-level memory hierarchies | Qing Yi {Qing Yi Dblpgexdeei}; Vikram S. Adve {Vikram S. Adve Dblphixeedi}; Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}
+Symbolic bounds analysis of pointers, array indices, and accessed memory regions | Radu Rugina {Radu Rugina Dblprxradurugina}; Martin C. Rinard {Martin C. Rinard Dblprxmartincrinard}
+@session Analysis of Java Programs | Susan Eggers {Susan J. Eggers Dblpexsjeggers}
+A framework for interprocedural optimization in the presence of dynamic class loading | Vugranam C. Sreedhar {Vugranam C. Sreedhar Dblpsxvugranamcsreedhar}; Michael G. Burke {Michael G. Burke Dblpdhxbgai}; Jong-Deok Choi {Jong-Deok Choi Dblpihxbefj}
+Effective synchronization removal for Java | Erik Ruf {Erik Ruf Dblprxerikruf}
+Type-based race detection for Java | Cormac Flanagan {Cormac Flanagan Dblpfxcormacflanagan}; Stephen N. Freund {Stephen N. Freund Dblpjdxcagf}
+@session Foundations | Alex Aiken {Alex Aiken Dblpaxaaiken}
+On loops, dominators, and dominance frontier | G. Ramalingam {G. Ramalingam Dblprxgramalingam}
+Functional reactive programming from first principles | Zhanyong Wan {Zhanyong Wan Dblpajxbjfe}; Paul Hudak {Paul Hudak Dblphxpaulhudak}
+Scalable context-sensitive flow analysis using instantiation constraints | Manuel Fähndrich {Manuel Fähndrich Dblpfxmanuelfahndrich}; Jakob Rehof {Jakob Rehof Dblprxjakobrehof}; Manuvir Das {Manuvir Das Dblpdxmanuvirdas}
+@session Garbage Collection | Amer Diwan {Amer Diwan Dblpdxamerdiwan}
+Contaminated garbage collection | Dante J. Cannarozzi {Dante J. Cannarozzi Dblpgcxbihe}; Michael P. Plezbert {Michael P. Plezbert Dblpfjxcbif}; Ron Cytron {Ron Cytron Dblpcxrcytron}
+A generational on-the-fly garbage collector for Java | Tamar Domani {Tamar Domani Dblpaixcifd}; Elliot K. Kolodner {Elliot K. Kolodner Dblpfixbfef}; Erez Petrank {Erez Petrank Dblpcjxdcih}
+@session Handling Real-Life Issues | Dawson Engler {Dawson R. Engler Dblpexdrengler}
+A single intermediate language that supports multiple implementations of exceptions | Norman Ramsey {Norman Ramsey Dblprxnormanramsey}; Simon L. Peyton Jones {Simon L. Peyton Jones Dblpjxsimonlpeytonjones}
+Efficient algorithms for bidirectional debugging | Bob Boothe {Bob Boothe Dblpgfxcjbd}
+Caching function calls using precise dependencies | Allan Heydon {Allan Heydon Dblpeixdehe}; Roy Levin {Roy Levin Dblpidxhej}; Yuan Yu {Yuan Yu Dblpjixiaj}
+@session Optimizations for Java | Thomas Gross {Thomas R. Gross Dblpgxthomasrgross}
+ABCD: eliminating array bounds checks on demand | Rastislav Bodík {Rastislav Bodík Dblpcaxbifi}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}; Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}
+Field analysis: getting useful and low-cost interprocedural information | Sanjay Ghemawat {Sanjay Ghemawat Dblpgxsghemawat}; Keith H. Randall {Keith H. Randall Dblpiaxcdjd}; Daniel J. Scales {Daniel J. Scales Dblpfjxdhfc}
+An automatic object inlining optimization and its evaluation | Julian Dolby {Julian Dolby Dblpaixhaci}; Andrew A. Chien {Andrew A. Chien Dblpcxaachien}

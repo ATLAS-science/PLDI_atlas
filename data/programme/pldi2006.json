@@ -1,0 +1,344 @@
+{
+ "year": 2006,
+ "source": "https://doi.org/10.1145/1133981",
+ "read": "2026-12-23",
+ "note": "The names and chairs of the sessions, in their order, come from the session records of the ACM proceedings. Where one session ends and the next begins was worked out from the titles of the papers.",
+ "sessions": [
+  {
+   "title": "Transactions",
+   "chairs": [
+    "Eliot Moss {J. Eliot B. Moss Dblpmxjeliotbmoss}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Atomos transactional programming language",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing memory transactions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compiler and runtime support for efficient software transactional memory",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compilers",
+   "chairs": [
+    "Jack Davidson {Jack W. Davidson Dblpdxjwdavidson}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Better extensibility through modular syntax",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast and flexible instruction selection with on-demand tree-parsing automata",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A framework for unrestricted whole-program optimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Dynamic techniques",
+   "chairs": [
+    "Jeffrey Foster {Jeffrey S. Foster Dblpbixcafa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Practical dynamic software updating for C",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Artemis: practical runtime monitoring of applications for execution anomalies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An experimental analysis of self-adjusting computation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallelism",
+   "chairs": [
+    "Michael Schwartzbach {Michael I. Schwartzbach Dblpsxmichaelischwartzbach}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Shared memory programming for large scale machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing data permutations for SIMD devices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Auto-vectorization of interleaved data for SIMD",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory safety",
+   "chairs": [
+    "Satish Chandra {Satish Chandra Dblpcxsatishchandra}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SAFECode: enforcing alias analysis for weakly typed languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DieHard: probabilistic memory safety for unsafe languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pruning dynamic slices with confidence",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Medley",
+   "chairs": [
+    "Thomas Ball {Thomas Ball Dblpcjgxbfheyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Context-sensitive domain-independent algorithm composition and selection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing NoC energy consumption through compiler-directed channel voltage scaling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Register allocation and instruction scheduling",
+   "chairs": [
+    "Keith Cooper {Keith D. Cooper Dblpcxkeithdcooper}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A global progressive register allocator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Profile-based global live-range splitting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic instruction scheduler retargeting by reverse-engineering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Runtime optimization and profiling",
+   "chairs": [
+    "Laurie Hendren {Laurie J. Hendren Dblphxlauriejhendren}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Online performance auditing: using hot optimizations without getting burned",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cache-conscious coallocation of hot data streams",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accurate, efficient, and adaptive calling context profiling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Language constructs",
+   "chairs": [
+    "Todd Millstein {Todd D. Millstein Dblpjdxeghj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Algorithm specialization in generic programming: challenges of constrained generics in C++",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Eventrons: a safe programming construct for high-frequency hard real-time applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Continuations and transducer composition",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Race detection",
+   "chairs": [
+    "Mooly Sagiv {Mooly Sagiv Dblpsxssagiv}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Effective static race detection for Java",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LOCKSMITH: context-sensitive correlation analysis for race detection",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Garbage collection",
+   "chairs": [
+    "Susan Graham {Susan L. Graham Dblpdbxggeh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Profile-guided proactive garbage collection for locality optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Correctness-preserving derivation of concurrent garbage collection algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Compressor: concurrent, incremental, and parallel compaction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Free-Me: a static analysis for automatic individual object reclamation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Static analysis",
+   "chairs": [
+    "Patrick Cousot {Patrick Cousot Dblpcxpcousot}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Combining abstract interpreters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Refinement-based context-sensitive points-to analysis for Java",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modular verification of assembly code with stack-based control abstractions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Termination proofs for systems code",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Expressing and Enforcing Security with Programming Languages",
+     "authors": [
+      "Andrew Myers {Andrew C. Myers Dblpmxandrewcmyers}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Binary Program Rewriting with Diablo",
+     "authors": [
+      "Bjorn De Sutter {Bjorn De Sutter Dblpiaxfbbb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: bddbddb: Using Datalog and BDDs for Program Analysis",
+     "authors": [
+      "John Whaley {John Whaley Dblpcjxdfji}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: The Fortress Programming Language",
+     "authors": [
+      "Guy L. Steele Jr. {Guy L. Steele Jr. Dblpsxguylsteelejr}",
+      "Jan-Willem Maessen {Jan-Willem Maessen Dblpiaxcfdh}",
+      "Sukyoung Ryu {Sukyoung Ryu Dblpadxchga}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpmxjeliotbmoss": "m/JEliotBMoss",
+  "Dblpdxjwdavidson": "d/JWDavidson",
+  "Dblpbixcafa": "18/2050",
+  "Dblpsxmichaelischwartzbach": "s/MichaelISchwartzbach",
+  "Dblpcxsatishchandra": "c/SatishChandra",
+  "Dblpcjgxbfheyb": "296/1574-1",
+  "Dblpcxkeithdcooper": "c/KeithDCooper",
+  "Dblphxlauriejhendren": "h/LaurieJHendren",
+  "Dblpjdxeghj": "93/4679",
+  "Dblpsxssagiv": "s/SSagiv",
+  "Dblpdbxggeh": "31/6647",
+  "Dblpcxpcousot": "c/PCousot",
+  "Dblpmxandrewcmyers": "m/AndrewCMyers",
+  "Dblpiaxfbbb": "80/5111",
+  "Dblpcjxdfji": "29/3598",
+  "Dblpsxguylsteelejr": "s/GuyLSteeleJr",
+  "Dblpiaxcfdh": "80/2537",
+  "Dblpadxchga": "03/2760"
+ }
+}

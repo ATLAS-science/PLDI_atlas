@@ -1,0 +1,4 @@
+# Records of PLDI that dblp lacks, or has with an author missing (Crossref, read 2026-12-23). A row with a dblp key replaces the record of dblp.
+# year, key, type, title, authors (name#dblp person id), pages, link, book
+1986	conf/sigplan/KranzKRHP86	inproceedings	ORBIT: an optimizing compiler for scheme.	Norman Adams#31/6664;David A. Kranz#53/6629;Richard Kelsey#27/6753;Jonathan Rees#97/5132;Paul Hudak#h/PaulHudak;James Philbin#48/6239	219-233	https://doi.org/10.1145/12276.13333	conf/sigplan/1986
+2025	doi/10.1145/3729331	article	Making Concurrent Hardware Verification Sequential.	Thomas Bourgeat#145/1652;Jiazheng Liu#191/0307;Adam Chlipala#52/796;Arvind 0001#a/Arvind	2007-2031	https://doi.org/10.1145/3729331	journals/pacmpl/9

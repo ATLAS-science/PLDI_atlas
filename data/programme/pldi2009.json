@@ -1,0 +1,396 @@
+{
+ "year": 2009,
+ "source": "https://doi.org/10.1145/1542476",
+ "read": "2026-12-23",
+ "note": "The names and chairs of the sessions, in their order, come from the session records of the ACM proceedings. Where one session ends and the next begins was worked out from the titles of the papers. Fun Ideas and Thoughts: https://people.csail.mit.edu/rabbah/conferences/09/pldi/fit/",
+ "sessions": [
+  {
+   "title": "Adaptation",
+   "chairs": [
+    "John Cavazos {John Cavazos Dblphbxffdi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamic software updates: a VM-centric approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Safe and timely updates to multi-threaded programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CEAL: a C-based language for self-adjusting computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PetaBricks: a language and compiler for algorithmic choice",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Program analysis for security",
+   "chairs": [
+    "Cormac Flanagan {Cormac Flanagan Dblpfxcormacflanagan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Staged information flow for javascript",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Laminar: practical fine-grained decentralized information flow control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Merlin: specification inference for explicit information flow problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TAJ: effective taint analysis of web applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Races and deadlocks",
+   "chairs": [
+    "Shaz Qadeer {Shaz Qadeer Dblpqxshazqadeer}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Lightweight annotations for controlling sharing in concurrent data structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A randomized dynamic program analysis technique for detecting real deadlocks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FastTrack: efficient and precise dynamic race detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LiteRace: effective sampling for lightweight data-race detection",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Transactions, locks, and parallelism",
+   "chairs": [
+    "Hans Boehm {Hans-Juergen Boehm Dblpedxcddj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Progress guarantee for parallel programs via bounded lock-freedom",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stretching transactional memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallelizing sequential applications on commodity hardware using a low-cost software transactional memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards a holistic approach to auto-parallelization: integrating profile-driven parallelism detection and machine-learning based mapping",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Foundations",
+   "chairs": [
+    "Viktor Kuncak {Viktor Kuncak Dblpkxviktorkuncak}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A decision procedure for subset constraints over regular languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Verifiable composition of deterministic grammars",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analyzing recursive programs using a fixed-point calculus",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Program verification using templates over predicate abstraction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory and errors",
+   "chairs": [
+    "Erez Petrank {Erez Petrank Dblpcjxdcih}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GC assertions: using the garbage collector to check heap properties",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SoftBound: highly compatible and complete spatial memory safety for c",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implementation of the memory-safe full ANSI-C compiler",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Error propagation analysis for file systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Types",
+   "chairs": [
+    "Stephen Freund {Stephen N. Freund Dblpjdxcagf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Sharing classes between families",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Typed self-representation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Type-based data structure verification",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimizations and proofs",
+   "chairs": [
+    "Steve Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Verified validation of lazy code motion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Proving optimizations correct using parameterized program equivalence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An integrated proof language for imperative programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Program analysis and invariants",
+   "chairs": [
+    "Laurie Hendren {Laurie J. Hendren Dblphxlauriejhendren}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatic generation of library bindings using static analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Snugglebug: a powerful approach to weakest preconditions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Control-flow refinement and progress invariants for bound analysis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory management and bloat",
+   "chairs": [
+    "Kenjiro Taura {Kenjiro Taura Dblpecxbhig}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A study of memory management for web-based applications on multicore processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficiently and precisely locating memory leaks and bloat",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Chameleon: adaptive selection of collections",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Go with the flow: profiling copies to find runtime bloat",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallelism, performance, and traces",
+   "chairs": [
+    "David Grove {David Grove Dblpgfxcieg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Programming model for a heterogeneous x86 platform",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Binary analysis for measurement and attribution of program performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semantics-aware trace analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Trace-based just-in-time type specialization for dynamic languages",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Fun Ideas and Thoughts (FIT)",
+   "chairs": [
+    "Rodric Rabbah {Rodric M. Rabbah Dblpihxdje}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Gradual programming: bridging the semantic gap",
+     "authors": [
+      "Bor-Yuh Chang {Bor-Yuh Evan Chang Dblpgixgacj}",
+      "Amer Diwan {Amer Diwan Dblpdxamerdiwan}",
+      "Jeremy Siek {Jeremy G. Siek Dblphixgcbc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Productivity programming for future computers",
+     "authors": [
+      "Ras Bodik {Rastislav Bodík Dblpcaxbifi}",
+      "Justin Bonnar",
+      "Doug Kimelman {Doug Kimelman Dblpjcxgfbe}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "One representation to rule them all",
+     "authors": [
+      "Paul Biggar {Paul Biggar Dblpafxcggi}",
+      "David Gregg {David Gregg Dblpgxdavidgregg}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "A block-based bytecode format to simplify and improve JITs",
+     "authors": [
+      "Christian Wimmer {Christian Wimmer Dblpfjxfdjf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "A determinizing compiler",
+     "authors": [
+      "Nalini Vasudevan {Nalini Vasudevan Dblpfbxfhcf}",
+      "Stephen Edwards {Stephen A. Edwards Dblpgaxfgdi}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Mutable state in parallel programs",
+     "authors": [
+      "Matteo Frigo {Matteo Frigo Dblpebxgafc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Simple thread semantics require race detection",
+     "authors": [
+      "Hans Boehm {Hans-Juergen Boehm Dblpedxcddj}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblphbxffdi": "71/5538",
+  "Dblpfxcormacflanagan": "f/CormacFlanagan",
+  "Dblpqxshazqadeer": "q/ShazQadeer",
+  "Dblpedxcddj": "43/2339",
+  "Dblpkxviktorkuncak": "k/ViktorKuncak",
+  "Dblpcjxdcih": "29/3287",
+  "Dblpjdxcagf": "93/2065",
+  "Dblpbxstephenmblackburn": "b/StephenMBlackburn",
+  "Dblphxlauriejhendren": "h/LaurieJHendren",
+  "Dblpecxbhig": "42/1786",
+  "Dblpgfxcieg": "65/2846",
+  "Dblpgixgacj": "68/6029",
+  "Dblpdxamerdiwan": "d/AmerDiwan",
+  "Dblphixgcbc": "78/6212",
+  "Dblpcaxbifi": "20/1858",
+  "Dblpjcxgfbe": "92/6514",
+  "Dblpafxcggi": "05/2668",
+  "Dblpgxdavidgregg": "g/DavidGregg",
+  "Dblpfjxfdjf": "59/5395",
+  "Dblpfbxfhcf": "51/5725",
+  "Dblpgaxfgdi": "60/5638",
+  "Dblpebxgafc": "41/6052",
+  "Dblpihxdje": "87/394"
+ }
+}

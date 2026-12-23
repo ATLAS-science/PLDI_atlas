@@ -1,0 +1,1942 @@
+{
+ "year": 2022,
+ "source": "https://pldi22.sigplan.org/track/pldi-2022-pldi",
+ "read": "2026-12-23",
+ "note": "Sessions of Friday: the pages of the rooms Kon-Tiki and Toucan. SIGPLAN Track: papers of OOPSLA, POPL and ICFP presented again at PLDI; the papers of earlier PLDI meetings are shown as talks.",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Ranjit Jhala {Ranjit Jhala Dblpehxecee}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Imposter Syndrome, Stupid Questions, and Eight^2 Problems I Need your Help With",
+     "authors": [
+      "Margo Seltzer {Margo I. Seltzer Dblpsxmargoiseltzer}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Security",
+   "chairs": [
+    "Yu Feng {Yu Feng Dblpdaxeffayb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "P4BID: information flow control in p4",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ANOSY: approximated knowledge synthesis with refinement types for declassification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardening attack surfaces with formally proven binary format parsers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modular information flow through ownership",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory",
+   "chairs": [
+    "Clément Pit-Claudel {Clément Pit-Claudel Dblpbffxibee}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Turning manual concurrent memory reclamation into automatic reference counting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-latency, high-throughput garbage collection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mako: a low-pause, high-throughput evacuating collector for memory-disaggregated datacenters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PaC-trees: supporting parallel and compressed purely-functional collections",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Synthesis I",
+   "chairs": [
+    "Ruben Martins {Ruben Martins Dblpbexicjg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "WebRobot: web robotic process automation using interactive programming-by-demonstration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesizing analytical SQL queries from computation demonstration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Type-directed program synthesis for RESTful APIs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Visualization question answering using introspective program synthesis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compilation",
+   "chairs": [
+    "James Larus {James R. Larus Dblplxjamesrlarus}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Finding typing compiler bugs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "IRDL: an IR definition language for SSA compilers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sequential reasoning for optimizing compilers under weak memory concurrency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deoptless: speculation with dispatched on-stack replacement and specialized continuations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Synthesis II",
+   "chairs": [
+    "Roopsha Samanta {Roopsha Samanta Dblphixheef}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Can reactive synthesis and syntax-guided synthesis be friends?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Recursion synthesis with unrealizability witnesses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "\"Synthesizing input grammars\": a replication study",
+     "authors": []
+    },
+    {
+     "kind": "journal",
+     "title": "TF-Coder: Program Synthesis for Tensor Manipulations",
+     "authors": [
+      "Kensen Shi {Kensen Shi Dblpbdfxidah}",
+      "David Bieber {David Bieber Dblpcaaxiadf}",
+      "Rishabh Singh {Rishabh Singh Dblpcfxhafgyb}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Tensors",
+   "chairs": [
+    "Sreepathi Pai {Sreepathi Pai Dblpbbixijhf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Autoscheduling for sparse tensor algebra with an asymptotic cost model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DISTAL: the distributed tensor algebra compiler",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "All you need is superword-level parallelism: systematic control-flow vectorization with SLP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Warping cache simulation of polyhedral programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distribution",
+   "chairs": [
+    "Constantin Enea {Constantin Enea Dblphcxcidj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Certified mergeable replicated data types",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hamband: RDMA replicated data types",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RunTime-assisted convergence in replicated data types",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adore: atomic distributed objects with certified reconfiguration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Analysis",
+   "chairs": [
+    "Xiaokang Qiu {Xiaokang Qiu Dblpedxcaih}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CycleQ: an efficient basis for cyclic equational reasoning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finding the dwarf: recovering precise types from WebAssembly binaries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Abstract interpretation repair",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Differential cost analysis with simultaneous potentials and anti-potentials",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Concurrency",
+   "chairs": [
+    "Mike Dodds {Mike Dodds Dblphhxggf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A flexible type system for fearless concurrency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A study of real-world data races in Golang",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Checking robustness to weak persistency models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sound sequentialization for concurrent program verification",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Numbers",
+   "chairs": [
+    "Chandrakana Nandi {Chandrakana Nandi Dblpbfhxicea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Choosing mathematical function implementations for speed and accuracy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Guaranteed bounds for posterior inference in universal probabilistic programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Progressive polynomial approximations for fast correctly rounded math libraries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Karp: a language for NP reductions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Semantics",
+   "chairs": [
+    "Nate Foster {Nate Foster Dblpbfxdcfd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A typed continuation-passing translation for lexical effect handlers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep and shallow types for gradual languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Kleene algebra modulo theories: a framework for concrete KATs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semantic soundness for language interoperability",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Quantum",
+   "chairs": [
+    "Sara Achour {Sara Achour Dblpbfcxfief}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Quartz: superoptimization of Quantum circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Giallar: push-button verification for the qiskit Quantum compiler",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Algebraic reasoning of Quantum programs via non-idempotent Kleene algebra",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PyLSE: a pulse-transfer level language for superconductor electronics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Hardware I",
+   "chairs": [
+    "Clément Pit-Claudel {Clément Pit-Claudel Dblpbffxibee}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bind the gap: compiling real software to hardware FFT accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exocompilation for productive programming of hardware accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PDL: a high-level hardware design language for pipelined processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "WARio: efficient code generation for intermittent computing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Hardware II",
+   "chairs": [
+    "Anders Miltner {Anders Miltner Dblpcahxhide}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Software-hardware codesign for efficient in-memory regular pattern matching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Verification I",
+   "chairs": [
+    "Ralf Jung {Ralf Jung Dblpfexeeidyc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Compass: strong and compositional library specifications in relaxed memory separation logic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Diaframe: automated verification of fine-grained concurrent programs in Iris",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Islaris: verification of machine code against authoritative ISA semantics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RustHornBelt: a semantic foundation for functional verification of Rust programs with unsafe code",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Verification & Optimization",
+   "chairs": [
+    "Charith Mendis {Charith Mendis Dblpbgdxdbhf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient approximations for cache-conscious data placement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FreeTensor: a free-form DSL with holistic optimizations for irregular tensor programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lasagne: a static binary translator for weak memory model architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Verifying optimizations of concurrent programs in the promising semantics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Verification II",
+   "chairs": [
+    "Thomas Wahl {Thomas Wahl Dblphcxfchc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Relational compilation for performance-critical applications: extensible proof-producing translation of functional models into low-level code",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Formally verified lifting of C-compiled x86-64 binaries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Leapfrog: certified equivalence for protocol parsers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computing correctly with inductive relations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Testing & Synthesis",
+   "chairs": [
+    "Caroline Lemieux {Caroline Lemieux Dblpbghxacch}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Interpreter-guided differential JIT compiler unit testing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Landmarks and regions: a robust approach to data extraction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Odin: on-demand instrumentation with on-the-fly recompilation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quickstrom: property-based acceptance testing with LTL specifications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "SIGPLAN Track: Program Analysis",
+   "chairs": [
+    "Qirun Zhang {Qirun Zhang Dblpbixifcd}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "Perfectly parallel fairness certification of neural networks",
+     "authors": [
+      "Caterina Urban {Caterina Urban Dblpbdaxjiec}",
+      "Maria Christakis {Maria Christakis Dblpafxhhda}",
+      "Valentin Wüstholz {Valentin Wüstholz Dblpcixjhji}",
+      "Fuyuan Zhang {Fuyuan Zhang Dblpaixhgdh}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Simplifying dependent reductions in the polyhedral model",
+     "authors": [
+      "Cambridge Yang {Cambridge Yang Dblpccaxdaed}",
+      "Eric Atkinson {Eric Atkinson Dblpbcgxcafg}",
+      "Michael Carbin {Michael Carbin Dblpahxdbbj}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "The fine-grained and parallel complexity of andersen's pointer analysis",
+     "authors": [
+      "Anders Alnor Mathiasen {Anders Alnor Mathiasen Dblpcidxdggj}",
+      "Andreas Pavlogiannis {Andreas Pavlogiannis Dblpehxiadh}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "OOElala: order-of-evaluation based alias analysis for compiler optimization",
+     "authors": [
+      "Ankush Phulia {Ankush Phulia Dblpcggxjebi}",
+      "Vaibhav Bhagee {Vaibhav Bhagee Dblpcggxjdbc}",
+      "Sorav Bansal {Sorav Bansal Dblpjhxgfhd}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "SIGPLAN Track: Secure Speculation",
+   "chairs": [
+    "Marco Patrignani {Marco Patrignani Dblpebxjhcj}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "Reconciling optimization with secure compilation",
+     "authors": [
+      "Son Tuan Vu {Son Tuan Vu Dblpcfjxddjd}",
+      "Albert Cohen {Albert Cohen Dblpibxifiyb}",
+      "Arnaud de Grandmaison {Arnaud de Grandmaison Dblpcfjxddib}",
+      "Christophe Guillon {Christophe Guillon Dblpefxfja}",
+      "Karine Heydemann {Karine Heydemann Dblpbcxcjg}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Automatically eliminating speculative leaks from cryptographic code with blade",
+     "authors": [
+      "Marco Vassena {Marco Vassena Dblpbifxgchc}",
+      "Craig Disselkoen {Craig Disselkoen Dblpbjjxeiif}",
+      "Klaus von Gleissenthall {Klaus von Gleissenthall Dblpigxbacgf}",
+      "Sunjay Cauligi {Sunjay Cauligi Dblpcaixhdaj}",
+      "Rami Gökhan Kici {Rami Gökhan Kici Dblpbicxehbb}",
+      "Ranjit Jhala {Ranjit Jhala Dblpehxecee}",
+      "Dean M. Tullsen {Dean M. Tullsen Dblptxdeanmtullsen}",
+      "Deian Stefan {Deian Stefan Dblpjbxgbbi}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Constant-time foundations for the new spectre era",
+     "authors": [
+      "Sunjay Cauligi {Sunjay Cauligi Dblpcaixhdaj}",
+      "Craig Disselkoen {Craig Disselkoen Dblpbjjxeiif}",
+      "Klaus von Gleissenthall {Klaus von Gleissenthall Dblpigxbacgf}",
+      "Dean M. Tullsen {Dean M. Tullsen Dblptxdeanmtullsen}",
+      "Deian Stefan {Deian Stefan Dblpjbxgbbi}",
+      "Tamara Rezk {Tamara Rezk Dblpecxghaf}",
+      "Gilles Barthe {Gilles Barthe Dblpbxgbarthe}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "SCAF: a speculation-aware collaborative dependence analysis framework",
+     "authors": [
+      "Sotiris Apostolakis {Sotiris Apostolakis Dblpbifxacee}",
+      "Ziyang Xu {Ziyang Xu Dblpbhaxdeii}",
+      "Zujun Tan {Zujun Tan Dblpcggxiiii}",
+      "Greg Chan {Greg Chan Dblpcdhxcgdi}",
+      "Simone Campanoni {Simone Campanoni Dblpdjxcjbh}",
+      "David I. August {David I. August Dblpbjxfacf}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "SIGPLAN Track: Neural Networks and Numbers",
+   "chairs": [
+    "Madan Musuvathi {Madanlal Musuvathi Dblpjfxgfhi}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "FPL: fast Presburger arithmetic through transprecision",
+     "authors": [
+      "Arjun Pitchanathan {Arjun Pitchanathan Dblpciaxejgf}",
+      "Christian Ulmann {Christian Ulmann Dblpdafxahdb}",
+      "Michel Weber {Michel Weber Dblpbcexeccayb}",
+      "Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}",
+      "Tobias Grosser {Tobias Grosser Dblpjbxjcdb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "One polynomial approximation to produce correctly rounded results of an elementary function for multiple representations and rounding modes",
+     "authors": [
+      "Jay P. Lim {Jay P. Lim Dblpcbjxjaij}",
+      "Santosh Nagarakatte {Santosh Nagarakatte Dblpfhxbhdf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Provably correct, asymptotically efficient, higher-order reverse-mode automatic differentiation",
+     "authors": [
+      "Faustyna Krawiec {Faustyna Krawiec Dblpchjxcijc}",
+      "Simon Peyton Jones {Simon L. Peyton Jones Dblpjxsimonlpeytonjones}",
+      "Neel Krishnaswami {Neel Krishnaswami Dblpjcxbjad}",
+      "Tom Ellis {Tom Ellis Dblpbfixfbhb}",
+      "Richard A. Eisenberg {Richard A. Eisenberg Dblpbbjxhbdi}",
+      "Andrew W. Fitzgibbon {Andrew W. Fitzgibbon Dblpfxandrewwfitzgibbon}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Provable repair of deep neural networks",
+     "authors": [
+      "Matthew Sotoudeh {Matthew Sotoudeh Dblpcbfxedba}",
+      "Aditya V. Thakur {Aditya V. Thakur Dblpgixbjef}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "SIGPLAN Track: Parsing & Verification",
+   "chairs": [
+    "Jay P. Lim {Jay P. Lim Dblpcbjxjaij}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "Formal verification of a concurrent bounded queue in a weak memory model",
+     "authors": [
+      "Glen Mével {Glen Mével Dblpcdixgcjf}",
+      "Jacques-Henri Jourdan {Jacques-Henri Jourdan Dblpiaxbbbaj}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Zippy LL(1) parsing with derivatives",
+     "authors": [
+      "Romain Edelmann {Romain Edelmann Dblpcagxcajh}",
+      "Jad Hamza {Jad Hamza Dblpjjxjgaj}",
+      "Viktor Kuncak {Viktor Kuncak Dblpkxviktorkuncak}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "CoStar: a verified ALL(*) parser",
+     "authors": [
+      "Sam Lasser {Sam Lasser Dblpceixdedj}",
+      "Chris Casinghino {Chris Casinghino Dblpjbxhhjb}",
+      "Kathleen Fisher {Kathleen Fisher Dblpidxfjig}",
+      "Cody Roux {Cody Roux Dblpacxhbbf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Transfinite Iris: resolving an existential dilemma of step-indexed separation logic",
+     "authors": [
+      "Simon Spies {Simon Spies Dblpcdcxfchh}",
+      "Lennard Gäher {Lennard Gäher Dblpcjfxdebg}",
+      "Daniel Gratzer {Daniel Gratzer Dblpcddxabib}",
+      "Joseph Tassarotti {Joseph Tassarotti Dblpahxbbfbf}",
+      "Robbert Krebbers {Robbert Krebbers Dblpjgxifhg}",
+      "Derek Dreyer {Derek Dreyer Dblpdxderekdreyer}",
+      "Lars Birkedal {Lars Birkedal Dblpdbxjba}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "SIGPLAN Track: Types",
+   "chairs": [
+    "Michael Greenberg {Michael Greenberg Dblpagxedih}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "Kinds are calling conventions",
+     "authors": [
+      "Paul Downen {Paul Downen Dblpjaxbbbaj}",
+      "Zena M. Ariola {Zena M. Ariola Dblphgxccah}",
+      "Simon Peyton Jones {Simon L. Peyton Jones Dblpjxsimonlpeytonjones}",
+      "Richard A. Eisenberg {Richard A. Eisenberg Dblpbbjxhbdi}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Study of the subtyping machine of nominal subtyping with variance",
+     "authors": [
+      "Ori Roth {Ori Roth Dblpcaixhejg}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Fully abstract from static to gradual",
+     "authors": [
+      "Koen Jacobs {Koen Jacobs Dblpbcdxdbhc}",
+      "Amin Timany {Amin Timany Dblpbgdxbhje}",
+      "Dominique Devriese {Dominique Devriese Dblphexidab}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "On the semantic expressiveness of recursive types",
+     "authors": [
+      "Marco Patrignani {Marco Patrignani Dblpebxjhcj}",
+      "Eric Mark Martin {Eric Mark Martin Dblpchhxagcg}",
+      "Dominique Devriese {Dominique Devriese Dblphexidab}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "SIGPLAN Track: Storage",
+   "chairs": [
+    "Albert Cohen {Albert Cohen Dblpibxifiyb}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "Provably space-efficient parallel functional programming",
+     "authors": [
+      "Jatin Arora {Jatin Arora Dblpbggxifhayc}",
+      "Sam Westrick {Sam Westrick Dblpcadxdcii}",
+      "Umut A. Acar {Umut A. Acar Dblpeexdecb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Automatic generation of efficient sparse tensor format conversion routines",
+     "authors": [
+      "Stephen Chou {Stephen Chou Dblpbdbxgbee}",
+      "Fredrik Kjolstad {Fredrik Kjolstad Dblpgaxjgfg}",
+      "Saman P. Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "NVTraverse: in NVRAM data structures, the destination is more important than the journey",
+     "authors": [
+      "Michal Friedman {Michal Friedman Dblpbbixdjgh}",
+      "Naama Ben-David {Naama Ben-David Dblpbgfxahgf}",
+      "Yuanhao Wei {Yuanhao Wei Dblpbjixjfcg}",
+      "Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}",
+      "Erez Petrank {Erez Petrank Dblpcjxdcih}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Mirror: making lock-free data structures persistent",
+     "authors": [
+      "Michal Friedman {Michal Friedman Dblpbbixdjgh}",
+      "Erez Petrank {Erez Petrank Dblpcjxdcih}",
+      "Pedro Ramalhete {Pedro Ramalhete Dblpbhfxggaj}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "SIGPLAN Track: Compilation",
+   "chairs": [
+    "Deian Stefan {Deian Stefan Dblpjbxgbbi}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "Counterexample-guided correlation algorithm for translation validation",
+     "authors": [
+      "Shubhani Gupta {Shubhani Gupta Dblpccbxhhic}",
+      "Abhishek Rose {Abhishek Rose Dblpciaxfbag}",
+      "Sorav Bansal {Sorav Bansal Dblpjhxgfhd}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Formal verification of high-level synthesis",
+     "authors": [
+      "Yann Herklotz {Yann Herklotz Dblpcfjxdfje}",
+      "James D. Pollard {James D. Pollard Dblpdafxahbe}",
+      "Nadesh Ramanathan {Nadesh Ramanathan Dblpbejxeaed}",
+      "John Wickerson {John Wickerson Dblpcbxhjbf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Well-typed programs can go wrong: a study of typing-related bugs in JVM compilers",
+     "authors": [
+      "Stefanos Chaliasos {Stefanos Chaliasos Dblpceixiaad}",
+      "Thodoris Sotiropoulos {Thodoris Sotiropoulos Dblpcdexhged}",
+      "Georgios-Petros Drosos {Georgios-Petros Drosos Dblpdafxbaed}",
+      "Charalambos Mitropoulos {Charalambos Mitropoulos Dblpcegxfddj}",
+      "Dimitris Mitropoulos {Dimitris Mitropoulos Dblpcjxiagb}",
+      "Diomidis Spinellis {Diomidis Spinellis Dblpsxdiomidisspinellis}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Formally verified speculation and deoptimization in a JIT compiler",
+     "authors": [
+      "Aurèle Barrière {Aurèle Barrière Dblpccaxecjb}",
+      "Sandrine Blazy {Sandrine Blazy Dblpbxsandrineblazy}",
+      "Olivier Flückiger {Olivier Flückiger Dblpcajxjhif}",
+      "David Pichardie {David Pichardie Dblpdhxghci}",
+      "Jan Vitek {Jan Vitek Dblpvxjanvitek}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "SIGPLAN Track: Melange",
+   "chairs": [
+    "Rachit Nigam {Rachit Nigam Dblpcaaxfdgc}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "Automatic and efficient variability-aware lifting of functional programs",
+     "authors": [
+      "Ramy Shahin {Ramy Shahin Dblpbdcxccfj}",
+      "Marsha Chechik {Marsha Chechik Dblpcxmarshachechik}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Safer at any speed: automatic context-aware safety enhancement for Rust",
+     "authors": [
+      "Natalie Popescu {Natalie Popescu Dblpccfxefdf}",
+      "Ziyang Xu {Ziyang Xu Dblpbhaxdeii}",
+      "Sotiris Apostolakis {Sotiris Apostolakis Dblpbifxacee}",
+      "David I. August {David I. August Dblpbjxfacf}",
+      "Amit Levy {Amit Levy Dblpgixiiib}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "The semantics of shared memory in Intel CPU/FPGA systems",
+     "authors": [
+      "Dan Iorga {Dan Iorga Dblpbjcxheec}",
+      "Alastair F. Donaldson {Alastair F. Donaldson Dblpbbxfjdd}",
+      "Tyler Sorensen {Tyler Sorensen Dblpeexjgahyb}",
+      "John Wickerson {John Wickerson Dblpcbxhjbf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Efficient handling of string-number conversion",
+     "authors": [
+      "Parosh Aziz Abdulla {Parosh Aziz Abdulla Dblpaxpaabdulla}",
+      "Mohamed Faouzi Atig {Mohamed Faouzi Atig Dblpecxeaci}",
+      "Yu-Fang Chen {Yu-Fang Chen Dblphgxbiif}",
+      "Bui Phi Diep {Bui Phi Diep Dblpbijxbajb}",
+      "Julian Dolby {Julian Dolby Dblpaixhaci}",
+      "Petr Janku {Petr Janku Dblpefxiede}",
+      "Hsin-Hung Lin {Hsin-Hung Lin Dblpfcxcgf}",
+      "Lukás Holík {Lukás Holík Dblpgexgbhh}",
+      "Wei-Cheng Wu {Wei-Cheng Wu Dblphixcbdj}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "SIGPLAN Track: Refinement Types",
+   "chairs": [
+    "Sorav Bansal {Sorav Bansal Dblpjhxgfhd}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "Verifying replicated data types with typeclass refinements in Liquid Haskell",
+     "authors": [
+      "Yiyun Liu {Yiyun Liu Dblpchdxgbei}",
+      "James Parker {James Parker Dblpaaxcjae}",
+      "Patrick Redmond {Patrick Redmond Dblpbeaxcgia}",
+      "Lindsey Kuper {Lindsey Kuper Dblpbdjxcfdj}",
+      "Michael Hicks {Michael W. Hicks Dblphxmichaelwhicks}",
+      "Niki Vazou {Niki Vazou Dblpafxbaecj}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Data flow refinement type inference",
+     "authors": [
+      "Zvonimir Pavlinovic {Zvonimir Pavlinovic Dblpbfcxfifj}",
+      "Yusen Su {Yusen Su Dblpchixcdedyb}",
+      "Thomas Wies {Thomas Wies Dblpcdxfdji}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "RefinedC: automating the foundational verification of C code with refined ownership types",
+     "authors": [
+      "Michael Sammler {Michael Sammler Dblpceixbgbd}",
+      "Rodolphe Lepigre {Rodolphe Lepigre Dblpbhhxgbcg}",
+      "Robbert Krebbers {Robbert Krebbers Dblpjgxifhg}",
+      "Kayvan Memarian {Kayvan Memarian Dblpcixbaiba}",
+      "Derek Dreyer {Derek Dreyer Dblpdxderekdreyer}",
+      "Deepak Garg {Deepak Garg Dblpefxghigyb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "RbSyn: type- and effect-guided program synthesis",
+     "authors": [
+      "Sankha Narayan Guria {Sankha Narayan Guria Dblpbgbxjiic}",
+      "Jeffrey S. Foster {Jeffrey S. Foster Dblpbixcafa}",
+      "David Van Horn {David Van Horn Dblphhxcegg}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "SIGPLAN Track: Distributed Systems",
+   "chairs": [
+    "Adam Chlipala {Adam Chlipala Dblpfcxhjg}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "TLC: temporal logic of distributed components",
+     "authors": [
+      "Jeremiah Griffin {Jeremiah Griffin Dblpcgcxdcia}",
+      "Mohsen Lesani {Mohsen Lesani Dblpicxcgad}",
+      "Narges Shadab {Narges Shadab Dblpcgcxdfcc}",
+      "Xizhe Yin {Xizhe Yin Dblpbghxfhih}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Durable functions: semantics for stateful serverless",
+     "authors": [
+      "Sebastian Burckhardt {Sebastian Burckhardt Dblpiexbjdf}",
+      "Chris Gillum {Chris Gillum Dblpcigxihje}",
+      "David Justo {David Justo Dblpcfexaibj}",
+      "Konstantinos Kallas {Konstantinos Kallas Dblpcdixcjgj}",
+      "Connor McMahon {Connor McMahon Dblpbjjxcjag}",
+      "Christopher S. Meiklejohn {Christopher Meiklejohn Dblpbeaxicch}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "ECROs: building global scale systems from sequential code",
+     "authors": [
+      "Kevin De Porre {Kevin De Porre Dblpccgxcbbh}",
+      "Carla Ferreira {Carla Ferreira Dblpbdxfefh}",
+      "Nuno M. Preguiça {Nuno M. Preguiça Dblpbixeied}",
+      "Elisa Gonzalez Boix {Elisa Gonzalez Boix Dblphbxfdbc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Induction duality: primal-dual search for invariants",
+     "authors": [
+      "Oded Padon {Oded Padon Dblpbffxibcc}",
+      "James R. Wilcox {James R. Wilcox Dblpdixbagiiyb}",
+      "Jason R. Koenig {Jason R. Koenig Dblpcggxjfaj}",
+      "Kenneth L. McMillan {Kenneth L. McMillan Dblpmxkennethlmcmillan}",
+      "Alex Aiken {Alex Aiken Dblpaxaaiken}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "SIGPLAN Track: Domain Specific Languages",
+   "chairs": [
+    "Zachary Tatlock {Zachary Tatlock Dblpcexciii}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "Petr4: formal foundations for p4 data planes",
+     "authors": [
+      "Ryan Doenges {Ryan Doenges Dblpchbxfjgh}",
+      "Mina Tahmasbi Arashloo {Mina Tahmasbi Arashloo Dblpbhdxfaag}",
+      "Santiago Bautista {Santiago Bautista Dblpchixchgb}",
+      "Alexander Chang {Alexander Chang Dblpdexfdif}",
+      "Newton Ni {Newton Ni Dblpchixdcbh}",
+      "Samwise Parkinson {Samwise Parkinson Dblpchixciaa}",
+      "Rudy Peterson {Rudy Peterson Dblpchixdafc}",
+      "Alaia Solko-Breslin {Alaia Solko-Breslin Dblpchixdbii}",
+      "Amanda Xu {Amanda Xu Dblpchixcibj}",
+      "Nate Foster {Nate Foster Dblpbfxdcfd}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Dependently-typed data plane programming",
+     "authors": [
+      "Matthias Eichholz {Matthias Eichholz Dblphjxcggg}",
+      "Eric Hayden Campbell {Eric Hayden Campbell Dblpcjbxefhj}",
+      "Matthias Krebs {Matthias Krebs Dblpbbixhgdf}",
+      "Nate Foster {Nate Foster Dblpbfxdcfd}",
+      "Mira Mezini {Mira Mezini Dblpmxmiramezini}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Safe, modular packet pipeline programming",
+     "authors": [
+      "Devon Loehr {Devon Loehr Dblpcggxiijj}",
+      "David Walker {David Walker Dblpfdxfhbeyb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Predictable accelerator design with time-sensitive affine types",
+     "authors": [
+      "Rachit Nigam {Rachit Nigam Dblpcaaxfdgc}",
+      "Sachille Atapattu {Sachille Atapattu Dblpbjaxigib}",
+      "Samuel Thomas {Samuel Thomas Dblpcgixhfab}",
+      "Zhijing Li {Zhijing Li Dblpbejxdjfbyc}",
+      "Theodore Bauer {Theodore Bauer Dblpcgcxgdce}",
+      "Yuwei Ye {Yuwei Ye Dblpcgcxgbea}",
+      "Apurva Koti {Apurva Koti Dblpcgcxgagi}",
+      "Adrian Sampson {Adrian Sampson Dblpcfxebgb}",
+      "Zhiru Zhang {Zhiru Zhang Dblpibxecch}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "SIGPLAN Track: Concurrency",
+   "chairs": [
+    "Umang Mathur {Umang Mathur Dblpbdhxhidf}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "Optimal prediction of synchronization-preserving races",
+     "authors": [
+      "Umang Mathur {Umang Mathur Dblpbdhxhidf}",
+      "Andreas Pavlogiannis {Andreas Pavlogiannis Dblpehxiadh}",
+      "Mahesh Viswanathan {Mahesh Viswanathan Dblpcdxchfjyb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Visibility reasoning for concurrent snapshot algorithms",
+     "authors": [
+      "Joakim Öhman {Joakim Öhman Dblpcbbxjccg}",
+      "Aleksandar Nanevski {Aleksandar Nanevski Dblphaxddhd}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Inductive sequentialization of asynchronous programs",
+     "authors": [
+      "Bernhard Kragl {Bernhard Kragl Dblpbdixgjce}",
+      "Constantin Enea {Constantin Enea Dblphcxcidj}",
+      "Thomas A. Henzinger {Thomas A. Henzinger Dblphxthomasahenzinger}",
+      "Suha Orhun Mutluergil {Suha Orhun Mutluergil Dblpbhaxebji}",
+      "Shaz Qadeer {Shaz Qadeer Dblpqxshazqadeer}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "When threads meet events: efficient and precise static race detection with origins",
+     "authors": [
+      "Bozhen Liu {Bozhen Liu Dblpccaxjcce}",
+      "Peiming Liu {Peiming Liu Dblpcdixfeaf}",
+      "Yanze Li {Yanze Li Dblpcecxdjcf}",
+      "Chia-Che Tsai {Chia-Che Tsai Dblpchhxcbgd}",
+      "Dilma Da Silva {Dilma Da Silva Dblpadxgegd}",
+      "Jeff Huang {Jeff Huang Dblpgixehagyb}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "SIGPLAN Track: Synthesis I",
+   "chairs": [
+    "Xinyu Wang {Xinyu Wang Dblpgixbchhyg}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "egg: Fast and extensible equality saturation",
+     "authors": [
+      "Max Willsey {Max Willsey Dblpbjexcieg}",
+      "Chandrakana Nandi {Chandrakana Nandi Dblpbfhxicea}",
+      "Yisu Remy Wang {Yisu Remy Wang Dblpbifxjjge}",
+      "Oliver Flatt {Oliver Flatt Dblpcgcxdjii}",
+      "Zachary Tatlock {Zachary Tatlock Dblpcexciii}",
+      "Pavel Panchekha {Pavel Panchekha Dblpbdcxbhji}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Relational e-matching",
+     "authors": [
+      "Yihong Zhang {Yihong Zhang Dblpchexgfafye}",
+      "Yisu Remy Wang {Yisu Remy Wang Dblpbifxjjge}",
+      "Max Willsey {Max Willsey Dblpbjexcieg}",
+      "Zachary Tatlock {Zachary Tatlock Dblpcexciii}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Just-in-time learning for bottom-up enumerative synthesis",
+     "authors": [
+      "Shraddha Barke {Shraddha Barke Dblpccixjbag}",
+      "Hila Peleg {Hila Peleg Dblpbdaxjjde}",
+      "Nadia Polikarpova {Nadia Polikarpova Dblpbdxheij}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "DreamCoder: bootstrapping inductive program synthesis with wake-sleep library learning",
+     "authors": [
+      "Kevin Ellis {Kevin Ellis Dblpbfaxfjfb}",
+      "Catherine Wong {Catherine Wong Dblpddjxdfje}",
+      "Maxwell I. Nye {Maxwell I. Nye Dblpccexaaeh}",
+      "Mathias Sablé-Meyer {Mathias Sablé-Meyer Dblpcdbxhgci}",
+      "Lucas Morales {Lucas Morales Dblpbjfxdijg}",
+      "Luke B. Hewitt {Luke B. Hewitt Dblpccdxjjhj}",
+      "Luc Cary {Luc Cary Dblpcghxffeg}",
+      "Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj}",
+      "Joshua B. Tenenbaum {Joshua B. Tenenbaum Dblptxjoshuabtenenbaum}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "SIGPLAN Track: Synthesis II",
+   "chairs": [
+    "Mohsen Lesani {Mohsen Lesani Dblpicxcgad}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "LooPy: interactive program synthesis with control structures",
+     "authors": [
+      "Kasra Ferdowsifard {Kasra Ferdowsifard Dblpchgxeabh}",
+      "Shraddha Barke {Shraddha Barke Dblpccixjbag}",
+      "Hila Peleg {Hila Peleg Dblpbdaxjjde}",
+      "Sorin Lerner {Sorin Lerner Dblpbbxdgee}",
+      "Nadia Polikarpova {Nadia Polikarpova Dblpbdxheij}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Feedback-driven semi-supervised synthesis of program transformations",
+     "authors": [
+      "Xiang Gao {Xiang Gao Dblpbexdiibybc}",
+      "Shraddha Barke {Shraddha Barke Dblpccixjbag}",
+      "Arjun Radhakrishna {Arjun Radhakrishna Dblpiixiadh}",
+      "Gustavo Soares {Gustavo Soares Dblpggxjgeb}",
+      "Sumit Gulwani {Sumit Gulwani Dblpgxsumitgulwani}",
+      "Alan Leung {Alan Leung Dblpeaxiacg}",
+      "Nachiappan Nagappan {Nachiappan Nagappan Dblpjbxbhfi}",
+      "Ashish Tiwari {Ashish Tiwari Dblptxashishtiwari}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Phased synthesis of divide and conquer programs",
+     "authors": [
+      "Azadeh Farzan {Azadeh Farzan Dblpijxbei}",
+      "Victor Nicolet {Victor Nicolet Dblpbjexcdgb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Proof repair across type equivalences",
+     "authors": [
+      "Talia Ringer {Talia Ringer Dblpbihxijgi}",
+      "RanDair Porter {RanDair Porter Dblpchgxaacc}",
+      "Nathaniel Yazdani {Nathaniel Yazdani Dblpcaaxfdgg}",
+      "John Leo {John Leo Dblpaexcecg}",
+      "Dan Grossman {Dan Grossman Dblpgxdangrossman}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "SIGPLAN Track: Testing",
+   "chairs": [
+    "Yu Feng {Yu Feng Dblpdaxeffayb}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "A model for detecting faults in build specifications",
+     "authors": [
+      "Thodoris Sotiropoulos {Thodoris Sotiropoulos Dblpcdexhged}",
+      "Stefanos Chaliasos {Stefanos Chaliasos Dblpceixiaad}",
+      "Dimitris Mitropoulos {Dimitris Mitropoulos Dblpcjxiagb}",
+      "Diomidis Spinellis {Diomidis Spinellis Dblpsxdiomidisspinellis}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Unifying execution of imperative generators and declarative specifications",
+     "authors": [
+      "Pengyu Nie {Pengyu Nie Dblpccdxchbcyb}",
+      "Marinela Parovic {Marinela Parovic Dblpcfgxgbhi}",
+      "Zhiqiang Zang {Zhiqiang Zang Dblpcecxdjfj}",
+      "Sarfraz Khurshid {Sarfraz Khurshid Dblpkxsarfrazkhurshid}",
+      "Aleksandar Milicevic {Aleksandar Milicevic Dblphexbjfi}",
+      "Milos Gligoric {Milos Gligoric Dblpedxgabf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Logical bytecode reduction",
+     "authors": [
+      "Christian Gram Kalhauge {Christian Gram Kalhauge Dblpccixfeca}",
+      "Jens Palsberg {Jens Palsberg Dblppxjpalsberg}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Quantum abstract interpretation",
+     "authors": [
+      "Nengkun Yu {Nengkun Yu Dblpjdxjici}",
+      "Jens Palsberg {Jens Palsberg Dblppxjpalsberg}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "SIGPLAN Track: Probability",
+   "chairs": [
+    "Eric Atkinson {Eric Atkinson Dblpbcgxcafg}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "Scaling exact inference for discrete probabilistic programs",
+     "authors": [
+      "Steven Holtzen {Steven Holtzen Dblpbjaxifac}",
+      "Guy Van den Broeck {Guy Van den Broeck Dblpjgxhfcb}",
+      "Todd D. Millstein {Todd D. Millstein Dblpjdxeghj}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "A pre-expectation calculus for probabilistic sensitivity",
+     "authors": [
+      "Alejandro Aguirre {Alejandro Aguirre Dblpjjxdcbi}",
+      "Gilles Barthe {Gilles Barthe Dblpbxgbarthe}",
+      "Justin Hsu {Justin Hsu Dblpdfxbajge}",
+      "Benjamin Lucien Kaminski {Benjamin Lucien Kaminski Dblpdjxjjdh}",
+      "Joost-Pieter Katoen {Joost-Pieter Katoen Dblpkxjoostpieterkatoen}",
+      "Christoph Matheja {Christoph Matheja Dblpbhcxfaha}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Paradoxes of probabilistic programming: and how to condition on events of measure zero with infinitesimal probabilities",
+     "authors": [
+      "Jules Jacobs {Jules Jacobs Dblpcidxdeca}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "On probabilistic termination of functional programs with continuous distributions",
+     "authors": [
+      "Raven Beutner {Raven Beutner Dblpceexcbga}",
+      "Luke Ong {C.-H. Luke Ong Dblpoxchlukeong}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "SIGPLAN Track: Special Effects",
+   "chairs": [
+    "Steven Holtzen {Steven Holtzen Dblpbjaxifac}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "Twist: sound reasoning for purity and entanglement in Quantum programs",
+     "authors": [
+      "Charles Yuan {Charles Yuan Dblpdadxbbac}",
+      "Christopher McNally {Christopher McNally Dblpdbdxaadc}",
+      "Michael Carbin {Michael Carbin Dblpahxdbbj}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Intensional datatype refinement: with application to scalable verification of pattern-match safety",
+     "authors": [
+      "Eddie Jones {Eddie Jones Dblpbiixgbae}",
+      "Steven J. Ramsay {Steven J. Ramsay Dblpbgxjadc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "A verified optimizer for Quantum circuits",
+     "authors": [
+      "Kesha Hietala {Kesha Hietala Dblpcadxieba}",
+      "Robert Rand {Robert Rand Dblpffxbadfj}",
+      "Shih-Han Hung {Shih-Han Hung Dblpbgixiibi}",
+      "Xiaodi Wu {Xiaodi Wu Dblpggxiadhyb}",
+      "Michael Hicks {Michael W. Hicks Dblphxmichaelwhicks}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Compiling effect handlers in capability-passing style",
+     "authors": [
+      "Philipp Schuster {Philipp Schuster Dblpbiaxhbdc}",
+      "Jonathan Immanuel Brachthäuser {Jonathan Immanuel Brachthäuser Dblpbfcxfibg}",
+      "Klaus Ostermann {Klaus Ostermann Dblpfbxdcad}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "SIGPLAN Track: Rewriting",
+   "chairs": [
+    "Chandrakana Nandi {Chandrakana Nandi Dblpbfhxicea}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "Achieving high-performance the functional way: a functional pearl on expressing high-performance optimizations as rewrite strategies",
+     "authors": [
+      "Bastian Hagedorn {Bastian Hagedorn Dblpbfaxfiaa}",
+      "Johannes Lenfers {Johannes Lenfers Dblpcfixbbgg}",
+      "Thomas Koehler {Thomas Koehler Dblpajxbcibyf}",
+      "Xueying Qin {Xueying Qin Dblpjexghgh}",
+      "Sergei Gorlatch {Sergei Gorlatch Dblpiexfccd}",
+      "Michel Steuwer {Michel Steuwer Dblpdfxbabab}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Optimizing Homomorphic Evaluation Circuits by Program Synthesis and Time-bounded Exhaustive Search",
+     "authors": [
+      "DongKwon Lee {DongKwon Lee Dblpcggxjeed}",
+      "Woosuk Lee {Woosuk Lee Dblpfhxciib}",
+      "Hakjoo Oh {Hakjoo Oh Dblpbdxhfdh}",
+      "Kwangkeun Yi {Kwangkeun Yi Dblpyxkwangkeunyi}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Grafs: declarative graph analytics",
+     "authors": [
+      "Farzin Houshmand {Farzin Houshmand Dblpcdcxjjii}",
+      "Mohsen Lesani {Mohsen Lesani Dblpicxcgad}",
+      "Keval Vora {Keval Vora Dblpbehxccgf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Verified tensor-program optimization via high-level scheduling rewrites",
+     "authors": [
+      "Amanda Liu {Amanda Liu Dblpdaaxbbbd}",
+      "Gilbert Louis Bernstein {Gilbert Louis Bernstein Dblpbdcxdjah}",
+      "Adam Chlipala {Adam Chlipala Dblpfcxhjg}",
+      "Jonathan Ragan-Kelley {Jonathan Ragan-Kelley Dblpajxbaaa}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Build your own optimizer with egg!",
+     "authors": [
+      "Max Willsey {Max Willsey Dblpbjexcieg}",
+      "Zachary Tatlock {Zachary Tatlock Dblpcexciii}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Discover[i]: Taming Unbounded Distributed Systems with Modular, Bounded Reasoning",
+     "authors": [
+      "Roopsha Samanta {Roopsha Samanta Dblphixheef}",
+      "Nouraldin Jaber {Nouraldin Jaber Dblpbjexecad}",
+      "Christopher Wagner {Christopher Wagner Dblpfjxgihg}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Filling the gap between the JavaScript language specification and tools using the JISET family",
+     "authors": [
+      "Sukyoung Ryu {Sukyoung Ryu Dblpadxchga}",
+      "Jihyeok Park {Jihyeok Park Dblpbeexecec}",
+      "Seungmin An {Seungmin An Dblpcicxfgjf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Making C Programs Safer with Checked C",
+     "authors": [
+      "Jie Zhou {Jie Zhou Dblpaaxfabcycc}",
+      "Michael Hicks {Michael W. Hicks Dblphxmichaelwhicks}",
+      "John Criswell {John Criswell Dblpadxcbcc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Reasoning About and Discovering LLVM Optimizations",
+     "authors": [
+      "John Regehr {John Regehr Dblprxjohnregehr}",
+      "Nuno P. Lopes {Nuno P. Lopes Dblphhxcbej}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Student Research Competition",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Control Logic Synthesis Using Formal ISA Specifications",
+     "authors": [
+      "Benjamin Darnell {Benjamin Darnell Dblpdigxgigb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Coupled Applicative Functors",
+     "authors": [
+      "Lisa Vasilenko {Elizaveta Vasilenko Dblpdcjxihah}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Program Synthesis for Processor Development Using Formal Specifications",
+     "authors": [
+      "Zachary Sisco {Zachary D. Sisco Dblpdfexbehf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Path Alignment Automata are Probabilistic Couplings",
+     "authors": [
+      "Qian Meng"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Multi-Phase Invariant Synthesis",
+     "authors": [
+      "Daniel Riley {Daniel Riley Dblpbgxbadj}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Finding Good Generators with Multi-Armed Bandits",
+     "authors": [
+      "Joseph W. Cutler {Joseph W. Cutler Dblpcgixfhih}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Impacts of Range Reduction on Polynomial Approximation Efficiency",
+     "authors": [
+      "Sehyeok Park {Sehyeok Park Dblpbcaxjbgi}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Automating NISQ Application Design with Meta Quantum Circuits with Constraints (MQCC)",
+     "authors": [
+      "Haowei Deng {Haowei Deng Dblpcdjxgeid}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "A Type System for Safe Intermittent Computing",
+     "authors": [
+      "Milijana Surbatovich {Milijana Surbatovich Dblpbjixdddc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "PBUnit: A Live Programming Environment for Unit Testing",
+     "authors": [
+      "Justin Du {Justin Du Dblpeefxejaf}",
+      "Mandeep Syal",
+      "Thanh-Nha Tran {Thanh-Nha Tran Dblpeefxdafj}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Visualization with Refinement Types",
+     "authors": [
+      "Junrui Liu {Junrui Liu Dblphexgbgj}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpsxmargoiseltzer": "s/MargoISeltzer",
+  "Dblpehxecee": "47/4244",
+  "Dblpdaxeffayb": "30/4550-1",
+  "Dblpbffxibee": "155/8144",
+  "Dblpbexicjg": "14/8296",
+  "Dblplxjamesrlarus": "l/JamesRLarus",
+  "Dblpbdfxidah": "135/8307",
+  "Dblpcaaxiadf": "200/8035",
+  "Dblpcfxhafgyb": "25/7056-1",
+  "Dblphixheef": "78/7445",
+  "Dblpbbixijhf": "118/8975",
+  "Dblphcxcidj": "72/2839",
+  "Dblpedxcaih": "43/2087",
+  "Dblphhxggf": "77/665",
+  "Dblpbfhxicea": "157/8240",
+  "Dblpbfxdcfd": "15/3253",
+  "Dblpbfcxfief": "152/5845",
+  "Dblpcahxhide": "207/7834",
+  "Dblpfexeeidyc": "54/4483-2",
+  "Dblpbgdxdbhf": "163/3175",
+  "Dblphcxfchc": "72/5272",
+  "Dblpbghxacch": "167/0227",
+  "Dblpbdaxjiec": "130/9842",
+  "Dblpafxhhda": "05/7730",
+  "Dblpcixjhji": "28/9798",
+  "Dblpaixhgdh": "08/7637",
+  "Dblpccaxdaed": "220/3043",
+  "Dblpbcgxcafg": "126/2056",
+  "Dblpahxdbbj": "07/3119",
+  "Dblpcidxdggj": "283/3669",
+  "Dblpehxiadh": "47/8037",
+  "Dblpcggxjebi": "266/9418",
+  "Dblpcggxjdbc": "266/9312",
+  "Dblpjhxgfhd": "97/6573",
+  "Dblpbixifcd": "18/8523",
+  "Dblpcfjxddjd": "259/3393",
+  "Dblpibxifiyb": "81/858-1",
+  "Dblpcfjxddib": "259/3381",
+  "Dblpefxfja": "45/590",
+  "Dblpbcxcjg": "12/296",
+  "Dblpbifxgchc": "185/6272",
+  "Dblpbjjxeiif": "199/4885",
+  "Dblpigxbacgf": "86/10265",
+  "Dblpcaixhdaj": "208/7309",
+  "Dblpbicxehbb": "182/4711",
+  "Dblptxdeanmtullsen": "t/DeanMTullsen",
+  "Dblpjbxgbbi": "91/6118",
+  "Dblpecxghaf": "42/6705",
+  "Dblpbxgbarthe": "b/GBarthe",
+  "Dblpbifxacee": "185/0244",
+  "Dblpbhaxdeii": "170/3488",
+  "Dblpcggxiiii": "266/8888",
+  "Dblpcdhxcgdi": "237/2638",
+  "Dblpdjxcjbh": "39/2917",
+  "Dblpbjxfacf": "19/5025",
+  "Dblpebxjhcj": "41/9729",
+  "Dblpciaxejgf": "280/4965",
+  "Dblpdafxahdb": "305/0731",
+  "Dblpbcexeccayb": "124/4220-1",
+  "Dblpbgxdigj": "16/3869",
+  "Dblpjbxjcdb": "91/9231",
+  "Dblpcbjxjaij": "219/9089",
+  "Dblpfhxbhdf": "57/1735",
+  "Dblpchjxcijc": "279/2892",
+  "Dblpjxsimonlpeytonjones": "j/SimonLPeytonJones",
+  "Dblpjcxbjad": "92/1903",
+  "Dblpbfixfbhb": "158/5171",
+  "Dblpbbjxhbdi": "119/7138",
+  "Dblpfxandrewwfitzgibbon": "f/AndrewWFitzgibbon",
+  "Dblpcbfxedba": "215/4310",
+  "Dblpgixbjef": "68/1945",
+  "Dblpjfxgfhi": "95/6578",
+  "Dblpcdixgcjf": "238/6295",
+  "Dblpiaxbbbaj": "80/11109",
+  "Dblpcagxcajh": "206/2097",
+  "Dblpjjxjgaj": "99/9609",
+  "Dblpkxviktorkuncak": "k/ViktorKuncak",
+  "Dblpceixdedj": "248/3439",
+  "Dblpjbxhhjb": "91/7791",
+  "Dblpidxfjig": "83/5986",
+  "Dblpacxhbbf": "02/7115",
+  "Dblpcdcxfchh": "232/5277",
+  "Dblpcjfxdebg": "295/3416",
+  "Dblpcddxabib": "233/0181",
+  "Dblpahxbbfbf": "07/11515",
+  "Dblpjgxifhg": "96/8576",
+  "Dblpdxderekdreyer": "d/DerekDreyer",
+  "Dblpdbxjba": "31/910",
+  "Dblpjaxbbbaj": "90/11109",
+  "Dblphgxccah": "76/2207",
+  "Dblpcaixhejg": "208/7496",
+  "Dblpbcdxdbhc": "123/3172",
+  "Dblpbgdxbhje": "163/1794",
+  "Dblphexidab": "74/8301",
+  "Dblpchhxagcg": "277/0626",
+  "Dblpagxedih": "06/4387",
+  "Dblpbggxifhayc": "166/8570-2",
+  "Dblpcadxdcii": "203/3288",
+  "Dblpeexdecb": "44/3421",
+  "Dblpbdbxgbee": "131/6144",
+  "Dblpgaxjgfg": "60/9656",
+  "Dblpaxspamarasinghe": "a/SPAmarasinghe",
+  "Dblpbbixdjgh": "118/3967",
+  "Dblpbgfxahgf": "165/0765",
+  "Dblpbjixjfcg": "198/9526",
+  "Dblpbxgeblelloch": "b/GEBlelloch",
+  "Dblpcjxdcih": "29/3287",
+  "Dblpbhfxggaj": "175/6609",
+  "Dblpccbxhhic": "221/7782",
+  "Dblpciaxfbag": "280/5106",
+  "Dblpcfjxdfje": "259/3594",
+  "Dblpdafxahbe": "305/0714",
+  "Dblpbejxeaed": "149/4043",
+  "Dblpcbxhjbf": "21/7915",
+  "Dblpceixiaad": "248/8003",
+  "Dblpcdexhged": "234/7643",
+  "Dblpdafxbaed": "305/1043",
+  "Dblpcegxfddj": "246/5339",
+  "Dblpcjxiagb": "29/8061",
+  "Dblpsxdiomidisspinellis": "s/DiomidisSpinellis",
+  "Dblpccaxecjb": "220/4291",
+  "Dblpbxsandrineblazy": "b/SandrineBlazy",
+  "Dblpcajxjhif": "209/9785",
+  "Dblpdhxghci": "37/6728",
+  "Dblpvxjanvitek": "v/JanVitek",
+  "Dblpbdcxccfj": "132/2259",
+  "Dblpcxmarshachechik": "c/MarshaChechik",
+  "Dblpccfxefdf": "225/4535",
+  "Dblpgixiiib": "68/8881",
+  "Dblpbjcxheec": "192/7442",
+  "Dblpbbxfjdd": "11/5933",
+  "Dblpeexjgahyb": "44/9607-1",
+  "Dblpaxpaabdulla": "a/PAAbdulla",
+  "Dblpecxeaci": "42/4028",
+  "Dblphgxbiif": "76/1885",
+  "Dblpbijxbajb": "189/1091",
+  "Dblpaixhaci": "08/7028",
+  "Dblpefxiede": "45/8434",
+  "Dblpfcxcgf": "52/265",
+  "Dblpgexgbhh": "64/6177",
+  "Dblphixcbdj": "78/2139",
+  "Dblpcaaxfdgc": "200/5362",
+  "Dblpchdxgbei": "273/6148",
+  "Dblpaaxcjae": "00/2904",
+  "Dblpbeaxcgia": "140/2680",
+  "Dblpbdjxcfdj": "139/2539",
+  "Dblphxmichaelwhicks": "h/MichaelWHicks",
+  "Dblpafxbaecj": "05/10429",
+  "Dblpbfcxfifj": "152/5859",
+  "Dblpchixcdedyb": "278/2343-1",
+  "Dblpcdxfdji": "23/5398",
+  "Dblpceixbgbd": "248/1613",
+  "Dblpbhhxgbcg": "177/6126",
+  "Dblpcixbaiba": "28/10810",
+  "Dblpefxghigyb": "45/6786-1",
+  "Dblpbgbxjiic": "161/9882",
+  "Dblpbixcafa": "18/2050",
+  "Dblphhxcegg": "77/2466",
+  "Dblpcgcxdcia": "262/3280",
+  "Dblpicxcgad": "82/2603",
+  "Dblpcgcxdfcc": "262/3522",
+  "Dblpbghxfhih": "167/5787",
+  "Dblpiexbjdf": "84/1935",
+  "Dblpcigxihje": "286/8794",
+  "Dblpcfexaibj": "254/0819",
+  "Dblpcdixcjgj": "238/2969",
+  "Dblpbjjxcjag": "199/2906",
+  "Dblpbeaxicch": "140/8227",
+  "Dblpccgxcbbh": "226/2117",
+  "Dblpbdxfefh": "13/5457",
+  "Dblpbixeied": "18/4843",
+  "Dblphbxfdbc": "71/5312",
+  "Dblpbffxibcc": "155/8122",
+  "Dblpdixbagiiyb": "38/10688-1",
+  "Dblpcggxjfaj": "266/9509",
+  "Dblpmxkennethlmcmillan": "m/KennethLMcMillan",
+  "Dblpaxaaiken": "a/AAiken",
+  "Dblpfcxhjg": "52/796",
+  "Dblpchbxfjgh": "271/5967",
+  "Dblpbhdxfaag": "173/5006",
+  "Dblpchixchgb": "278/2761",
+  "Dblpdexfdif": "34/5385",
+  "Dblpchixdcbh": "278/3217",
+  "Dblpchixciaa": "278/2800",
+  "Dblpchixdafc": "278/3052",
+  "Dblpchixdbii": "278/3188",
+  "Dblpchixcibj": "278/2819",
+  "Dblphjxcggg": "79/2666",
+  "Dblpcjbxefhj": "291/4579",
+  "Dblpbbixhgdf": "118/7635",
+  "Dblpmxmiramezini": "m/MiraMezini",
+  "Dblpcggxiijj": "266/8899",
+  "Dblpfdxfhbeyb": "53/5714-1",
+  "Dblpbjaxigib": "190/8681",
+  "Dblpcgixhfab": "268/7501",
+  "Dblpbejxdjfbyc": "149/3951-2",
+  "Dblpcgcxgdce": "262/6324",
+  "Dblpcgcxgbea": "262/6140",
+  "Dblpcgcxgagi": "262/6068",
+  "Dblpcfxebgb": "25/4161",
+  "Dblpibxecch": "81/4227",
+  "Dblpcexciii": "24/2888",
+  "Dblpbdhxhidf": "137/7835",
+  "Dblpcdxchfjyb": "23/2759-1",
+  "Dblpcbbxjccg": "211/9226",
+  "Dblphaxddhd": "70/3373",
+  "Dblpbdixgjce": "138/6924",
+  "Dblphxthomasahenzinger": "h/ThomasAHenzinger",
+  "Dblpbhaxebji": "170/4198",
+  "Dblpqxshazqadeer": "q/ShazQadeer",
+  "Dblpccaxjcce": "220/9224",
+  "Dblpcdixfeaf": "238/5405",
+  "Dblpcecxdjcf": "242/3925",
+  "Dblpchhxcbgd": "277/2163",
+  "Dblpadxgegd": "03/6463",
+  "Dblpgixehagyb": "68/4706-1",
+  "Dblpbjexcieg": "194/2846",
+  "Dblpbifxjjge": "185/9964",
+  "Dblpcgcxdjii": "262/3988",
+  "Dblpbdcxbhji": "132/1798",
+  "Dblpchexgfafye": "274/6505-4",
+  "Dblpccixjbag": "228/9106",
+  "Dblpbdaxjjde": "130/9934",
+  "Dblpbdxheij": "13/7489",
+  "Dblpbfaxfjfb": "150/5951",
+  "Dblpddjxdfje": "339/3594",
+  "Dblpccexaaeh": "224/0047",
+  "Dblpcdbxhgci": "231/7628",
+  "Dblpbjfxdijg": "195/3896",
+  "Dblpccdxjjhj": "223/9979",
+  "Dblpcghxffeg": "267/5546",
+  "Dblpjfxgjbj": "95/6919",
+  "Dblptxjoshuabtenenbaum": "t/JoshuaBTenenbaum",
+  "Dblpgixbchhyg": "68/1277-6",
+  "Dblpchgxeabh": "276/4017",
+  "Dblpbbxdgee": "11/3644",
+  "Dblpbexdiibybc": "14/3881-12",
+  "Dblpiixiadh": "88/8037",
+  "Dblpggxjgeb": "66/9641",
+  "Dblpgxsumitgulwani": "g/SumitGulwani",
+  "Dblpeaxiacg": "40/8026",
+  "Dblpjbxbhfi": "91/1758",
+  "Dblptxashishtiwari": "t/AshishTiwari",
+  "Dblpijxbei": "89/148",
+  "Dblpbjexcdgb": "194/2361",
+  "Dblpbihxijgi": "187/8968",
+  "Dblpchgxaacc": "276/0022",
+  "Dblpcaaxfdgg": "200/5366",
+  "Dblpaexcecg": "04/2426",
+  "Dblpgxdangrossman": "g/DanGrossman",
+  "Dblpccdxchbcyb": "223/2712-1",
+  "Dblpcfgxgbhi": "256/6178",
+  "Dblpcecxdjfj": "242/3959",
+  "Dblpkxsarfrazkhurshid": "k/SarfrazKhurshid",
+  "Dblphexbjfi": "74/1958",
+  "Dblpedxgabf": "43/6015",
+  "Dblpccixfeca": "228/5420",
+  "Dblppxjpalsberg": "p/JPalsberg",
+  "Dblpjdxjici": "93/9828",
+  "Dblpbjaxifac": "190/8502",
+  "Dblpjgxhfcb": "96/7521",
+  "Dblpjdxeghj": "93/4679",
+  "Dblpjjxdcbi": "99/3218",
+  "Dblpdfxbajge": "35/10964",
+  "Dblpdjxjjdh": "39/9937",
+  "Dblpkxjoostpieterkatoen": "k/JoostPieterKatoen",
+  "Dblpbhcxfaha": "172/5070",
+  "Dblpcidxdeca": "283/3420",
+  "Dblpceexcbga": "244/2160",
+  "Dblpoxchlukeong": "o/CHLukeOng",
+  "Dblpdadxbbac": "303/1102",
+  "Dblpdbdxaadc": "313/0032",
+  "Dblpbiixgbae": "188/6104",
+  "Dblpbgxjadc": "16/9032",
+  "Dblpcadxieba": "203/8410",
+  "Dblpffxbadfj": "55/10359",
+  "Dblpbgixiibi": "168/8818",
+  "Dblpggxiadhyb": "66/8037-1",
+  "Dblpbiaxhbdc": "180/7132",
+  "Dblpbfcxfibg": "152/5816",
+  "Dblpfbxdcad": "51/3203",
+  "Dblpbfaxfiaa": "150/5800",
+  "Dblpcfixbbgg": "258/1166",
+  "Dblpajxbcibyf": "09/1281-5",
+  "Dblpjexghgh": "94/6767",
+  "Dblpiexfccd": "84/5223",
+  "Dblpdfxbabab": "35/10101",
+  "Dblpcggxjeed": "266/9443",
+  "Dblpfhxciib": "57/2881",
+  "Dblpbdxhfdh": "13/7537",
+  "Dblpyxkwangkeunyi": "y/KwangkeunYi",
+  "Dblpcdcxjjii": "232/9988",
+  "Dblpbehxccgf": "147/2265",
+  "Dblpdaaxbbbd": "300/1113",
+  "Dblpbdcxdjah": "132/3907",
+  "Dblpajxbaaa": "09/1000",
+  "Dblpbjexecad": "194/4203",
+  "Dblpfjxgihg": "59/6876",
+  "Dblpadxchga": "03/2760",
+  "Dblpbeexecec": "144/4242",
+  "Dblpcicxfgjf": "282/5695",
+  "Dblpaaxfabcycc": "00/5012-22",
+  "Dblpadxcbcc": "03/2122",
+  "Dblprxjohnregehr": "r/JohnRegehr",
+  "Dblphhxcbej": "77/2149",
+  "Dblpdigxgigb": "386/6861",
+  "Dblpdcjxihah": "329/8707",
+  "Dblpdfexbehf": "354/1475",
+  "Dblpbgxbadj": "16/1039",
+  "Dblpcgixfhih": "268/5787",
+  "Dblpbcaxjbgi": "120/9168",
+  "Dblpcdjxgeid": "239/6483",
+  "Dblpbjixdddc": "198/3332",
+  "Dblpeefxejaf": "445/4905",
+  "Dblpeefxdafj": "445/3059",
+  "Dblphexgbgj": "74/6169"
+ }
+}

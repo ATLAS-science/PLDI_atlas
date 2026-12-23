@@ -1,0 +1,820 @@
+{
+ "year": 2020,
+ "source": "https://pldi20.sigplan.org/track/pldi-2020-papers",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Synthesis I",
+   "chairs": [
+    "James Bornholt {James Bornholt Dblpbecxdcai}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Data-driven inference of representation invariants",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Type error feedback via analytic program repair",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesizing structured CAD models with equality saturation and inverse transformations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Language Implementation",
+   "chairs": [
+    "Chris Seaton {Chris Seaton Dblpbfaxjjdh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Compiler and runtime support for continuation marks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Crafty: efficient, HTM-compatible persistent transactions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "From folklore to fact: comparing implementations of stacks and continuations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Learning I",
+   "chairs": [
+    "Antonio Filieri {Antonio Filieri Dblpeaxicge}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Typilus: neural type hints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning nonlinear loop invariants with gated continuous logic networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Blended, precise semantic program embeddings",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Security",
+   "chairs": [
+    "Tony Hosking {Antony L. Hosking Dblphxantonylhosking}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards a verified range analysis for JavaScript JITs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Binary rewriting without control flow recovery",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BlankIt library debloating: getting what you want instead of cutting what you don't",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Verification I",
+   "chairs": [
+    "Stephen N. Freund {Stephen N. Freund Dblpjdxcagf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Verifying concurrent search structure templates",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Armada: low-effort verification of high-performance concurrent programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Decidable verification under a causally consistent shared memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inductive sequentialization of asynchronous programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Language Design I",
+   "chairs": [
+    "Adrian Sampson {Adrian Sampson Dblpcfxebgb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The essence of Bluespec: a core language for rule-based hardware design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LLHD: a multi-level intermediate representation for hardware description languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the principles of differentiable quantum programming languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Silq: a high-level quantum language with safe uncomputation and intuitive semantics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory Management",
+   "chairs": [
+    "Ting Cao {Ting Cao Dblpadxiddeyd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improving program locality in the GC using hotness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A marriage of pointer- and epoch-based reclamation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CARAT: a case for virtual memory through compiler- and runtime-based address translation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Concurrency",
+   "chairs": [
+    "Tyler Sorensen {Tyler Sorensen Dblpeexjgahyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Repairing and mechanising the JavaScript relaxed memory model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Promising 2.0: global optimizations in relaxed memory concurrency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NVTraverse: in NVRAM data structures, the destination is more important than the journey",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Type Systems",
+   "chairs": [
+    "Arjun Guha {Arjun Guha Dblpbfxcabg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Predictable accelerator design with time-sensitive affine types",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Type-directed scheduling of streaming accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FreezeML: complete and easy type inference for first-class polymorphism",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Smart Contracts",
+   "chairs": [
+    "Ilya Sergey {Ilya Sergey Dblphhxjhha}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Securing smart contract with runtime validation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ethainter: a smart contract security analyzer for composite vulnerabilities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Behavioral simulation for smart contracts",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Synthesis II",
+   "chairs": [
+    "Phitchaya Mangpo Phothilimthana {Phitchaya Mangpo Phothilimthana Dblpbchxdbci}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multi-modal synthesis of regular expressions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing homomorphic evaluation circuits by program synthesis and term rewriting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CacheQuery: learning replacement policies from hardware caches",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Language Design II",
+   "chairs": [
+    "Mike Dodds {Mike Dodds Dblphhxggf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "HipHop.js: (A)Synchronous reactive web programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "EVA: an encrypted vector arithmetic language and compiler for efficient homomorphic computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards an API for the real numbers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Responsive parallelism with futures and state",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance",
+   "chairs": [
+    "Fredrik Kjolstad {Fredrik Kjolstad Dblpgaxjgfg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SympleGraph: distributed graph processing with precise loop-carried dependency guarantee",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PMEvo: portable inference of port mappings for out-of-order processors by evolutionary optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PMThreads: persistent memory threads harnessing versioned shadow copies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SCAF: a speculation-aware collaborative dependence analysis framework",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Verification II",
+   "chairs": [
+    "Manu Sridharan {Manu Sridharan Dblpidxcffj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scalable validation of binary lifters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Polynomial invariant generation for non-deterministic recursive programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Templates and recurrences: better together",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "First-order quantified separators",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Bug Finding",
+   "chairs": [
+    "Hans-J. Boehm {Hans-Juergen Boehm Dblpedxcddj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Validating SMT solvers via semantic fusion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Debugging and detecting numerical errors in computation with posits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SmartTrack: efficient predictive race detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding memory and thread safety practices and issues in real-world Rust programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Static Analysis",
+   "chairs": [
+    "Julian Dolby {Julian Dolby Dblpaixhaci}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast graph simplification for interleaved Dyck-reachability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Static analysis of Java enterprise applications: frameworks and caches, the elephants in the room",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automated derivation of parametric data movement lower bounds for affine programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Code Generation",
+   "chairs": [
+    "Fan Long {Fan Long Dblpffxdjcb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatic generation of efficient sparse tensor format conversion routines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OOElala: order-of-evaluation based alias analysis for compiler optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Effective function merging in the SSA form",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Probabilistic Programming",
+   "chairs": [
+    "Sasa Misailovic {Sasa Misailovic Dblpaaxehde}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Proving almost-sure termination by omega-regular decomposition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "λPSI: exact inference for higher-order probabilistic programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reactive probabilistic programming",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Symbolic Execution",
+   "chairs": [
+    "Qirun Zhang {Qirun Zhang Dblpbixifcd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Constant-time foundations for the new spectre era",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gillian, part i: a multi-language platform for symbolic execution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient handling of string-number conversion",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Networking and Hardware",
+   "chairs": [
+    "Luís Pina {Luís Pina Dblpjixcbge}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "NV: an intermediate language for verification of network control planes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Detecting network load violations for distributed control planes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compiler-directed soft error resilience for lightweight GPU register file protection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive low-overhead scheduling for periodic and reactive intermittent execution",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parsing, Debugging, and Code Search",
+   "chairs": [
+    "Dan Barowy {Daniel W. Barowy Dblpbcaxcajb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Faster general parsing through context-free memoization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Zippy LL(1) parsing with derivatives",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Debug information validation for optimized code",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semantic code search via equational reasoning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Learning II",
+   "chairs": [
+    "Ke Wang {Ke Wang Dblpbibxcgbdycc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Proving data-poisoning robustness in decision trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A study of the learnability of relational properties: model counting meets machine learning (MCML)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning fast and precise numerical analysis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Synthesis III",
+   "chairs": [
+    "Santosh Nagarakatte {Santosh Nagarakatte Dblpfhxbhdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Exact and approximate methods for proving unrealizability of syntax-guided synthesis problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Question selection for interactive program synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reconciling enumerative and deductive program synthesis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Ask Me Anything",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Ask Me Anything with Simon Peyton Jones",
+     "authors": [
+      "Simon Peyton Jones {Simon L. Peyton Jones Dblpjxsimonlpeytonjones}",
+      "Benjamin C. Pierce {Benjamin C. Pierce Dblppxbenjamincpierce} [host]"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Ask Me Anything with Byron Cook",
+     "authors": [
+      "Byron Cook {Byron Cook Dblpdgxbbd}",
+      "Peter Müller {Peter Müller Dblpmxpmullerb} [host]"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Ask Me Anything with Margaret Martonosi",
+     "authors": [
+      "Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}",
+      "Adrian Sampson {Adrian Sampson Dblpcfxebgb} [host]"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Ask Me Anything with Kathryn S. McKinley",
+     "authors": [
+      "Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}",
+      "Michael Hicks {Michael W. Hicks Dblphxmichaelwhicks} [host]"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Ask Me Anything with Bjarne Stroustrup",
+     "authors": [
+      "Bjarne Stroustrup {Bjarne Stroustrup Dblpsxbjarnestroustrup}",
+      "John Regehr {John Regehr Dblprxjohnregehr} [host]"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Ask Me Anything with Michelle Strout",
+     "authors": [
+      "Michelle Strout {Michelle Mills Strout Dblpagxcj}",
+      "Emery D. Berger {Emery D. Berger Dblpjixeeih} [host]"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Ask Me Anything with Felix Klock",
+     "authors": [
+      "Felix Klock {Felix S. Klock II Dblpbgxbbcfc}",
+      "Derek Dreyer {Derek Dreyer Dblpdxderekdreyer} [host]"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Ask Me Anything with Peter W. O'Hearn",
+     "authors": [
+      "Peter W. O'Hearn {Peter W. O'Hearn Dblpoxpeterwohearn}",
+      "John Wickerson {John Wickerson Dblpcbxhjbf} [host]"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Ask Me Anything with Alex Aiken",
+     "authors": [
+      "Alex Aiken {Alex Aiken Dblpaxaaiken}",
+      "Kathleen Fisher {Kathleen Fisher Dblpidxfjig} [host]"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Ask Me Anything with Richard P. Gabriel",
+     "authors": [
+      "Richard P. Gabriel {Richard P. Gabriel Dblpgxrichardpgabriel}",
+      "Stephen Kell {Stephen Kell Dblpaexeia} [host]"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Ask Me Anything with Kathleen Fisher",
+     "authors": [
+      "Kathleen Fisher {Kathleen Fisher Dblpidxfjig}",
+      "Michelle Strout {Michelle Mills Strout Dblpagxcj} [host]"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Ask Me Anything with Işıl Dillig",
+     "authors": [
+      "Işıl Dillig {Isil Dillig Dblpifxdgii}",
+      "Emina Torlak {Emina Torlak Dblpffxbefh} [host]"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Ask Me Anything with Chris Lattner",
+     "authors": [
+      "Chris Lattner {Chris Lattner Dblpiixfghg}",
+      "Cristian Cadar {Cristian Cadar Dblpigxebeb} [host]"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Ask Me Anything with Doug Lea",
+     "authors": [
+      "Doug Lea {Doug Lea Dblplxdouglea}",
+      "Laurence Tratt {Laurence Tratt Dblpejxeccg} [host]"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Ask Me Anything with Guy L. Steele Jr.",
+     "authors": [
+      "Guy L. Steele Jr. {Guy L. Steele Jr. Dblpsxguylsteelejr}",
+      "Jan Vitek {Jan Vitek Dblpvxjanvitek} [host]"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Declarative Language Definition with Spoofax",
+     "authors": [
+      "Eelco Visser {Eelco Visser Dblpaaxfhaf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Design Space Exploration",
+     "authors": [
+      "Matthew Feldman {Matthew Feldman Dblpcabxeigb}",
+      "Artur Souza {Artur L. F. Souza Dblpbiixjdga}",
+      "Luigi Nardi {Luigi Nardi Dblpgaxhcag}",
+      "Kunle Olukotun {Kunle Olukotun Dblpoxkunleolukotun}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Programming for Autonomy",
+     "authors": [
+      "Amit Chopra {Amit K. Chopra Dblpdhxgbae}",
+      "Munindar P. Singh {Munindar P. Singh Dblpsxmunindarpsingh}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Programming Quantum Computers: A Primer with IBM Q and D-Wave Exercises",
+     "authors": [
+      "Frank Mueller {Frank Mueller Dblpegxcjddyb}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbecxdcai": "142/3208",
+  "Dblpbfaxjjdh": "150/9937",
+  "Dblpeaxicge": "40/8264",
+  "Dblphxantonylhosking": "h/AntonyLHosking",
+  "Dblpjdxcagf": "93/2065",
+  "Dblpcfxebgb": "25/4161",
+  "Dblpadxiddeyd": "03/8334-3",
+  "Dblpeexjgahyb": "44/9607-1",
+  "Dblpbfxcabg": "15/2016",
+  "Dblphhxjhha": "77/9770",
+  "Dblpbchxdbci": "127/3128",
+  "Dblphhxggf": "77/665",
+  "Dblpgaxjgfg": "60/9656",
+  "Dblpidxcffj": "83/2559",
+  "Dblpedxcddj": "43/2339",
+  "Dblpaixhaci": "08/7028",
+  "Dblpffxdjcb": "55/3921",
+  "Dblpaaxehde": "00/4734",
+  "Dblpbixifcd": "18/8523",
+  "Dblpjixcbge": "98/2164",
+  "Dblpbcaxcajb": "120/2091",
+  "Dblpbibxcgbdycc": "181/2613-22",
+  "Dblpfhxbhdf": "57/1735",
+  "Dblpjxsimonlpeytonjones": "j/SimonLPeytonJones",
+  "Dblppxbenjamincpierce": "p/BenjaminCPierce",
+  "Dblpdgxbbd": "36/113",
+  "Dblpmxpmullerb": "m/PMuller1",
+  "Dblpmxmargaretmartonosi": "m/MargaretMartonosi",
+  "Dblpmxksmckinley": "m/KSMcKinley",
+  "Dblphxmichaelwhicks": "h/MichaelWHicks",
+  "Dblpsxbjarnestroustrup": "s/BjarneStroustrup",
+  "Dblprxjohnregehr": "r/JohnRegehr",
+  "Dblpagxcj": "06/29",
+  "Dblpjixeeih": "98/4487",
+  "Dblpbgxbbcfc": "16/11252",
+  "Dblpdxderekdreyer": "d/DerekDreyer",
+  "Dblpoxpeterwohearn": "o/PeterWOHearn",
+  "Dblpcbxhjbf": "21/7915",
+  "Dblpaxaaiken": "a/AAiken",
+  "Dblpidxfjig": "83/5986",
+  "Dblpgxrichardpgabriel": "g/RichardPGabriel",
+  "Dblpaexeia": "04/480",
+  "Dblpifxdgii": "85/3688",
+  "Dblpffxbefh": "55/1457",
+  "Dblpiixfghg": "88/5676",
+  "Dblpigxebeb": "86/4141",
+  "Dblplxdouglea": "l/DougLea",
+  "Dblpejxeccg": "49/4226",
+  "Dblpsxguylsteelejr": "s/GuyLSteeleJr",
+  "Dblpvxjanvitek": "v/JanVitek",
+  "Dblpaaxfhaf": "00/5705",
+  "Dblpcabxeigb": "201/4861",
+  "Dblpbiixjdga": "188/9360",
+  "Dblpgaxhcag": "60/7206",
+  "Dblpoxkunleolukotun": "o/KunleOlukotun",
+  "Dblpdhxgbae": "37/6104",
+  "Dblpsxmunindarpsingh": "s/MunindarPSingh",
+  "Dblpegxcjddyb": "46/2933-1"
+ }
+}

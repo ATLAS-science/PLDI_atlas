@@ -1,0 +1,40 @@
+# PLDI 2004
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://www.cs.umd.edu/~pugh/pldi04/TechnicalProgram.html (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 26 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Safety Checking | Stephanie Weirich {Stephanie Weirich Dblpwxstephanieweirich}
+Race checking by context inference | Thomas A. Henzinger {Thomas A. Henzinger Dblphxthomasahenzinger}; Ranjit Jhala {Ranjit Jhala Dblpehxecee}; Rupak Majumdar {Rupak Majumdar Dblphbxbjib}
+KISS: keep it simple and sequential | Shaz Qadeer {Shaz Qadeer Dblpqxshazqadeer}; Dinghao Wu {Dinghao Wu Dblpfexcgjg}
+Verifying safety properties using separation and heterogeneous abstractions | Eran Yahav {Eran Yahav Dblpfexfbdd}; G. Ramalingam {G. Ramalingam Dblprxgramalingam}
+@session Threads | Dan Grossman {Dan Grossman Dblpgxdangrossman}
+Scalable lock-free dynamic memory allocation | Maged M. Michael {Maged M. Michael Dblpmxmmmichael}
+Kill-safe synchronization abstractions | Matthew Flatt {Matthew Flatt Dblpfxmatthewflatt}; Robert Bruce Findler {Robert Bruce Findler Dblpfxrbfindler}
+@session Parallelization | Ulrich Kremer {Ulrich Kremer Dblpbjxgcgg}
+Min-cut program decomposition for thread-level speculation | Troy A. Johnson {Troy A. Johnson Dblpedxcff}; Rudolf Eigenmann {Rudolf Eigenmann Dblpexrudolfeigenmann}; T. N. Vijaykumar {T. N. Vijaykumar Dblpcfxecgg}
+A cost-driven compilation framework for speculative parallelization of sequential programs | Zhao-Hui Du {Zhao-Hui Du Dblpgjxfdeh}; Chu-Cheow Lim {Chu-Cheow Lim Dblpjhxehje}; Xiao-Feng Li {Xiao-Feng Li Dblpibxdgdh}; Chen Yang {Chen Yang Dblpabxcehi}; Qingyu Zhao {Qingyu Zhao Dblpgaxbdhf}; Tin-Fook Ngai {Tin-Fook Ngai Dblpjdxccgh}
+Vectorization for SIMD architectures with alignment constraints | Alexandre E. Eichenberger {Alexandre E. Eichenberger Dblpexalexandreeeichenberger}; Peng Wu {Peng Wu Dblpwxpengwub}; Kevin O'Brien {Kevin O'Brien Dblpoxkevinobrien}
+@session Potpourri | Trishul Chilimbi {Trishul M. Chilimbi Dblpjjxcjeb}
+Cost effective dynamic program slicing | Xiangyu Zhang {Xiangyu Zhang Dblpjfxdhgayb}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}
+Dynamic path-based software watermarking | Christian S. Collberg {Christian S. Collberg Dblpcxchristianscollberg}; Edward Carter {Edward Carter Dblpdhxcdge}; Saumya K. Debray {Saumya K. Debray Dblpdxskdebray}; Andrew Huntwork {Andrew Huntwork Dblphfxfage}; John D. Kececioglu {John D. Kececioglu Dblpkxjdkececioglu}; Cullen Linn {Cullen Linn Dblpaexbfha}; Michael Stepp {Michael Stepp Dblpgaxfidd}
+Parametric analysis for adaptive computation offloading | Cheng Wang {Cheng Wang Dblpfexcagcybj}; Zhiyuan Li {Zhiyuan Li Dblplxzhiyuanliyb}
+@session Pointer Analysis and BDDs | Jeff Foster {Jeffrey S. Foster Dblpbixcafa}
+Cloning-based context-sensitive pointer alias analysis using binary decision diagrams | John Whaley {John Whaley Dblpcjxdfji}; Monica S. Lam {Monica S. Lam Dblplxmonicaslam}
+Symbolic pointer analysis revisited | Jianwen Zhu {Jianwen Zhu Dblpzxjianwenzhu}; Silvian Calman {Silvian Calman Dblpjgxfie}
+Jedd: a BDD-based relational extension of Java | Ondrej Lhoták {Ondrej Lhoták Dblpafxegj}; Laurie J. Hendren {Laurie J. Hendren Dblphxlauriejhendren}
+@session Invited Talk | Craig Chambers {Craig Chambers Dblpcxcraigchambers}
+@invited Social processes and proofs of theorems and programs, revisited | Andrew W. Appel {Andrew W. Appel Dblpaxawappel}
+@session Compiler and Simulator Construction | Saman Amarasinghe {Saman P. Amarasinghe Dblpaxspamarasinghe}
+Fast searches for effective optimization phase sequences | Prasad A. Kulkarni {Prasad A. Kulkarni Dblpfhxhjdf}; Stephen Hines {Stephen Hines Dblphxstephenroderickhines}; Jason Hiser {Jason Hiser Dblpiixfabb}; David B. Whalley {David B. Whalley Dblpidxgjcc}; Jack W. Davidson {Jack W. Davidson Dblpdxjwdavidson}; Douglas L. Jones {Douglas L. Jones Dblpccxcafh}
+Inducing heuristics to decide whether to schedule | John Cavazos {John Cavazos Dblphbxffdi}; J. Eliot B. Moss {J. Eliot B. Moss Dblpmxjeliotbmoss}
+The liberty structural specification language: a high-level modeling language for component reuse | Manish Vachharajani {Manish Vachharajani Dblpajxdbhc}; Neil Vachharajani {Neil Vachharajani Dblpeaxbbjh}; David I. August {David I. August Dblpbjxfacf}
+@session Program Analysis | Jakob Rehof {Jakob Rehof Dblprxjakobrehof}
+The set constraint/CFL reachability connection in practice | John Kodumal {John Kodumal Dblpaaxfeba}; Alex Aiken {Alex Aiken Dblpaxaaiken}
+Parametric regular path queries | Yanhong A. Liu {Yanhong A. Liu Dblpabxdjic}; Tom Rothamel {Tom Rothamel Dblpacxeddh}; Fuxiang Yu {Fuxiang Yu Dblpchxgeid}; Scott D. Stoller {Scott D. Stoller Dblpajxghih}; Nanjun Hu {Nanjun Hu Dblpjcxeagd}
+Precise and efficient static array bound checking for large embedded C programs | Arnaud Venet {Arnaud Venet Dblpfjxecch}; Guillaume P. Brat {Guillaume P. Brat Dblpadxdidg}
+@session Memory Management | Emery Berger {Emery D. Berger Dblpjixeeih}
+Region inference for an object-oriented language | Wei-Ngan Chin {Wei-Ngan Chin Dblpcxweinganchin}; Florin Craciun {Florin Craciun Dblpbexfebc}; Shengchao Qin {Shengchao Qin Dblpqxshengchaoqin}; Martin C. Rinard {Martin C. Rinard Dblprxmartincrinard}
+Array regrouping and structure splitting using whole-program reference affinity | Yutao Zhong {Yutao Zhong Dblpfbxdbhi}; Maksim Orlovich {Maksim Orlovich Dblpgdxcegg}; Xipeng Shen {Xipeng Shen Dblpdgxebhc}; Chen Ding {Chen Ding Dblpidxciccyb}
+Prefetch inection based on hardware monitoring and object metadata | Ali-Reza Adl-Tabatabai {Ali-Reza Adl-Tabatabai Dblpaxaradltabatabai}; Richard L. Hudson {Richard L. Hudson Dblpeaxghjh}; Mauricio J. Serrano {Mauricio J. Serrano Dblpcbxbgae}; Sreenivas Subramoney {Sreenivas Subramoney Dblpdgxbdia}
+@session Register Allocation | Chandrasekhar Boyapati {Chandrasekhar Boyapati Dblpbexeiaf}
+A generalized algorithm for graph-coloring register allocation | Michael D. Smith {Michael D. Smith Dblpbgdxbhjayb}; Norman Ramsey {Norman Ramsey Dblprxnormanramsey}; Glenn H. Holloway {Glenn H. Holloway Dblphcxgigd}
+Balancing register allocation across threads for a multithreaded network processor | Xiaotong Zhuang {Xiaotong Zhuang Dblphbxbdbi}; Santosh Pande {Santosh Pande Dblpaixgice}

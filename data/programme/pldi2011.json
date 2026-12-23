@@ -1,0 +1,465 @@
+{
+ "year": 2011,
+ "source": "https://doi.org/10.1145/1993498",
+ "read": "2026-12-23",
+ "note": "The names and chairs of the sessions come from the session records of the ACM proceedings.",
+ "sessions": [
+  {
+   "title": "Parallel Programming Notations",
+   "chairs": [
+    "Michelle Mills Strout {Michelle Mills Strout Dblpagxcj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Commutative set: a language extension for implicit parallel programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The tao of parallelism in algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallelism orchestration using DoPE: the degree of parallelism executive",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Program Synthesis",
+   "chairs": [
+    "John Cavazos {John Cavazos Dblphbxffdi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Data representation synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesizing geometry constructions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesis of loop-free programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Program Optimization I",
+   "chairs": [
+    "Michael Franz {Michael Franz Dblpfxmichaelfranz}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Generalized just-in-time trace compilation using a parallel task farm in a dynamic binary translator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brainy: effective selection of data structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An SSA-based algorithm for optimal speculative code motion under an execution profile",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Domain Specific Languages and their Compilers",
+   "chairs": [
+    "Keshav Pingali {Keshav Pingali Dblphbxfhdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Caisson: a hardware description language for secure information flow",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Steno: automatic optimization of declarative queries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Languages as libraries",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Program Optimization II",
+   "chairs": [
+    "Suresh Jagannathan {Suresh Jagannathan Dblpjxsjagannathan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatic CPU-GPU communication management and optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic compilation of MATLAB programs for synergistic execution on heterogeneous processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "EnerJ: approximate data types for safe and general low-power computation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory Models",
+   "chairs": [
+    "Michael Hind {Michael Hind Dblpeaxggfc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Understanding POWER multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Partial-coherence abstractions for relaxed memory models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A case for an SC-preserving compiler",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Program Verification I",
+   "chairs": [
+    "Grigore Rosu {Grigore Rosu Dblprxgrigorerosu}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Probabilistic, modular and scalable inference of typestate specifications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predicate abstraction and CEGAR for higher-order model checking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mostly-automated verification of low-level programs in computational separation logic",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Debugging I",
+   "chairs": [
+    "Frank Tip {Frank Tip Dblpdcxfce}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Toward generating reducible replay logs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Higher-order test generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LeakChaser: helping programmers narrow down causes of memory leaks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compiler Correctness",
+   "chairs": [
+    "James Larus {James R. Larus Dblplxjamesrlarus}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Finding and understanding bugs in C compilers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating value-graph translation validation for LLVM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Safe optimisations for shared-memory concurrent programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Transforming and Editing by Example",
+   "chairs": [
+    "Amer Diwan {Amer Diwan Dblpdxamerdiwan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Spreadsheet table transformations from examples",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Systematic editing: generating program transformations from an example",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Security",
+   "chairs": [
+    "Ben Livshits {Benjamin Livshits Dblpegxcjce}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A security policy oracle: detecting security holes using multiple API implementations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Language-independent sandboxing of just-in-time compilation and self-modifying code",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cruiser: concurrent heap buffer overflow monitoring using lock-free data structures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Concurrency Defects",
+   "chairs": [
+    "Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Isolating and understanding concurrency errors using reconstructed execution fragments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automated atomicity-violation fixing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NDSeq: runtime checking for nondeterministic sequential specifications of parallel correctness",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Singular Topics",
+   "chairs": [
+    "Vikram Adve {Vikram S. Adve Dblphixeedi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Garbage collection for monitoring parametric properties",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LL(*): the foundation of the ANTLR parser generator",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Debugging II",
+   "chairs": [
+    "Michael Burke {Michael G. Burke Dblpdhxbgai}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cause clue clauses: error localization using maximum satisfiability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "kb-anonymity: a model for anonymized behaviour-preserving test and debugging data",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Program Parallelization",
+   "chairs": [
+    "Thomas Gross {Thomas R. Gross Dblpgxthomasrgross}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Kremlin: rethinking and rebooting gprof for the multicore age",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic parallelization via matrix multiplication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ALTER: exploiting breakable dependences for parallelization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Program Paths",
+   "chairs": [
+    "Jan Vitek {Jan Vitek Dblpvxjanvitek}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Path-based inductive synthesis for program inversion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Directed incremental symbolic execution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mining hot calling contexts in small space",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Program Verification II",
+   "chairs": [
+    "Ben Zorn {Benjamin G. Zorn Dblpzxbgzorn}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Verification of semantic commutativity conditions and inverse operations on linked data structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting the commutativity lattice",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Separation logic + superposition calculus = heap theorem prover",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Program Analysis",
+   "chairs": [
+    "Kathleen Fisher {Kathleen Fisher Dblpidxfjig}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Precise and compact modular procedure summaries for heap manipulating programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On inter-procedural analysis of programs with lists and data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scaling abstraction refinement via pruning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Taming Wildcards",
+   "chairs": [
+    "Milind Kulkarni {Milind Kulkarni Dblpehxbaad}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Taming the wildcards: combining definition- and use-site variance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Taming wildcards in Java's type system",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Concurrent Programming",
+   "chairs": [
+    "Jens Palsberg {Jens Palsberg Dblppxjpalsberg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Composable asynchronous events",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synchronization via scheduling: techniques for efficiently managing shared state",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpagxcj": "06/29",
+  "Dblphbxffdi": "71/5538",
+  "Dblpfxmichaelfranz": "f/MichaelFranz",
+  "Dblphbxfhdf": "71/5735",
+  "Dblpjxsjagannathan": "j/SJagannathan",
+  "Dblpeaxggfc": "40/6652",
+  "Dblprxgrigorerosu": "r/GrigoreRosu",
+  "Dblpdcxfce": "32/524",
+  "Dblplxjamesrlarus": "l/JamesRLarus",
+  "Dblpdxamerdiwan": "d/AmerDiwan",
+  "Dblpegxcjce": "46/2924",
+  "Dblpjfxgjbj": "95/6919",
+  "Dblphixeedi": "78/4438",
+  "Dblpdhxbgai": "37/1608",
+  "Dblpgxthomasrgross": "g/ThomasRGross",
+  "Dblpvxjanvitek": "v/JanVitek",
+  "Dblpzxbgzorn": "z/BGZorn",
+  "Dblpidxfjig": "83/5986",
+  "Dblpehxbaad": "47/1003",
+  "Dblppxjpalsberg": "p/JPalsberg"
+ }
+}

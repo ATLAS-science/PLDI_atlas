@@ -1,0 +1,240 @@
+{
+ "year": 2003,
+ "source": "https://www.cs.ucr.edu/~gupta/PLDI2003/sessions.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Embedded Systems",
+   "chairs": [
+    "Nevin Heintze {Nevin Heintze Dblphxnevinheintze}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The nesC language: A holistic approach to networked embedded systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Linear analysis and optimization of stream programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Taming the IXP network processor",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Power-Aware Compilation",
+   "chairs": [
+    "Chandra Krintz {Chandra Krintz Dblpihxbdbb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The design, implementation, and evaluation of a compiler algorithm for CPU energy reduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compile-time dynamic voltage scaling settings: opportunities and limits",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Code Optimization I",
+   "chairs": [
+    "Santosh Pande {Santosh Pande Dblpaixgice}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A comparison of empirical and model-driven optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Meta optimization: improving compiler heuristics with machine learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compile-time composition of run-time data and iteration reorderings",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Program Analysis",
+   "chairs": [
+    "Jens Palsberg {Jens Palsberg Dblppxjpalsberg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Points-to analysis using BDDs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Static conflict analysis for multi-threaded object-oriented programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Checking and inferring local non-aliasing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Error Detection and Debugging I",
+   "chairs": [
+    "Jong-Deok Choi {Jong-Deok Choi Dblpihxbefj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bug isolation via remote program sampling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CSSV: towards a realistic tool for statically detecting all buffer overflows in C",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A practical flow-sensitive and context-sensitive C and C++ memory leak detector",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Error Detection and Debugging II",
+   "chairs": [
+    "Amer Diwan {Amer Diwan Dblpdxamerdiwan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Debugging temporal specifications with concept analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A static analyzer for large safety-critical software",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Validation",
+   "chairs": [
+    "Manuvir Das {Manuvir Das Dblpdxmanuvirdas}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A provably sound TAL for back-end optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatically proving the correctness of compiler optimizations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CCured in the real world",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Code Optimization II",
+   "chairs": [
+    "Mary Hall {Mary W. Hall Dblphxmarywhall}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Predicting whole-program locality through reuse distance analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Static array storage optimization in MATLAB",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stride prefetching by dynamically inspecting objects",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing indirect branch prediction accuracy in virtual machine interpreters",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Code Optimization III",
+   "chairs": [
+    "Kemal Ebcioglu {Kemal Ebcioglu Dblpgfxgjad}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A compiler framework for speculative analysis and optimizations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Region-based hierarchical operation partitioning for multicluster processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A region-based compilation technique for a Java just-in-time compiler",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Type Systems",
+   "chairs": [
+    "John Hatcliff {John Hatcliff Dblpfcxfhdj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Ownership types for safe region-based memory management in real-time Java",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A type and effect system for atomicity",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblphxnevinheintze": "h/NevinHeintze",
+  "Dblpihxbdbb": "87/1311",
+  "Dblpaixgice": "08/6824",
+  "Dblppxjpalsberg": "p/JPalsberg",
+  "Dblpihxbefj": "87/1459",
+  "Dblpdxamerdiwan": "d/AmerDiwan",
+  "Dblpdxmanuvirdas": "d/ManuvirDas",
+  "Dblphxmarywhall": "h/MaryWHall",
+  "Dblpgfxgjad": "65/6903",
+  "Dblpfcxfhdj": "52/5739"
+ }
+}

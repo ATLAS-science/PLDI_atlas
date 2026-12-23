@@ -1,0 +1,29 @@
+# PLDI 1999
+# source: https://dblp.org/db/conf/pldi/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Cache-Conscious Structure Layout | Trishul M. Chilimbi {Trishul M. Chilimbi Dblpjjxcjeb}; Mark D. Hill {Mark D. Hill Dblphxmarkdhill}; James R. Larus {James R. Larus Dblplxjamesrlarus}
+Cache-Conscious Structure Definition | Trishul M. Chilimbi {Trishul M. Chilimbi Dblpjjxcjeb}; Bob Davidson {Bob Davidson Dblpbbxihf}; James R. Larus {James R. Larus Dblplxjamesrlarus}
+A Semantics for Imprecise Exceptions | Simon L. Peyton Jones {Simon L. Peyton Jones Dblpjxsimonlpeytonjones}; Alastair Reid {Alastair Reid Dblprxalastairreid}; Fergus Henderson {Fergus Henderson Dblphxfergushenderson}; C. A. R. Hoare {C. A. R. Hoare Dblphxcarhoare}; Simon Marlow {Simon Marlow Dblpfcxdhih}
+The Design of a Class Mechanism for Moby | Kathleen Fisher {Kathleen Fisher Dblpidxfjig}; John H. Reppy {John H. Reppy Dblprxjohnhreppy}
+What is a Recursive Module? | Karl Crary {Karl Crary Dblpicxfbjd}; Robert Harper {Robert Harper Dblphxrobertharper}; Sidd Puri {Sidd Puri Dblpjixbied}
+Load-Reuse Analysis: Design and Evaluation | Rastislav Bodík {Rastislav Bodík Dblpcaxbifi}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}; Mary Lou Soffa {Mary Lou Soffa Dblpsxmarylousoffa}
+Pointer Analysis for Multithreaded Programs | Radu Rugina {Radu Rugina Dblprxradurugina}; Martin C. Rinard {Martin C. Rinard Dblprxmartincrinard}
+Pointer Analysis for Programs with Structures and Casting | Suan Hsi Yong {Suan Hsi Yong Dblphjxcbif}; Susan Horwitz {Susan Horwitz Dblphxsusanhorwitz}; Thomas W. Reps {Thomas W. Reps Dblprxtwreps}
+On Bounding Time and Space for Multiprocessor Garbage Collection | Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Perry Cheng {Perry Cheng Dblphixdfd}
+Support for Garbage Collection at Every Instruction in a Java Compiler | James M. Stichnoth {James M. Stichnoth Dblpedxgfih}; Guei-Yuan Lueh {Guei-Yuan Lueh Dblpbexggcj}; Michal Cierniak {Michal Cierniak Dblpdgxecea}
+Storage Assignment Optimizations to Generate Compact and Efficient Code on Embedded DSPs | Amit Rao {Amit Rao Dblpahxccca}; Santosh Pande {Santosh Pande Dblpaixgice}
+Enhanced Code Compression for Embedded RISC Processors | Keith D. Cooper {Keith D. Cooper Dblpcxkeithdcooper}; Nathaniel McIntosh {Nathaniel McIntosh Dblpbcxfdhd}
+Using Node Merging to Enhance Graph Coloring | Steven R. Vegdahl {Steven R. Vegdahl Dblpcixffca}
+Control CPR: A Branch Height Reduction Optimization for EPIC Architectures | Michael S. Schlansker {Michael S. Schlansker Dblpaaxiifh}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}; Richard Johnson {Richard Johnson Dblphaxcaae}
+A Fast Fourier Transform Compiler | Matteo Frigo {Matteo Frigo Dblpebxgafc}
+A New Framework for Debugging Globally Optimized Code | Le-Chun Wu {Le-Chun Wu Dblpegxbabj}; Rajiv Mirani {Rajiv Mirani Dblpgdxdfed}; Harish Patil {Harish Patil Dblppxharishpatil}; Bruce Olsen {Bruce Olsen Dblphcxcceb}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}
+A Theory of Type Qualifiers | Jeffrey S. Foster {Jeffrey S. Foster Dblpbixcafa}; Manuel Fähndrich {Manuel Fähndrich Dblpfxmanuelfahndrich}; Alexander Aiken {Alex Aiken Dblpaxaaiken}
+Static Single Assignment Form for machine Code | Allen Leung {Allen Leung Dblpbjxchbi}; Lal George {Lal George Dblpfixbfcd}
+New Tiling Techniques to Improve Cache Temporal Locality | Yonghong Song {Yonghong Song Dblpeixfee}; Zhiyuan Li {Zhiyuan Li Dblplxzhiyuanliyb}
+Improving Cache Performance in Dynamic Applications through Data and Computation Reorganization at Run Time | Chen Ding {Chen Ding Dblpidxcicc}; Ken Kennedy {Ken Kennedy Dblpkxkenkennedy}
+Automatic Inference of Models for Statistical Code Compression | Christopher W. Fraser {Christopher W. Fraser Dblpfxcwfraser}
+Compressing Java Class Files | William W. Pugh {William W. Pugh Dblppxwilliampugh}
+Whole Program Paths | James R. Larus {James R. Larus Dblplxjamesrlarus}
+Finite-Static Code Generation | Christopher W. Fraser {Christopher W. Fraser Dblpfxcwfraser}; Todd A. Proebsting {Todd A. Proebsting Dblppxtaproebsting}
+Efficient Incremental Run-Time Specialization for Free | Renaud Marlet {Renaud Marlet Dblpgbxfegc}; Charles Consel {Charles Consel Dblpcxcconsel}; Philippe Boinot {Philippe Boinot Dblpgcxbahi}
+An Evaluation of Staged Run-Time Optimizations in DyC | Brian Grant {Brian Grant Dblpjixdahh}; Matthai Philipose {Matthai Philipose Dblppxmphilipose}; Markus Mock {Markus Mock Dblpadxfaab}; Craig Chambers {Craig Chambers Dblpcxcraigchambers}; Susan J. Eggers {Susan J. Eggers Dblpexsjeggers}

@@ -1,0 +1,412 @@
+{
+ "year": 2013,
+ "source": "https://doi.org/10.1145/2491956",
+ "read": "2026-12-23",
+ "note": "The names and chairs of the sessions, in their order, come from the session records of the ACM proceedings. Where one session ends and the next begins was worked out from the titles of the papers.",
+ "sessions": [
+  {
+   "title": "Keynote address",
+   "chairs": [
+    "Yannis Smaragdakis {Yannis Smaragdakis Dblpsxysmaragdakis}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Look up!: your future is in the cloud",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Synthesis",
+   "chairs": [
+    "Martin Vechev {Martin T. Vechev Dblpjdxcbij}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimizing database-backed applications with query synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automated feedback generation for introductory programming assignments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Complete completion using types and weights",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Low level issues",
+   "chairs": [
+    "Tatiana Shpeisman {Tatiana Shpeisman Dblpibxgfcb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast condensation of the program dependence graph",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable variable and data type detection in a binary rewriter",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast RMWs for TSO: semantics and implementation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Types",
+   "chairs": [
+    "John Regehr {John Regehr Dblprxjohnregehr}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Rely-guarantee references for refinement types over aliased mutable data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Harmonizing classes, functions, tuples, and type parameters in virgil iii",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "It's alive! continuous feedback in UI programming",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "High performance computing",
+   "chairs": [
+    "Ben Zorn {Benjamin G. Zorn Dblpzxbgzorn}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Terra: a multi-stage language for high-performance computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SMAT: an input adaptive auto-tuner for sparse matrix-vector multiplication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "When polyhedral transformations meet SIMD code generation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote address 2",
+   "chairs": [
+    "Mike Hicks {Michael W. Hicks Dblphxmichaelwhicks}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Programming languages in security: keynote",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Dynamic analysis",
+   "chairs": [
+    "Satish Narayanasamy {Satish Narayanasamy Dblpchxdica}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CLAP: recording local executions to reproduce concurrency failures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CONCURRIT: a domain specific language for reproducing concurrency bugs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic determinacy analysis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compiler validation",
+   "chairs": [
+    "Mayur Naik {Mayur Naik Dblpjcxghje}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Formal verification of SSA-based optimizations for LLVM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compiler testing via a theory of sound optimisations in the C11/C++11 memory model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Taming compiler fuzzers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Verification 1",
+   "chairs": [
+    "Swarat Chaudhuri {Swarat Chaudhuri Dblpdhxgbaa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Almost-correct specifications: a modular semantic framework for assigning confidence to warnings",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reasoning about nondeterminism in programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Natural proofs for structure, data, and separation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Concurrency 1",
+   "chairs": [
+    "Mira Mezini {Mira Mezini Dblpmxmiramezini}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "General data structure expansion for multi-threading",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AutoSynch: an automatic-signal monitor based on predicate tagging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Concurrent libraries with foresight",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Symbolic execution",
+   "chairs": [
+    "Koushik Sen {Koushik Sen Dblpaexebi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Thresher: precise refutations for heap reachability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TRANSIT: specifying protocols with concolic snippets",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory management",
+   "chairs": [
+    "Emery Berger {Emery D. Berger Dblpjixeeih}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using managed runtime systems to tolerate holes in wearable memories",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Limitations of partial compaction: towards practical bounds",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Language design",
+   "chairs": [
+    "Umut A. Acar {Umut A. Acar Dblpeexdecb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "P: safe asynchronous event-driven programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quipper: a scalable quantum programming language",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reconciling exhaustive pattern matching with objects",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Analysis",
+   "chairs": [
+    "Ben Liblit {Ben Liblit Dblplxbenliblit}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SPLLIFT: statically analyzing software product lines in minutes instead of years",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finding optimum abstractions in parametric dataflow analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How to combine widening and narrowing for non-monotonic systems of equations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Monads and FRP",
+   "chairs": [
+    "Arjun Guha {Arjun Guha Dblpbfxcabg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Verifying higher-order programs with the dijkstra monad",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Monadic abstract interpreters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Asynchronous functional reactive programming for GUIs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Alias analysis",
+   "chairs": [
+    "Manu Sridharan {Manu Sridharan Dblpidxcffj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hybrid context-sensitivity for points-to analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast algorithms for Dyck-CFL-reachability with applications to alias analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Static analysis for probabilistic programs: inferring whole program properties from finitely many paths",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Verification 2",
+   "chairs": [
+    "Steve Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Modular verification of linearizability with non-fixed linearization points",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Translation validation for a verified OS kernel",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Machine-verified network controllers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Concurrency 2",
+   "chairs": [
+    "Sebastian Burckhardt {Sebastian Burckhardt Dblpiexbjdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A general constraint-centric scheduling framework for spatial architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Steal Tree: low-overhead tracing of work stealing schedulers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Halide: a language and compiler for optimizing parallelism, locality, and recomputation in image processing pipelines",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpsxysmaragdakis": "s/YSmaragdakis",
+  "Dblpjdxcbij": "93/2189",
+  "Dblpibxgfcb": "81/6521",
+  "Dblprxjohnregehr": "r/JohnRegehr",
+  "Dblpzxbgzorn": "z/BGZorn",
+  "Dblphxmichaelwhicks": "h/MichaelWHicks",
+  "Dblpchxdica": "27/3820",
+  "Dblpjcxghje": "92/6794",
+  "Dblpdhxgbaa": "37/6100",
+  "Dblpmxmiramezini": "m/MiraMezini",
+  "Dblpaexebi": "04/418",
+  "Dblpjixeeih": "98/4487",
+  "Dblpeexdecb": "44/3421",
+  "Dblplxbenliblit": "l/BenLiblit",
+  "Dblpbfxcabg": "15/2016",
+  "Dblpidxcffj": "83/2559",
+  "Dblpbxstephenmblackburn": "b/StephenMBlackburn",
+  "Dblpiexbjdf": "84/1935"
+ }
+}
